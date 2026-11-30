@@ -1,0 +1,21 @@
+[pkg]
+name        = "stremio"
+type        = "appimage"
+description = "TODO: one-line description"
+homepage    = ["https://github.com/pkgforge-dev/Stremio-AppImage"]
+license     = ["TODO"]
+maintainer  = ["TODO <you@example.com>"]
+category    = ["TODO"]
+repology    = ["TODO"]
+
+[host]
+supported = ["x86_64-linux", "aarch64-linux"]
+
+[update]
+strategy = "github-releases"
+repo     = "pkgforge-dev/Stremio-AppImage"
+tag-suffix = "strip"
+
+[source]
+github = "pkgforge-dev/Stremio-AppImage"
+glob   = "*${arch}*.appimage"
