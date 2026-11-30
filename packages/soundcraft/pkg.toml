@@ -1,0 +1,21 @@
+[pkg]
+name        = "soundcraft"
+type        = "appimage"
+description = "TODO: one-line description"
+homepage    = ["https://github.com/pkgforge-dev/SoundCraft-AppImage"]
+license     = ["TODO"]
+maintainer  = ["TODO <you@example.com>"]
+category    = ["TODO"]
+repology    = ["TODO"]
+
+[host]
+supported = ["x86_64-linux", "aarch64-linux"]
+
+[update]
+strategy = "github-releases"
+repo     = "pkgforge-dev/SoundCraft-AppImage"
+tag-suffix = "strip"
+
+[source]
+github = "pkgforge-dev/SoundCraft-AppImage"
+glob   = "*${arch}*.appimage"
