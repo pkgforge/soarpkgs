@@ -1,0 +1,22 @@
+version = "2026.11.0"
+date    = "2026-11-30T18:13:09Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/ChiPass-AppImage/releases/download/2026.11.0%402026-11-30_1796062387/ChiPass-2026.11.0-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/ChiPass-AppImage/releases/download/2026.11.0%402026-11-30_1796062387/ChiPass-2026.11.0-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "7e57eebd37a03fa336e774276ee8910a5bb4fced6d46c14e27b0f3efca7e2e42"
+aarch64-linux = "ce5bd51a98c544fd82e78eb4d7cd9af05e8bf5a1e1908c703a69fd8b851bc32b"
+
+[sha256]
+x86_64-linux  = "07d7368b6b4fde4e5d300f0302b1fc4f2517195e15a234d196c7818511a486db"
+aarch64-linux = "b9ad857dba63e4fc11e7ee6f154598938db355ac52be1bb8b82c0c48d86a6242"
+
+[size]
+x86_64-linux  = 45505532
+aarch64-linux = 45710041
+
+[[extra]]
+url    = "https://codeberg.org/ChiPass/ChiPass/raw/branch/main/COPYING"
+to     = "LICENSE"
