@@ -1,0 +1,30 @@
+[pkg]
+name        = "seanime"
+type        = "static"
+description = "Self-hosted media server with a web interface for anime and manga"
+homepage    = ["https://seanime.app", "https://github.com/5rahim/seanime"]
+license     = ["GPL-3.0"]
+maintainer  = ["QaidVoid (contact@qaidvoid.dev)"]
+category    = ["AudioVideo", "Video", "Network"]
+repology    = ["seanime"]
+note        = [
+  "Media streaming and transcoding require FFmpeg and FFprobe, configured in the app",
+]
+
+[host]
+supported = ["x86_64-linux", "aarch64-linux"]
+
+[arch]
+aarch64 = "arm64"
+
+[update]
+strategy     = "github-releases"
+repo         = "5rahim/seanime"
+strip-prefix = "v"
+
+[source]
+github = "5rahim/seanime"
+glob   = "seanime-${version}_Linux_${arch}.tar.gz"
+
+[source.install]
+"seanime" = "bin/seanime"
