@@ -1,0 +1,22 @@
+version = "2.5.1-1"
+date    = "2026-12-02T07:38:19Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/pavucontrol-qt-AppImage/releases/download/2.5.1-1%402026-12-02_1796197097/pavucontrol-qt-2.5.1-1-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/pavucontrol-qt-AppImage/releases/download/2.5.1-1%402026-12-02_1796197097/pavucontrol-qt-2.5.1-1-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "265ce82264b5aba57fc2323f2c497ab5b69e3a8cff4de3ebb0ce4c8f6a3c192f"
+aarch64-linux = "04e4aed55b408d7a851cf7e7cfe9682c78091e1f6f0ca63d0b2073883d64c5f0"
+
+[sha256]
+x86_64-linux  = "d0ef51049db4af006e47ae817a04ba96eb90b62c657242f75527398531c34d16"
+aarch64-linux = "e3ce015e60f0256e55326d1cfc9642ccb85fd3fe3a34fd68d95d8281bddc70d3"
+
+[size]
+x86_64-linux  = 23252136
+aarch64-linux = 23229287
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/lxqt/pavucontrol-qt/master/LICENSE"
+to     = "LICENSE"

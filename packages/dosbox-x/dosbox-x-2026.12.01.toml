@@ -1,0 +1,22 @@
+version = "2026.12.01"
+date    = "2026-12-02T07:43:27Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases/download/2026.12.01%402026-12-02_1796197405/DOSBox-X-2026.12.01-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases/download/2026.12.01%402026-12-02_1796197405/DOSBox-X-2026.12.01-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "8aee8537d2d45b6f4131751d46cd608751abf6bdc2f5481d88c81f55ade33746"
+aarch64-linux = "0876016a68b9e58ea7f1bb90f60b5329ce113407f4b79ee4a9e5c70f95c6e5e4"
+
+[sha256]
+x86_64-linux  = "611eb29edd6c22a5c992dfdee3d668a4dcb7f5c90f790407a3f75a31a0d2790e"
+aarch64-linux = "ef18fa47dd17269f3b16ece97bd5617f5dc935367b56847535ad379ca4a6e236"
+
+[size]
+x86_64-linux  = 75586650
+aarch64-linux = 72561344
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/joncampbell123/dosbox-x/master/COPYING"
+to     = "LICENSE"

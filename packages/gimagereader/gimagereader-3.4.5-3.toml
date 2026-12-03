@@ -1,0 +1,22 @@
+version = "3.4.5-3"
+date    = "2026-12-02T07:38:53Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/gImageReader-AppImage/releases/download/3.4.5-3%402026-12-02_1796197132/gImageReader-3.4.5-3-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/gImageReader-AppImage/releases/download/3.4.5-3%402026-12-02_1796197132/gImageReader-3.4.5-3-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "343bde155f2cfd791c1c8ed8fafa71595768f57df8f6fb4b4678f25f3a8fa824"
+aarch64-linux = "368a162b53fa40368fb591143d46b21116523361754b9612d0b0debc496304e5"
+
+[sha256]
+x86_64-linux  = "8a75e985d1ad3d95cdeda9dc54b3f61c953d07535cc39805c0bd72b6302b7a7a"
+aarch64-linux = "cb6918c4415ef7ce205538703c2dfffdafa11260d89773e3de040bf70f9dbfb8"
+
+[size]
+x86_64-linux  = 74675633
+aarch64-linux = 74289941
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/manisandro/gImageReader/master/COPYING"
+to     = "LICENSE"

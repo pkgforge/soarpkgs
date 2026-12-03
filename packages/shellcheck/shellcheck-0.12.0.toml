@@ -1,0 +1,22 @@
+version = "0.12.0"
+date    = "2026-12-03T04:47:02Z"
+
+[url]
+x86_64-linux  = "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.x86_64.tar.xz"
+aarch64-linux = "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.aarch64.tar.xz"
+riscv64-linux = "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.riscv64.tar.xz"
+
+[blake3]
+x86_64-linux  = "0590037ce2ba2567d314d80a8a371f156262c87c226db6fcbc0479bfae576653"
+aarch64-linux = "13b8819bf3b8d95e50c936552ff395e72de9ff986f86b3276c94e2ec21337ad4"
+riscv64-linux = "33f51f841c40f026f00050a7664eddf74e96b1f58a1446e81db40972703abad7"
+
+[sha256]
+x86_64-linux  = "28827970d4166f58329182a0593f506ea54b40e34f18414ff43392baff9dc754"
+aarch64-linux = "ce1d8583a588c1065afc6808ee2d80746d463228323281e625300b3c5df35491"
+riscv64-linux = "c914d84906c0e0d6036827e4d53737b2b828ff443c910b2b8e1ac4e2048c1742"
+
+[size]
+x86_64-linux  = 1446328
+aarch64-linux = 1474756
+riscv64-linux = 1829828

@@ -1,0 +1,22 @@
+version = "9.1-2"
+date    = "2026-12-02T07:40:57Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/ffmpeg-AppImage/releases/download/9.1-2%402026-12-02_1796197256/ffmpeg-9.1-2-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/ffmpeg-AppImage/releases/download/9.1-2%402026-12-02_1796197256/ffmpeg-9.1-2-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "cdc5d3ff8fa8dacf2eb3cc890811079bc43df35351987fcdd5141922a16637a6"
+aarch64-linux = "ad4d099e86970ce5f8cb7907e1d373bde5caacb01f3754cf36c93cb9b40b4fbe"
+
+[sha256]
+x86_64-linux  = "f2b0327166192f818c8163a983fab0e69ff5095440a17cf1af1e4675e787b646"
+aarch64-linux = "bc81f4d9f0d60afbef73fd912f3ca0c5171bc7abcf0911a3441961536c864919"
+
+[size]
+x86_64-linux  = 64275879
+aarch64-linux = 57937222
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/FFmpeg/FFmpeg/master/COPYING.GPLv3"
+to     = "LICENSE"
