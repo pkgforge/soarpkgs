@@ -1,0 +1,29 @@
+[pkg]
+name        = "micro"
+type        = "static"
+description = "Modern and intuitive terminal-based text editor"
+homepage    = ["https://micro-editor.github.io", "https://github.com/micro-editor/micro"]
+license     = ["MIT"]
+maintainer  = ["QaidVoid (contact@qaidvoid.dev)"]
+category    = ["ConsoleOnly", "TextEditor", "Utility"]
+repology    = ["micro"]
+
+[host]
+supported = ["x86_64-linux", "aarch64-linux"]
+
+[update]
+strategy     = "github-releases"
+repo         = "micro-editor/micro"
+strip-prefix = "v"
+
+[source.url]
+x86_64-linux  = "https://github.com/micro-editor/micro/releases/download/v${version}/micro-${version}-linux64-static.tar.gz"
+aarch64-linux = "https://github.com/micro-editor/micro/releases/download/v${version}/micro-${version}-linux-arm64.tar.gz"
+
+[source.install]
+"micro-${version}/micro"               = "bin/micro"
+"micro-${version}/LICENSE"             = "LICENSE"
+"micro-${version}/LICENSE-THIRD-PARTY" = "LICENSE-THIRD-PARTY"
+"micro-${version}/micro.1"             = "share/man/man1/micro.1"
+"micro-${version}/micro.desktop"       = "share/applications/micro.desktop"
+"micro-${version}/micro.svg"           = "share/icons/hicolor/scalable/apps/micro.svg"
