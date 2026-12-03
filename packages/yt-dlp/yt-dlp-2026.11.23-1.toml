@@ -1,0 +1,22 @@
+version = "2026.11.23-1"
+date    = "2026-12-02T07:38:43Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/download/2026.11.23-1%402026-12-02_1796197122/yt-dlp-2026.11.23-1-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/download/2026.11.23-1%402026-12-02_1796197122/yt-dlp-2026.11.23-1-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "a0ae3960c6058db87698fad0bf4b620e4dc7411ac66dfb27a31e807a8870068d"
+aarch64-linux = "99539696b52c2e0c8e569da9df0122ebbc156ac7ebf1927eb174d3c28b3e72ae"
+
+[sha256]
+x86_64-linux  = "d7e4a8cc9acbd38a40e95382ddd2feea74270c89a29cc98baec75fa010ac4790"
+aarch64-linux = "23f6b49756348cebecb6de0c5da6ea5482a54756b4a111d62b2bdb6518324f9b"
+
+[size]
+x86_64-linux  = 21157787
+aarch64-linux = 20872064
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/yt-dlp/yt-dlp/refs/heads/master/LICENSE"
+to     = "LICENSE"

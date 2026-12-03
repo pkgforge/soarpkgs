@@ -1,0 +1,22 @@
+version = "26.03.1-2"
+date    = "2026-12-02T07:40:26Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/download/26.03.1-2%402026-12-02_1796197224/Video_Trimmer-26.03.1-2-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/download/26.03.1-2%402026-12-02_1796197224/Video_Trimmer-26.03.1-2-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "f6c3e324546cd48dc1c6619ffec7e5a9dd4c8a3f8b6755d0d3257a4ed3b124a1"
+aarch64-linux = "5132ba1221846454fc3e368f8d7aa882b0718bfd0a5c6cad87b809d636c71cb6"
+
+[sha256]
+x86_64-linux  = "1afdfdeb0748e7bab36c0ed821f17620c3b91615b43e762febcea928596f3816"
+aarch64-linux = "747b86567aee7fc07cf958df22b973e51cbfe371856abd6d76a94f2ea3790848"
+
+[size]
+x86_64-linux  = 109942373
+aarch64-linux = 100666851
+
+[[extra]]
+url    = "https://gitlab.gnome.org/YaLTeR/video-trimmer/-/raw/main/COPYING"
+to     = "LICENSE"

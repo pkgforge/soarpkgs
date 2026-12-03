@@ -1,0 +1,22 @@
+version = "1.1.8-3"
+date    = "2026-12-02T07:40:28Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/Rewaita-AppImage/releases/download/1.1.8-3%402026-12-02_1796197226/Rewaita-1.1.8-3-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/Rewaita-AppImage/releases/download/1.1.8-3%402026-12-02_1796197226/Rewaita-1.1.8-3-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "ec3d5e9672262c8e545e013380a7c1761e72a5d5edf8363c2ec92f968b0fbb17"
+aarch64-linux = "a2c8fa19cbbe38c6c2683b505f199d44bf463afd8eabae41effacc8a8b32ec1e"
+
+[sha256]
+x86_64-linux  = "43dc97e6038f132a4853f34b1f324e36b0f7caa950bb5e52403b74a028773032"
+aarch64-linux = "ccfcfb8278586e9dc96d6386c26895c1e058799dd8caead5e0ef0f1b186cbf88"
+
+[size]
+x86_64-linux  = 59143103
+aarch64-linux = 55990033
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/SwordPuffin/Rewaita/main/COPYING"
+to     = "LICENSE"
