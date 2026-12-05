@@ -1,0 +1,26 @@
+version = "2.4.3"
+date    = "2026-12-04T09:35:20Z"
+
+[url]
+x86_64-linux  = "https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-amd64.tar.gz"
+aarch64-linux = "https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-arm64.tar.gz"
+riscv64-linux = "https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-riscv64.tar.gz"
+
+[blake3]
+x86_64-linux  = "63d803fd2b07750d1be97ef0017d94334fbc5099103ac4a581beef879d9759cb"
+aarch64-linux = "e831f508ceb764e49737ccd3b63a9ee3201fd055bb46dfa14c31d74f2e723f80"
+riscv64-linux = "e1713f8acfaa2696f6093a337cd269b52ccbbab9b883a8342bd527b19742ec8f"
+
+[sha256]
+x86_64-linux  = "d1a82bae6efc4f69bc00e891d958ff7b477b51d4b3c07ea257c00f35acfa1ddd"
+aarch64-linux = "61380fec4fc6aeba88ce32137e15b6856cfaacdce1ffa3f55dc8efde3fe21336"
+riscv64-linux = "ce3baed73f320db4f9b62f43ae606c19884a2c3c4c652df33002aac5e40d4000"
+
+[size]
+x86_64-linux  = 12236246
+aarch64-linux = 10962025
+riscv64-linux = 11412291
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/containerd/nerdctl/main/LICENSE"
+to     = "LICENSE"

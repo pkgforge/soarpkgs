@@ -1,0 +1,21 @@
+version = "6f2f591b0"
+
+[url]
+x86_64-linux  = "https://github.com/Vita3K/Vita3K/releases/download/continuous/Vita3K-x86_64.AppImage"
+aarch64-linux = "https://github.com/Vita3K/Vita3K/releases/download/continuous/Vita3K-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "9424da1d3eb1a90da8c717483e3bfd3751f26b7060e313846750c45a7c464d8b"
+aarch64-linux = "52c323d7f540ba18ac0466b54b6384b9cab0e9fddc9771a40854c8baf3639878"
+
+[sha256]
+x86_64-linux  = "e2fea2cddc9179e346e5f32a3d44e33faade84d5f43f61f2380ad6bd4ac6ac07"
+aarch64-linux = "6b58b0f60b589aa8705a1cb73ea837e0eb940fad8cc8ba95b9c4e059a5caece7"
+
+[size]
+x86_64-linux  = 90904235
+aarch64-linux = 91376483
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/Vita3K/Vita3K/master/COPYING.txt"
+to     = "LICENSE"

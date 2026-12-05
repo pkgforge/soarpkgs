@@ -1,0 +1,22 @@
+version = "11.6.9"
+date    = "2026-12-05T10:46:15Z"
+
+[url]
+x86_64-linux  = "https://github.com/schollz/croc/releases/download/v11.6.9/croc_v11.6.9_Linux-64bit.tar.gz"
+aarch64-linux = "https://github.com/schollz/croc/releases/download/v11.6.9/croc_v11.6.9_Linux-ARM64.tar.gz"
+riscv64-linux = "https://github.com/schollz/croc/releases/download/v11.6.9/croc_v11.6.9_Linux-RISCV64.tar.gz"
+
+[blake3]
+x86_64-linux  = "b0ebfc21bae364869330fe1e174e846439c5815da936ba24d0f4d4715d5596e3"
+aarch64-linux = "dd780d34e1e5519db6e483bb5583f09624a2a4b93a35f5949eefcdbc461c5608"
+riscv64-linux = "bf9ab3ce5464463a95960a4dae57278be22afe5a0441da334a1dfb39055d86ac"
+
+[sha256]
+x86_64-linux  = "a494d3efacb33cf4f80144f6cba8d60a6e97301a333206195ced2eeccf8bb3a4"
+aarch64-linux = "1ec8cb663340aebf61cbf2bc761b04561ac269fe5dc54f1fb9aabcdfb26dc336"
+riscv64-linux = "4b79af9ec65e4b6089d80c5f2db684ca133f07bb147039777454147e38ad7afc"
+
+[size]
+x86_64-linux  = 12802984
+aarch64-linux = 11552054
+riscv64-linux = 12039428
