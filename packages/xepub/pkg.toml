@@ -1,0 +1,21 @@
+[pkg]
+name        = "xepub"
+type        = "appimage"
+description = "TODO: one-line description"
+homepage    = ["https://github.com/pkgforge-dev/Xepub-AppImage"]
+license     = ["TODO"]
+maintainer  = ["TODO <you@example.com>"]
+category    = ["TODO"]
+repology    = ["TODO"]
+
+[host]
+supported = ["x86_64-linux", "aarch64-linux"]
+
+[update]
+strategy = "github-releases"
+repo     = "pkgforge-dev/Xepub-AppImage"
+tag-suffix = "strip"
+
+[source]
+github = "pkgforge-dev/Xepub-AppImage"
+glob   = "*${arch}*.appimage"
