@@ -15,9 +15,9 @@ for a in arches {
     arch = a
     url  = "https://github.com/rhysd/actionlint/releases/download/v#{self.version}/actionlint_#{self.version}_linux_#{goarch(a)}.tar.gz"
     install {
-      "LICENSE.txt"  = "LICENSE.txt"
-      actionlint     = "bin/actionlint"
-      "actionlint.1" = "share/man/man1/actionlint.1"
+      "LICENSE.txt"      = "LICENSE.txt"
+      actionlint         = "bin/actionlint"
+      "man/actionlint.1" = "share/man/man1/actionlint.1"
     }
   }
 }
