@@ -1,0 +1,17 @@
+name        = "gcap2026"
+description = "Brazilian Federal Revenue capital gains tax program GCAP 2026"
+homepage    = ["https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/download/pgd/gcap"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Office, Finance]
+
+update github { repo = "pkgforge-dev/GCAP2026-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

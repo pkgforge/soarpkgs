@@ -1,0 +1,17 @@
+date = "2026-10-21T05:15:40Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Aerofoil-AppImage/releases/download/ba2a3628d%402026-10-21_1792559739/Aerofoil-ba2a3628d-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "04c2e7efaaa88e22411d20914db5fdc5c8448dfc04d5173e00fb56062411fc75"
+  sha256 = "79d124de1f1c8aedae41fd8bc38ddcfd05e3435b9d7255d7b8f73081585d9e97"
+  size   = 28861520
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Aerofoil-AppImage/releases/download/ba2a3628d%402026-10-21_1792559739/Aerofoil-ba2a3628d-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "7730c51dbebaa62c1a821588698b331773d4ce6ec040ebc31f5455dfe0ae976b"
+  sha256 = "e1be70992608ed6655293480de43f47638774615df38508ef4d54848105dee20"
+  size   = 27784586
+}

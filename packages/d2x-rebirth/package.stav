@@ -1,0 +1,20 @@
+name        = "d2x-rebirth"
+description = "Source port of Descent 2 with enhanced graphics and modern OS support"
+homepage    = ["https://www.dxx-rebirth.com", "https://github.com/dxx-rebirth/dxx-rebirth"]
+license     = "LicenseRef-Custom"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame]
+repology    = ["d2x-rebirth"]
+
+update github { repo = "pkgforge-dev/D2X-Rebirth-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/dxx-rebirth/dxx-rebirth", path = "COPYING.txt" }

@@ -1,0 +1,21 @@
+name        = "classicimageviewer"
+description = "A simple and fast image viewer and editor for Linux, BSDs and MacOS"
+homepage    = ["https://github.com/classicimageviewer/ClassicImageViewer"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Graphics, Viewer, RasterGraphics]
+repology    = ["classicimageviewer"]
+
+update github {
+  repo = "pkgforge-dev/ClassicImageViewer-AppImage-Enhanced"
+  tag  = r"([^@]+)(?:@.*)?"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,20 @@
+name        = "walk"
+description = "Terminal file manager"
+homepage    = ["https://github.com/antonmedv/walk"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, FileManager, Utility]
+repology    = ["walk-file-manager"]
+
+update github { repo = "antonmedv/walk" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/antonmedv/walk/releases/download/v#{self.version}/walk_linux_#{goarch(a)}"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/antonmedv/walk", path = "LICENSE" }

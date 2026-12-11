@@ -1,0 +1,18 @@
+name        = "chrome"
+description = "Google Chrome web browser"
+homepage    = ["https://www.google.com/chrome", "https://github.com/pkgforge-dev/Chrome-Appimage"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Network, WebBrowser]
+repology    = ["google-chrome"]
+
+update github { repo = "pkgforge-dev/Chrome-Appimage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

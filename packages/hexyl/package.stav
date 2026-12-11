@@ -1,0 +1,25 @@
+name        = "hexyl"
+description = "A command-line hex viewer"
+homepage    = ["https://github.com/sharkdp/hexyl"]
+license     = "MIT OR Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Utility]
+repology    = ["hexyl"]
+
+update github { repo = "sharkdp/hexyl" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/sharkdp/hexyl/releases/download/v#{self.version}/hexyl-v#{self.version}-#{a}-unknown-linux-musl.tar.gz"
+    root = "hexyl-v#{self.version}-#{a}-unknown-linux-musl"
+    install {
+      "LICENSE-APACHE" = "LICENSE-APACHE"
+      "LICENSE-MIT"    = "LICENSE-MIT"
+      hexyl            = "bin/hexyl"
+      "hexyl.1"        = "share/man/man1/hexyl.1"
+    }
+  }
+}

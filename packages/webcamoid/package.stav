@@ -1,0 +1,18 @@
+name        = "webcamoid"
+description = "Webcam suite"
+homepage    = ["https://webcamoid.github.io", "https://github.com/pkgforge-dev/Webcamoid-AppImage"]
+license     = "GPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [AudioVideo, Video]
+repology    = ["webcamoid"]
+
+update github { repo = "pkgforge-dev/Webcamoid-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

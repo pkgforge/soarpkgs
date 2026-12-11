@@ -1,0 +1,17 @@
+name        = "12to11"
+description = "Tool for running Wayland applications on an X server"
+homepage    = ["https://git.linuxping.win/12to11/12to11"]
+license     = "GPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [System, Utility]
+
+update github { repo = "pkgforge-dev/12to11-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

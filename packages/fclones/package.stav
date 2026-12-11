@@ -1,0 +1,22 @@
+name        = "fclones"
+description = "Efficient duplicate file finder"
+homepage    = ["https://github.com/pkolaczk/fclones"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, FileTools, Utility]
+repology    = ["fclones"]
+
+update github { repo = "pkolaczk/fclones" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch    = a
+    url     = "https://github.com/pkolaczk/fclones/releases/download/v#{self.version}/fclones-#{self.version}-linux-musl-#{a}.tar.gz"
+    root    = "target"
+    install = { "#{a}-unknown-linux-musl/release/fclones" = "bin/fclones" }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/pkolaczk/fclones", path = "LICENSE" }

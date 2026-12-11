@@ -1,0 +1,18 @@
+name        = "obsidian"
+description = "Powerful knowledge base and note-taking app on top of local Markdown files"
+homepage    = ["https://obsidian.md"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Office, Utility, TextEditor]
+repology    = ["obsidian"]
+
+update github { repo = "pkgforge-dev/Obsidian-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

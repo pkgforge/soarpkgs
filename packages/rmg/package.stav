@@ -1,0 +1,18 @@
+name        = "rmg"
+description = "Rosalie's Mupen GUI - N64 emulator frontend"
+homepage    = ["https://github.com/Rosalie241/RMG"]
+license     = "GPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [Emulator, Game]
+repology    = ["rmg"]
+
+update github { repo = "pkgforge-dev/RMG-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

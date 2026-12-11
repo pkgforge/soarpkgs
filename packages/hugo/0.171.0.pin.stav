@@ -1,0 +1,17 @@
+date = "2026-11-30T14:43:36Z"
+
+artifact x86_64 {
+  url    = "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_linux-amd64.tar.gz"
+  format = binary
+  blake3 = "cceacdc63e9b3fa1b24167b57f9192cc97bc8b4e9526b7ff90a1ba069dec3a31"
+  sha256 = "1529ee0f88812ade2f8b3dbea82f5947e39af2e95e1d68b2c184deb066180150"
+  size   = 21361510
+}
+
+artifact aarch64 {
+  url    = "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_linux-arm64.tar.gz"
+  format = binary
+  blake3 = "3f2c5170760d22c0a35027faa5af38f9e713567247fc127ebfcb9e6369022595"
+  sha256 = "73721007354eb6f56ea8945d48b7b9020c29f2a61436d24913dfd93cdd896741"
+  size   = 19711051
+}

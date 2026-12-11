@@ -1,0 +1,20 @@
+name        = "mkcert"
+description = "Simple zero-config tool to make locally trusted development certificates"
+homepage    = ["https://github.com/FiloSottile/mkcert"]
+license     = "BSD-3-Clause"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Security]
+repology    = ["mkcert"]
+
+update github { repo = "FiloSottile/mkcert" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/FiloSottile/mkcert/releases/download/v#{self.version}/mkcert-v#{self.version}-linux-#{goarch(a)}"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/FiloSottile/mkcert", path = "LICENSE" }

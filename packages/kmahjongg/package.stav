@@ -1,0 +1,18 @@
+name        = "kmahjongg"
+description = "A tile matching mahjong solitaire game for one or two players"
+homepage    = ["https://apps.kde.org/kmahjongg", "https://invent.kde.org/games/kmahjongg"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Game]
+repology    = ["kmahjongg"]
+
+update github { repo = "pkgforge-dev/KMahjongg-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

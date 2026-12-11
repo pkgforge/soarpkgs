@@ -1,0 +1,20 @@
+name        = "neko-project-ii-kai"
+description = "NEC PC-9801 series emulator (Neko Project II Kai fork)"
+homepage    = ["https://github.com/AZO234/NP2kai"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+repology    = ["np2kai"]
+
+update github { repo = "pkgforge-dev/Neko-Project-II-Kai-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/AZO234/NP2kai", path = "LICENSE" }

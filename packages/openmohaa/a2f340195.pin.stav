@@ -1,0 +1,17 @@
+date = "2026-10-26T06:01:26Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/OpenMoHAA-AppImage/releases/download/a2f340195%402026-10-26_1792994484/OpenMoHAA-a2f340195-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "f8754bfdb846409bedd1320455407a04a7b9d88f352da4ac2fb8000e71a889e8"
+  sha256 = "68b19789407b7e98aced6df383c85c8a8b43ae1ec210a29cb91ca8867b3c05a3"
+  size   = 23333179
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/OpenMoHAA-AppImage/releases/download/a2f340195%402026-10-26_1792994484/OpenMoHAA-a2f340195-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "53cfcfa8c15c48da9537a2a86c31cfef85bf0071e103fd027062eb32012e0827"
+  sha256 = "6b6a0a729620f10bbf16088eaa67f9160a546190dbf4ca702834f0b8380b6c3f"
+  size   = 22233315
+}

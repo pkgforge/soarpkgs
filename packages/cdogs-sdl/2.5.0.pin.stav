@@ -1,0 +1,17 @@
+date = "2026-12-02T07:41:47Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/C-Dogs_SDL-AppImage/releases/download/2.5.0%402026-12-02_1796197305/C-Dogs_SDL-2.5.0-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "3f8b57e7b33ab28ad723ff7254d86f53e77958663deb796d9bf4211729f71436"
+  sha256 = "b6378bea3b96bdaebd4a6d28f48c0c8046850620d586c48a3815c9ff93772cb0"
+  size   = 45775911
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/C-Dogs_SDL-AppImage/releases/download/2.5.0%402026-12-02_1796197305/C-Dogs_SDL-2.5.0-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "8463a0671972862664269157bd15a45a6f7cb12107113de582dba3672de60577"
+  sha256 = "001e389a6ecebb20c88ccf9bcef9ba8537cc32719906c54fe97a25e4702ac325"
+  size   = 45036588
+}

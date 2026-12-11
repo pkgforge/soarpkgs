@@ -1,0 +1,17 @@
+date = "2026-11-15T08:12:02Z"
+
+artifact x86_64 {
+  url    = "https://github.com/onelf-pkgs/ventoy/releases/download/v1.1.18-8/ventoy-x86_64.onelf"
+  format = onelf
+  blake3 = "6137dc2c3d0d57c4ca1de45859e0d1c19e7ca471f4c733945766dc0274950309"
+  sha256 = "cb064ee860bb87497d43476bdd351f48ef9b660dd112231c0054d2d818dd6874"
+  size   = 24620832
+}
+
+artifact aarch64 {
+  url    = "https://github.com/onelf-pkgs/ventoy/releases/download/v1.1.18-8/ventoy-aarch64.onelf"
+  format = onelf
+  blake3 = "ef9a5835a92b6f8b28801647d254196003908cfb4ff199c6deeb82cb8f5d622b"
+  sha256 = "63e0c97873f0314b923a6f97e86ecc5ba356f935a0cd9e4284ff49207cce7c77"
+  size   = 23289203
+}

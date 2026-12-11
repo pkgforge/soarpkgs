@@ -1,0 +1,17 @@
+date = "2026-09-11T02:38:48Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/ITR2025-AppImage/releases/download/1.8%402026-09-11_1789094327/ITR_2025-1.8-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "06449c27dd93a1858741915dea41d5a310677b8a0c43288ace312e1124cf8fb6"
+  sha256 = "4d78497fdec06f06c55ac89ab7986771d51faa00854eb9d2abcca3c46d2d98fa"
+  size   = 97683677
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/ITR2025-AppImage/releases/download/1.8%402026-09-11_1789094327/ITR_2025-1.8-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "f6681a9d7671d610abfca3f65f7c6248b41df3287bc7a250a901af78984b42d1"
+  sha256 = "97c2da8c97bb0bdbc742baac15334edf203b20e43595eaa73f9aef0ab7d7cf22"
+  size   = 97899433
+}

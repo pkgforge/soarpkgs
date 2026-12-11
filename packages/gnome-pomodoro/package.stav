@@ -1,0 +1,21 @@
+name        = "gnome-pomodoro"
+description = "Time management utility for GNOME"
+homepage    = [
+  "https://gnomepomodoro.org",
+  "https://github.com/pkgforge-dev/gnome-pomodoro-appimage",
+]
+license     = "GPL-3.0-only"
+maintainer  = [psadi]
+category    = [Clock, GNOME, Utility]
+repology    = ["gnome-pomodoro"]
+
+update github { repo = "pkgforge-dev/gnome-pomodoro-appimage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

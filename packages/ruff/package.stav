@@ -1,0 +1,39 @@
+name        = "ruff"
+description = "Extremely fast Python linter and code formatter, written in Rust"
+homepage    = ["https://github.com/astral-sh/ruff"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["ruff-python-linter"]
+source      = "https://github.com/astral-sh/ruff"
+
+update github { repo = "pkgforge/builds", tag = r"ruff-v?(\d.*)" }
+
+artifact x86_64 {
+  arch = x86_64
+  url  = "https://github.com/astral-sh/ruff/releases/download/#{self.version}/ruff-x86_64-unknown-linux-musl.tar.gz"
+  root = "ruff-x86_64-unknown-linux-musl"
+  install {
+    ruff = "bin/ruff"
+  }
+}
+
+artifact aarch64 {
+  arch = aarch64
+  url  = "https://github.com/astral-sh/ruff/releases/download/#{self.version}/ruff-aarch64-unknown-linux-musl.tar.gz"
+  root = "ruff-aarch64-unknown-linux-musl"
+  install {
+    ruff = "bin/ruff"
+  }
+}
+
+artifact riscv64 {
+  arch = riscv64
+  url  = "https://github.com/pkgforge/builds/releases/download/ruff-#{self.version}/ruff-#{self.version}-riscv64-linux.tar.gz"
+  install {
+    ruff    = "bin/ruff"
+    LICENSE = "LICENSE"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/astral-sh/ruff", path = "LICENSE" }

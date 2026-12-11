@@ -1,0 +1,21 @@
+date = "2026-12-02T07:39:42Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/D1X-Rebirth-AppImage/releases/download/3155f19a3%402026-12-02_1796197181/D1X-Rebirth-3155f19a3-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "81f0415dd24ef3ea9bfe0617993b2ef8b39a41d315e5d5064d4077e4e95c7922"
+  sha256 = "baf47034edc1354204b8b93841c49ce9213da66887923af74922bb52a1c61c44"
+  size   = 97993911
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/D1X-Rebirth-AppImage/releases/download/3155f19a3%402026-12-02_1796197181/D1X-Rebirth-3155f19a3-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "386c67f410dad314b87631f38f6b9e6d7b39acb6dffd136920465b4e95756526"
+  sha256 = "b7aa2a7c99b9b4e4186935e77d5c1c401b496c8601984ffa43327611df776b9d"
+  size   = 97274727
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/dxx-rebirth/dxx-rebirth/master/COPYING.txt"
+}

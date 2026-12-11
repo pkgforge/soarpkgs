@@ -1,0 +1,20 @@
+name        = "classicube"
+description = "A custom Minecraft Classic compatible client written in C from scratch"
+homepage    = ["https://www.classicube.net", "https://github.com/ClassiCube/ClassiCube"]
+license     = "BSD-3-Clause"
+maintainer  = [qaidvoid]
+category    = [Game, AdventureGame]
+repology    = ["classicube"]
+
+update github { repo = "pkgforge-dev/ClassiCube-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/ClassiCube/ClassiCube", path = "license.txt" }

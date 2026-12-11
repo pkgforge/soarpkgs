@@ -1,0 +1,17 @@
+date = "2026-12-02T07:34:35Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Denise-AppImage/releases/download/2.9%402026-12-02_1796196873/Denise-2.9-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "6a18448b7a48a7e12be5fdcfed4bf18f81c56257877e1bdacb313601ca3892be"
+  sha256 = "1361c2bf10032aa5a4851b32086b9ff797b3a8c7b8fc317da83e0ba5b6e8b4c8"
+  size   = 45449604
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Denise-AppImage/releases/download/2.9%402026-12-02_1796196873/Denise-2.9-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "ea44ecdc5618f922da9b4c6b5d79623a95e0734e5c9df7a5b3600d26f7269086"
+  sha256 = "a5e117ee0c9f4d2ee4f447816e26a982a4e6299d5666f4d1b6ea3a08c84d85c8"
+  size   = 44367293
+}

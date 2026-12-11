@@ -1,0 +1,17 @@
+date = "2026-10-22T17:13:39Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Amarok-AppImage/releases/download/3.3.3-1%402026-10-22_1792689217/Amarok-3.3.3-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "0db660511b4f7364367688806c666a5f2d11128aaadb410f7bffd11bc462ea2e"
+  sha256 = "daaa2eaf177fcbf9309675320af795a93df381dd5a2479ac1e2880bcd7a044c5"
+  size   = 205144875
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Amarok-AppImage/releases/download/3.3.3-1%402026-10-22_1792689217/Amarok-3.3.3-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "c46d97f2c2b9443b3a1e32f24dc963df5421839aac91d451eeadae721a4b0887"
+  sha256 = "4175046eb5bc206b9e04cdbdd7cb9267805b69f4dcf6a7924e769931f08b3619"
+  size   = 198669005
+}

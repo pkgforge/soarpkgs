@@ -1,0 +1,18 @@
+name        = "signal-desktop"
+description = "Private, simple, and secure messenger"
+homepage    = ["https://signal.org", "https://github.com/signalapp/signal-desktop"]
+license     = "AGPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Chat, InstantMessaging, Network]
+repology    = ["signal-desktop"]
+
+update github { repo = "pkgforge-dev/Signal-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

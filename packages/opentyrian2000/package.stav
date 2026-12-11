@@ -1,0 +1,18 @@
+name        = "opentyrian2000"
+description = "Open-source port of the DOS shoot-em-up Tyrian 2000"
+homepage    = ["https://github.com/KScl/opentyrian2000"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ArcadeGame, ActionGame]
+repology    = ["opentyrian2000"]
+
+update github { repo = "pkgforge-dev/OpenTyrian2000-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,18 @@
+name        = "libation"
+description = "Audible audiobook library manager and downloader"
+homepage    = ["https://getlibation.com", "https://github.com/rmcrackan/Libation"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Audio, Utility, AudioVideo]
+repology    = ["libation"]
+
+update github { repo = "pkgforge-dev/Libation-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

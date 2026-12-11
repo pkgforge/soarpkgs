@@ -1,0 +1,17 @@
+date = "2026-12-02T04:04:08Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage/releases/download/51.1-1%402026-12-02_1796184246/Calculator-51.1-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "37e16788678edef0bd817a7bc968f93e28096baedce8eb0a24020f1aac95114b"
+  sha256 = "790cd86532c3dc963deb1c3bf79ddaa7fa8a0f64c31357ffc89794dbd7519de8"
+  size   = 33867521
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage/releases/download/51.1-1%402026-12-02_1796184246/Calculator-51.1-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "9da6bbdb904c0a672a1067f670460f48b15d0bb93de3245048bb3045e26d713d"
+  sha256 = "a210f7cf6f4476bbceabc6c259749ca13223374168dc09e737141b002b8e7e62"
+  size   = 33643194
+}

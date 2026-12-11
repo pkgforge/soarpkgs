@@ -1,0 +1,18 @@
+name        = "clapper"
+description = "Modern media player built with GTK4 and GStreamer"
+homepage    = ["https://github.com/Rafostar/clapper"]
+license     = "GPL-3.0-only"
+maintainer  = [fiftydinar]
+category    = [AudioVideo, Player]
+repology    = ["clapper"]
+
+update github { repo = "pkgforge-dev/Clapper-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

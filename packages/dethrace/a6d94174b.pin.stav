@@ -1,0 +1,17 @@
+date = "2026-10-24T02:51:04Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/dethrace-AppImage/releases/download/a6d94174b%402026-10-24_1792810263/dethrace-a6d94174b-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "516cb5e44244624448f2f07bea55df788719d22575f06204d9badd9febcce8c3"
+  sha256 = "fc3182501af0da5ed0d3f1902ab649e9a035db8a3ad4cd4787ae57100e514125"
+  size   = 25148758
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/dethrace-AppImage/releases/download/a6d94174b%402026-10-24_1792810263/dethrace-a6d94174b-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "4744274259d637c3dd46e1ac0d7db352e6ce4060220768caedd651f2bf227da8"
+  sha256 = "062f04c58be338b808e49bf6d41b7b61e75e1d3b4edf3ee94eb078209ee2696f"
+  size   = 26045553
+}

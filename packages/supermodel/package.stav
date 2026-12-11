@@ -1,0 +1,18 @@
+name        = "supermodel"
+description = "Official Sega Model 3 arcade machine emulator"
+homepage    = ["https://supermodel3.com", "https://github.com/trzy/Supermodel"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+repology    = ["supermodel"]
+
+update github { repo = "pkgforge-dev/Supermodel-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

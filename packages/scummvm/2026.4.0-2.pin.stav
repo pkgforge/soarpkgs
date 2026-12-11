@@ -1,0 +1,17 @@
+date = "2026-12-02T07:44:18Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/ScummVM-AppImage/releases/download/2026.4.0-2%402026-12-02_1796197456/ScummVM-2026.4.0-2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "55492028de735cecf9e7ab2719ca17e1adcfc89cfe5bb6e51fc7d8fb84cefca3"
+  sha256 = "d487e241cc7111711bcf05d1da77534d2f712335edb0708391f51c9244bf0071"
+  size   = 146899184
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/ScummVM-AppImage/releases/download/2026.4.0-2%402026-12-02_1796197456/ScummVM-2026.4.0-2-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "8779dc97efbd9b4a06584b0d1db44b7b005d3192af025397fd473d3dffff16f3"
+  sha256 = "086d58e51f372f0b33b94d15d1c785d6debeabe023a6e99bc83484b18b0ed709"
+  size   = 145292496
+}

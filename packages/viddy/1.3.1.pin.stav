@@ -1,0 +1,21 @@
+date = "2026-06-14T14:22:56Z"
+
+artifact x86_64 {
+  url    = "https://github.com/sachaos/viddy/releases/download/v1.3.1/viddy-v1.3.1-linux-x86_64.tar.gz"
+  format = binary
+  blake3 = "fc782d1a37735207f2aea6222b05c0cfd50be657672d97c218e43a64a83e7729"
+  sha256 = "c0406da6c19bbfbf0381a1a54cf7098a97372c15e5d64bed38e4b8be53e8455e"
+  size   = 3623684
+}
+
+artifact aarch64 {
+  url    = "https://github.com/sachaos/viddy/releases/download/v1.3.1/viddy-v1.3.1-linux-arm64.tar.gz"
+  format = binary
+  blake3 = "a4447280a8809b2d474c55a37bacddd71429141fe4252084379eb390d4c44904"
+  sha256 = "4bf88aa5443b09a49e8af55c1e92ff6148486856703b8f886e1984b0e541af4d"
+  size   = 4011615
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/sachaos/viddy/master/LICENSE"
+}

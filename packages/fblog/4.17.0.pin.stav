@@ -1,0 +1,13 @@
+date = "2025-11-03T15:02:38Z"
+
+artifact x86_64 {
+  url    = "https://github.com/brocode/fblog/releases/download/v4.17.0/fblog"
+  format = binary
+  blake3 = "004d0d41a018c518efa9d4acc58e96d70494bb4f73e9cfa88b58ac902561ebb3"
+  sha256 = "2bc0a97ae4f03ec8169f6ce1319099ac4b6f9901247f62ffc61178a7347a59e4"
+  size   = 4552008
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/brocode/fblog/master/LICENSE"
+}

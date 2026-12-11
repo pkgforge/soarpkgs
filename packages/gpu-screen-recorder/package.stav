@@ -1,0 +1,26 @@
+name        = "gpu-screen-recorder"
+description = "Screen recorder with GPU acceleration"
+homepage    = [
+  "https://git.dec05eba.com/gpu-screen-recorder",
+  "https://github.com/pkgforge-dev/gpu-screen-recorder-AppImage",
+]
+license     = "GPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [Recorder, Video]
+repology    = ["gpu-screen-recorder"]
+
+update github { repo = "pkgforge-dev/gpu-screen-recorder-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    asset      = "*#{a}*.appimage"
+    install_as = "bin/gpu-screen-recorder"
+    links {
+      "bin/gpu-screen-recorder-gtk" = "gpu-screen-recorder"
+      "bin/gsr-ui" = "gpu-screen-recorder"
+    }
+  }
+}

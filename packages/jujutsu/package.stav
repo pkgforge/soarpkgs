@@ -1,0 +1,22 @@
+name        = "jujutsu"
+description = "Git-compatible version control system"
+homepage    = ["https://github.com/jj-vcs/jj"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, RevisionControl]
+repology    = ["jujutsu"]
+
+update github { repo = "jj-vcs/jj" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/jj-vcs/jj/releases/download/v#{self.version}/jj-v#{self.version}-#{a}-unknown-linux-musl.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      jj      = "bin/jj"
+    }
+  }
+}

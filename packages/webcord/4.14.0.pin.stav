@@ -1,0 +1,21 @@
+date = "2026-12-02T07:46:37Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/WebCord-AppImage-Enhanced/releases/download/4.14.0%402026-12-02_1796197596/WebCord-4.14.0-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "269eb8739c646058eb65de43974e2470d75b765452e49ac73707abb5ca89f7e2"
+  sha256 = "1f5690bc93f0bc5fa350ef8aca4b29710b09b730835ce7367ad89011fd768bba"
+  size   = 134168444
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/WebCord-AppImage-Enhanced/releases/download/4.14.0%402026-12-02_1796197596/WebCord-4.14.0-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "1bb13cc44738d54589a42739badadabf93d77e65d697694aba87bd7bbf3f9830"
+  sha256 = "d8686d48f354e3d53f3bd257a2b5b7984d73c33fc962105c5a47acf8d69635b3"
+  size   = 134012557
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/SpacingBat3/WebCord/master/LICENSE"
+}

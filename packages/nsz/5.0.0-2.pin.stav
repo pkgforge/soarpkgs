@@ -1,0 +1,21 @@
+date = "2026-12-02T07:31:47Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/NSZ-AppImage/releases/download/5.0.0-2%402026-12-02_1796196705/NSZ-5.0.0-2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "49caf9576e313e232640e0728465a43b4fc722a2cbcc4f2b1853de94aea94841"
+  sha256 = "a05e5662c42441a4d381ebd75b049437bafa2ae4a4b6f1c2c1c21cabb496d11f"
+  size   = 47598979
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/NSZ-AppImage/releases/download/5.0.0-2%402026-12-02_1796196705/NSZ-5.0.0-2-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "b5e8cae9c00874b134a943fc07d552f79c73d3f67606f6ee3c7a75e51b852778"
+  sha256 = "2f8290bce96cce0610febdb5ec33cea1834fc6bb2bcc39bd8c02a4c078b64b75"
+  size   = 44051213
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/nicoboss/nsz/master/LICENSE.md"
+}

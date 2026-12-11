@@ -1,0 +1,18 @@
+name        = "qownnotes"
+description = "Plain-text file markdown note taking with Nextcloud/ownCloud integration"
+homepage    = ["https://www.qownnotes.org", "https://github.com/pbek/QOwnNotes"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [TextEditor, Utility]
+repology    = ["qownnotes"]
+
+update github { repo = "pkgforge-dev/QOwnNotes-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/pkgforge-dev/QOwnNotes-AppImage/releases/download/#{self.version}/QOwnNotes-#{self.version}-anylinux-#{a}.AppImage"
+  }
+}

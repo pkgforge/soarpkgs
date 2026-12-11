@@ -1,0 +1,22 @@
+name        = "curlie"
+description = "Frontend to cURL that adds the ease of use of HTTPie"
+homepage    = ["https://curlie.io"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Network, Utility]
+repology    = ["curlie"]
+
+update github { repo = "rs/curlie" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/rs/curlie/releases/download/v#{self.version}/curlie_#{self.version}_linux_#{goarch(a)}.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      curlie  = "bin/curlie"
+    }
+  }
+}

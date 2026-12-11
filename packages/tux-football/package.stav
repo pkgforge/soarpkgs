@@ -1,0 +1,21 @@
+name        = "tux-football"
+description = "Arcade-style 2D soccer game featuring Tux"
+homepage    = [
+  "https://tuxfootball.sourceforge.net/",
+  "https://sourceforge.net/projects/tuxfootball/",
+]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, SportsGame, ArcadeGame]
+repology    = ["tuxfootball"]
+
+update github { repo = "pkgforge-dev/Tux-Football-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

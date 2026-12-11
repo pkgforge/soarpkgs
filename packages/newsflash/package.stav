@@ -1,0 +1,21 @@
+name        = "newsflash"
+description = "RSS reader"
+homepage    = [
+  "https://gitlab.com/news-flash/news_flash_gtk",
+  "https://github.com/pkgforge-dev/NewsFlash-AppImage",
+]
+license     = "GPL-3.0-only"
+maintainer  = [fiftydinar]
+category    = [Feed, Network, News]
+repology    = ["newsflash"]
+
+update github { repo = "pkgforge-dev/NewsFlash-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

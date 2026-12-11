@@ -1,0 +1,33 @@
+name        = "soft-serve"
+description = "The mighty, self-hostable Git server for the command line"
+homepage    = ["https://github.com/charmbracelet/soft-serve"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Network]
+repology    = ["soft-serve"]
+
+update github { repo = "charmbracelet/soft-serve" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86_64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/charmbracelet/soft-serve/releases/download/v#{self.version}/soft-serve_#{self.version}_Linux_#{upstream_arch(a)}.tar.gz"
+    root = "soft-serve_#{self.version}_Linux_#{upstream_arch(a)}"
+    install {
+      LICENSE = "LICENSE"
+      soft = "bin/soft"
+      "completions/soft-serve.bash" = "share/bash-completion/completions/soft-serve"
+      "completions/soft-serve.fish" = "share/fish/vendor_completions.d/soft-serve.fish"
+      "manpages/soft-serve.1.gz" = "share/man/man1/soft-serve.1.gz"
+      "completions/soft-serve.zsh" = "share/zsh/site-functions/_soft-serve"
+    }
+  }
+}

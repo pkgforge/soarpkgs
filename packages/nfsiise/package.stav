@@ -1,0 +1,19 @@
+name        = "nfsiise"
+description = "Fork of the Need For Speed II SE cross-platform port with x86_64/arm64 support"
+homepage    = ["https://github.com/Link4Electronics/NFSIISE"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Game, ArcadeGame]
+
+update github { repo = "pkgforge-dev/NFSIISE-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/Link4Electronics/NFSIISE", path = "LICENSE" }

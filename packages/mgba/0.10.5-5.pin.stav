@@ -1,0 +1,21 @@
+date = "2026-12-02T07:44:22Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/download/0.10.5-5%402026-12-02_1796197460/mGBA-0.10.5-5-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "a8085ef96aa1381cb748674659a83b0d442ed057c25a4d602baa843672b3d775"
+  sha256 = "ac12437a45eed202bcfc12e89770e5b70872678b1d656505d27ff11cbc0d6359"
+  size   = 63765950
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/download/0.10.5-5%402026-12-02_1796197460/mGBA-0.10.5-5-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "79d3e698155f60fc68e1c9b93e8aa46b859f87bb65d7aab1d7f8b65ae9f5134c"
+  sha256 = "7a39c9bdf01f751754e53b022b663843e28fa1bd12ee74fd34d04d14116e8e90"
+  size   = 62254733
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/mgba-emu/mgba/master/LICENSE"
+}

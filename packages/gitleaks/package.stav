@@ -1,0 +1,28 @@
+name        = "gitleaks"
+description = "Find secrets with Gitleaks"
+homepage    = ["https://github.com/gitleaks/gitleaks"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Security, Development]
+repology    = ["gitleaks"]
+
+update github { repo = "gitleaks/gitleaks" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/gitleaks/gitleaks/releases/download/v#{self.version}/gitleaks_#{self.version}_linux_#{upstream_arch(a)}.tar.gz"
+    install {
+      LICENSE  = "LICENSE"
+      gitleaks = "bin/gitleaks"
+    }
+  }
+}

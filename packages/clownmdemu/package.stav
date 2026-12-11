@@ -1,0 +1,20 @@
+name        = "clownmdemu"
+description = "Sega Mega Drive/Genesis emulator with reference standalone frontend"
+homepage    = [
+  "https://clownacy.wordpress.com/tag/clownmdemu/",
+  "https://github.com/Clownacy/clownmdemu-frontend",
+]
+license     = "AGPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+
+update github { repo = "pkgforge-dev/ClownMDEmu-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

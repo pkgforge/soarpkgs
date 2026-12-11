@@ -1,0 +1,23 @@
+name        = "macchina"
+description = "A system information frontend with an emphasis on performance"
+homepage    = ["https://github.com/Macchina-CLI/macchina"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, System, Utility]
+repology    = ["macchina"]
+
+update github { repo = "Macchina-CLI/macchina" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/Macchina-CLI/macchina/releases/download/v#{self.version}/macchina-v#{self.version}-linux-musl-#{a}.tar.gz"
+    install {
+      macchina = "bin/macchina"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/Macchina-CLI/macchina", path = "LICENSE" }

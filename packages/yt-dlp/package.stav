@@ -1,0 +1,20 @@
+name        = "yt-dlp"
+description = "A feature-rich command-line audio/video downloader"
+homepage    = ["https://github.com/yt-dlp/yt-dlp"]
+license     = "Unlicense"
+maintainer  = [qaidvoid]
+category    = [AudioVideo, Network]
+repology    = ["yt-dlp"]
+
+update github { repo = "pkgforge-dev/yt-dlp-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/yt-dlp/yt-dlp", path = "LICENSE" }

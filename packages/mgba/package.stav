@@ -1,0 +1,20 @@
+name        = "mgba"
+description = "mGBA Game Boy Advance emulator"
+homepage    = ["https://mgba.io/", "https://github.com/mgba-emu/mgba"]
+license     = "MPL-2.0"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+repology    = ["mgba"]
+
+update github { repo = "pkgforge-dev/mGBA-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/mgba-emu/mgba", path = "LICENSE" }

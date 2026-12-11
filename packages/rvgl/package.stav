@@ -1,0 +1,18 @@
+name        = "rvgl"
+description = "A modern port of the classic 1999 R/C car racing game Re-Volt"
+homepage    = ["https://rvgl.org"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Game, ArcadeGame]
+repology    = ["rvgl"]
+
+update github { repo = "pkgforge-dev/RVGL-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

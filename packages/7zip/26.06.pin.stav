@@ -1,0 +1,17 @@
+date = "2026-11-07T11:45:33Z"
+
+artifact x86_64 {
+  url    = "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-x64.tar.xz"
+  format = binary
+  blake3 = "5d6ced3a949c6c0229c1b5a18c62bd3e5734afa672e3828e734fdecd91fa715d"
+  sha256 = "2b539cf067b2ad48e1baa5093dbaa8818b73542d1222a0ffde9dc5f2922ea62e"
+  size   = 1575552
+}
+
+artifact aarch64 {
+  url    = "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-arm64.tar.xz"
+  format = binary
+  blake3 = "bcaa0ac2c606223bdfb9c53dd6ea8f31484588afd3480dd1698e7213261bd0d8"
+  sha256 = "edcc408aacce77da5223728f2eceb5e9f6dc713b8a9df934ad21e2a7f7560627"
+  size   = 1326668
+}

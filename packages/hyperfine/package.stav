@@ -1,0 +1,28 @@
+name        = "hyperfine"
+description = "A command-line benchmarking tool"
+homepage    = ["https://github.com/sharkdp/hyperfine"]
+license     = "MIT OR Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Utility]
+repology    = ["hyperfine"]
+
+update github { repo = "sharkdp/hyperfine" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/sharkdp/hyperfine/releases/download/v#{self.version}/hyperfine-v#{self.version}-#{a}-unknown-linux-musl.tar.gz"
+    root = "hyperfine-v#{self.version}-#{a}-unknown-linux-musl"
+    install {
+      "LICENSE-APACHE" = "LICENSE-APACHE"
+      "LICENSE-MIT" = "LICENSE-MIT"
+      hyperfine = "bin/hyperfine"
+      "autocomplete/hyperfine.bash" = "share/bash-completion/completions/hyperfine"
+      "autocomplete/hyperfine.fish" = "share/fish/vendor_completions.d/hyperfine.fish"
+      "hyperfine.1" = "share/man/man1/hyperfine.1"
+      "autocomplete/_hyperfine" = "share/zsh/site-functions/_hyperfine"
+    }
+  }
+}

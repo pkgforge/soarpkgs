@@ -1,0 +1,18 @@
+name        = "aya"
+description = "Android ADB desktop app"
+homepage    = ["https://aya.liriliri.io", "https://github.com/liriliri/aya"]
+license     = "AGPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Development, Utility]
+source      = "https://github.com/liriliri/aya"
+
+update github { repo = "onelf-pkgs/aya" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/onelf-pkgs/aya/releases/download/v#{self.version}/aya-x86_64.onelf"
+  }
+}

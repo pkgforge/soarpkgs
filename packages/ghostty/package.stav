@@ -1,0 +1,22 @@
+name        = "ghostty"
+description = "Fast, native, feature-rich terminal emulator pushing modern features"
+homepage    = ["https://ghostty.org", "https://github.com/ghostty-org/ghostty"]
+license     = "MIT"
+maintainer  = [psadi]
+category    = [TerminalEmulator]
+repology    = ["ghostty"]
+
+update github { repo = "pkgforge-dev/ghostty-appimage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE {
+  url = "https://github.com/ghostty-org/ghostty/raw/918ccdba5cc65ccd1fb48a54c71306d869299441/LICENSE"
+}

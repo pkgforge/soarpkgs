@@ -1,0 +1,21 @@
+name        = "video-trimmer"
+description = "Cut out fragments of video without re-encoding"
+homepage    = [
+  "https://gitlab.gnome.org/YaLTeR/video-trimmer",
+  "https://github.com/pkgforge-dev/Video-Trimmer-AppImage",
+]
+license     = "GPL-3.0-only"
+maintainer  = [fiftydinar]
+category    = [AudioVideo, AudioVideoEditing, Video]
+repology    = ["video-trimmer"]
+
+update github { repo = "pkgforge-dev/Video-Trimmer-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

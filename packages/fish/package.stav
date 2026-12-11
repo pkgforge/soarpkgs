@@ -1,0 +1,21 @@
+name        = "fish"
+description = "The user-friendly command line shell"
+homepage    = ["https://fishshell.com"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Shell]
+repology    = ["fish"]
+
+update github { repo = "fish-shell/fish-shell" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*linux-#{a}.tar.xz"
+    install {
+      fish = "bin/fish"
+    }
+  }
+}

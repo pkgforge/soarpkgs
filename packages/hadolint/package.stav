@@ -1,0 +1,24 @@
+name        = "hadolint"
+description = "Dockerfile linter, validate inline bash"
+homepage    = ["https://github.com/hadolint/hadolint"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["hadolint"]
+
+update github { repo = "hadolint/hadolint" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86_64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/hadolint/hadolint/releases/download/v#{self.version}/hadolint-Linux-#{upstream_arch(a)}"
+  }
+}

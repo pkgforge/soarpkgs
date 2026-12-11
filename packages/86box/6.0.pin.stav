@@ -1,0 +1,17 @@
+date = "2026-12-02T04:41:47Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/86box-AppImage-Enhanced/releases/download/6.0%402026-12-02_1796186505/86Box-6.0-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "191c67503e905c1c0c54151e3b02c1435f7c124da3ea501459e8050b51940a4a"
+  sha256 = "e302aa02fc903aba992873f4e95ace80b44945a6ea445b9b72dc1e4096719af2"
+  size   = 142810093
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/86box-AppImage-Enhanced/releases/download/6.0%402026-12-02_1796186505/86Box-6.0-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "1a442a548302c192b209ec9e8652bbb2bfed86ca9c9f967a69f461c42e6b5f29"
+  sha256 = "8698caadfd07f20c53925b3e342215c303b750e25ae783ff8a654c29fc8e7b52"
+  size   = 140830818
+}

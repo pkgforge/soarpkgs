@@ -1,0 +1,23 @@
+name        = "mcfly"
+description = "Fly through your shell history"
+homepage    = ["https://github.com/cantino/mcfly"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Utility]
+repology    = ["mcfly"]
+
+update github { repo = "cantino/mcfly" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/cantino/mcfly/releases/download/v#{self.version}/mcfly-v#{self.version}-#{a}-unknown-linux-musl.tar.gz"
+    install {
+      mcfly = "bin/mcfly"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/cantino/mcfly", path = "LICENSE" }

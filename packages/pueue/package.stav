@@ -1,0 +1,24 @@
+name        = "pueue"
+description = "Manage your shell commands with a task queue"
+homepage    = ["https://github.com/Nukesor/pueue"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, System, Utility]
+repology    = ["pueue"]
+
+update github { repo = "Nukesor/pueue" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    url        = "https://github.com/Nukesor/pueue/releases/download/v#{self.version}/pueue-#{a}-unknown-linux-musl"
+    install_as = "bin/pueue"
+    extra "bin/pueued" {
+      url = "https://github.com/Nukesor/pueue/releases/download/v#{self.version}/pueued-#{a}-unknown-linux-musl"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/Nukesor/pueue", path = "LICENSE.MIT" }

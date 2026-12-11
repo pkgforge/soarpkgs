@@ -1,0 +1,33 @@
+name        = "glow"
+description = "Render markdown on the CLI"
+homepage    = ["https://github.com/charmbracelet/glow"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Utility]
+repology    = ["glow"]
+
+update github { repo = "charmbracelet/glow" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86_64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/charmbracelet/glow/releases/download/v#{self.version}/glow_#{self.version}_Linux_#{upstream_arch(a)}.tar.gz"
+    root = "glow_#{self.version}_Linux_#{upstream_arch(a)}"
+    install {
+      LICENSE                 = "LICENSE"
+      glow                    = "bin/glow"
+      "completions/glow.bash" = "share/bash-completion/completions/glow"
+      "completions/glow.fish" = "share/fish/vendor_completions.d/glow.fish"
+      "manpages/glow.1.gz"    = "share/man/man1/glow.1.gz"
+      "completions/glow.zsh"  = "share/zsh/site-functions/_glow"
+    }
+  }
+}

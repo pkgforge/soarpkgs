@@ -1,0 +1,18 @@
+name        = "reco"
+description = "An audio recorder focused on being concise and simple to use"
+homepage    = ["https://github.com/ryonakano/reco"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Audio, AudioVideo, Recorder]
+repology    = ["reco"]
+
+update github { repo = "pkgforge-dev/Reco-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

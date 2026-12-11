@@ -1,0 +1,21 @@
+name        = "dingusppc"
+description = "Emulator for PowerPC Macintosh systems"
+homepage    = [
+  "https://github.com/dingusdev/dingusppc",
+  "https://github.com/pkgforge-dev/DingusPPC-AppImage",
+]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Emulator, System]
+repology    = ["dingusppc"]
+
+update github { repo = "pkgforge-dev/DingusPPC-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

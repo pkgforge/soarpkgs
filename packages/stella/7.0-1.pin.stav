@@ -1,0 +1,17 @@
+date = "2026-12-02T07:47:35Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Stella-AppImage/releases/download/7.0-1%402026-12-02_1796197654/Stella-7.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "883cb57fbfebd5220a40e3a2c8bfe792b8e31c25d94749ee888511836c04a053"
+  sha256 = "1ae43ac3c747ebb60ba4b153a3ffe805f0ac5344c4cef3592c8bb5b7e4618cf0"
+  size   = 20330171
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Stella-AppImage/releases/download/7.0-1%402026-12-02_1796197654/Stella-7.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "4b2975c50ddbd88e6fb1c7dc1d84902718593ff75a5b3bb9b5b37ed8ae82bda9"
+  sha256 = "dc45ae1243fed45c3b0b95f2f2a6b2ca6e0e857673a160fc104784549e1618fb"
+  size   = 20360700
+}

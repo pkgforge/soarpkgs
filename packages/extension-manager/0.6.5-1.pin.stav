@@ -1,0 +1,17 @@
+date = "2026-11-01T18:31:08Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/download/0.6.5-1%402026-11-01_1793557867/Extension_Manager-0.6.5-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "c5156478c704ff039e26bcf646448a20fd9dbb1ea55ecb35cdc92816cf6e704f"
+  sha256 = "e452dc5761b0120bc15d3bdf8a179b9c7ce4130d8bd24a5eef2c6815936b611c"
+  size   = 43523576
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/download/0.6.5-1%402026-11-01_1793557867/Extension_Manager-0.6.5-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "c06b00556fb2ad8a909fdc59906912956cc8e96b520eb5ab980ef79637e63458"
+  sha256 = "cc8ec6d8f13773f00ebcff3af1ac89028c9fc513ad8429e8720b69d91adb4f85"
+  size   = 43924686
+}

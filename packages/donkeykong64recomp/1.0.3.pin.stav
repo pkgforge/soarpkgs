@@ -1,0 +1,17 @@
+date = "2026-12-02T06:42:09Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/DonkeyKong64Recomp-AppImage/releases/download/1.0.3%402026-12-02_1796193728/DK64Recompiled-1.0.3-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "e7da73d5fe31214afdbaa39f0a7b28640fb88622c888a22430253a1d448970bb"
+  sha256 = "9b03d8892792a546069ce44bbe7563214cda447b785cfe2ec4f3cc19cafc270a"
+  size   = 46712341
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/DonkeyKong64Recomp-AppImage/releases/download/1.0.3%402026-12-02_1796193728/DK64Recompiled-1.0.3-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "af0a4ffdfe984c3022b212f94e5923173d6cb89fe52bc08cf0a75e7c323ffb1a"
+  sha256 = "6cd9e37f95f7966c3adc20751e38889cbff71a67ca9ab5dcffb1d242708180be"
+  size   = 47842730
+}

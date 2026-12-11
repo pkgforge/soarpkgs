@@ -1,0 +1,18 @@
+name        = "amdgpu_top"
+description = "Tool to display AMDGPU usage"
+homepage    = ["https://github.com/Umio-Yasuno/amdgpu_top"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [System, Monitor]
+repology    = ["amdgpu-top"]
+
+update github { repo = "pkgforge/builds", tag = r"amdgpu_top-v?(\d.*)" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "amdgpu_top-#{self.version}-#{a}-linux.tar.gz"
+  }
+}

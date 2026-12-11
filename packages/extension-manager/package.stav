@@ -1,0 +1,18 @@
+name        = "extension-manager"
+description = "Manage GNOME Shell extensions"
+homepage    = ["https://github.com/mjakeman/extension-manager"]
+license     = "GPL-3.0-only"
+maintainer  = [shikakiben]
+category    = [GNOME, Settings, Utility]
+repology    = ["extension-manager"]
+
+update github { repo = "pkgforge-dev/Extension-Manager-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

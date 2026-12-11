@@ -1,0 +1,19 @@
+name        = "rsdkv3"
+description = "Decompilation of the Retro Engine (RSDKv3), playable Sonic CD (2011)"
+homepage    = ["https://github.com/RSDKModding/RSDKv3-Decompilation"]
+license     = "LicenseRef-Custom"
+maintainer  = [qaidvoid]
+category    = [Game, ArcadeGame, ActionGame]
+
+update github { repo = "pkgforge-dev/RSDKv3-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/RSDKModding/RSDKv3-Decompilation", path = "LICENSE.md" }

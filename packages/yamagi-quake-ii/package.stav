@@ -1,0 +1,18 @@
+name        = "yamagi-quake-ii"
+description = "Enhanced Quake II source port with modern features and bug fixes"
+homepage    = ["https://www.yamagi.org/quake2", "https://github.com/yquake2/yquake2"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame, Shooter]
+repology    = ["yamagi-quake2"]
+
+update github { repo = "pkgforge-dev/Yamagi-Quake-II-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

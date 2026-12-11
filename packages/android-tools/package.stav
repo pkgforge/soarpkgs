@@ -1,0 +1,30 @@
+name        = "android-tools"
+description = "Android SDK Platform-Tools (adb, fastboot & more)"
+homepage    = ["https://github.com/nmeum/android-tools"]
+license     = "Apache-2.0"
+maintainer  = [samueru_sama]
+category    = [Development, Utility]
+repology    = ["android-tools-nmeum"]
+
+update github { repo = "pkgforge-dev/android-tools-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    asset      = "*#{a}*.appimage"
+    install_as = "bin/adb"
+    links {
+      "bin/etc1tool"           = "adb"
+      "bin/fastboot"           = "adb"
+      "bin/hprof-conv"         = "adb"
+      "bin/make_f2fs"          = "adb"
+      "bin/make_f2fs_casefold" = "adb"
+      "bin/mke2fs"             = "adb"
+      "bin/sqlite3"            = "adb"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/nmeum/android-tools", path = "LICENSE" }

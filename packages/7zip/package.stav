@@ -1,0 +1,33 @@
+name        = "7zip"
+description = "File archiver with a high compression ratio"
+homepage    = ["https://7-zip.org", "https://github.com/ip7z/7zip"]
+license     = "LGPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Archiving, Compression, Utility]
+repology    = ["7zip"]
+
+update github { repo = "ip7z/7zip" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*linux-#{upstream_arch(a)}*.tar.xz"
+    install {
+      "License.txt" = "License.txt"
+      "7zz"         = "bin/7zz"
+    }
+    links {
+      "bin/7z"  = "7zz"
+      "bin/7za" = "7zz"
+      "bin/7zr" = "7zz"
+    }
+  }
+}

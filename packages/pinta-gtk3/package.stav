@@ -1,0 +1,20 @@
+name        = "pinta-gtk3"
+description = "Simple GTK paint program (GTK3 build)"
+homepage    = ["https://www.pinta-project.com", "https://github.com/PintaProject/Pinta"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Graphics, RasterGraphics]
+repology    = ["pinta"]
+
+update github { repo = "pkgforge-dev/Pinta-GTK3-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/PintaProject/Pinta", path = "license-mit.txt" }

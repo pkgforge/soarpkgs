@@ -1,0 +1,18 @@
+name        = "gcap2025"
+description = "Brazilian income tax auxiliary program for calculating capital gains (GCAP 2025)"
+homepage    = ["https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/download/pgd/gcap"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Office, Finance]
+repology    = ["gcap2025"]
+
+update github { repo = "pkgforge-dev/GCAP2025-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,18 @@
+name        = "kcalc"
+description = "Calculator offering everything a scientific calculator does, and more"
+homepage    = ["https://apps.kde.org/kcalc", "https://invent.kde.org/utilities/kcalc"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Utility, Calculator, Science]
+repology    = ["kcalc"]
+
+update github { repo = "pkgforge-dev/KCalc-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

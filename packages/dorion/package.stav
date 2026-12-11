@@ -1,0 +1,18 @@
+name        = "dorion"
+description = "Tiny alternative Discord client with smaller footprint, snappier startup and themes"
+homepage    = ["https://github.com/SpikeHD/Dorion"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Network, InstantMessaging, Chat]
+repology    = ["dorion"]
+
+update github { repo = "pkgforge-dev/Dorion-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

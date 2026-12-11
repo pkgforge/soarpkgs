@@ -1,0 +1,17 @@
+date = "2026-12-02T07:40:48Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/KMines-AppImage/releases/download/26.08.3-1%402026-12-02_1796197247/KMines-26.08.3-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "0ba93d977599c14a1d45bc531392092d97845893598677f059aec4d781344250"
+  sha256 = "949ecb128f8d6670e8fd0c5ca06b93a63435faa7afcd184e698a7f2420140a0f"
+  size   = 67700035
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/KMines-AppImage/releases/download/26.08.3-1%402026-12-02_1796197247/KMines-26.08.3-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "dbb51d514db72a3ebad2a54d74cb75bcda351fa51ecedbf9467d1f6fe2330f1e"
+  sha256 = "df2d85a3e518c94d57ede49624778b8c97e388f57d9413ab11338b55691da790"
+  size   = 67866894
+}

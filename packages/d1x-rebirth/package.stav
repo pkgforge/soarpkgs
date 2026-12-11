@@ -1,0 +1,20 @@
+name        = "d1x-rebirth"
+description = "Source port of the Descent 1 engine from the DXX-Rebirth project"
+homepage    = ["https://www.dxx-rebirth.com", "https://github.com/dxx-rebirth/dxx-rebirth"]
+license     = "LicenseRef-Custom"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame]
+repology    = ["d1x-rebirth"]
+
+update github { repo = "pkgforge-dev/D1X-Rebirth-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/dxx-rebirth/dxx-rebirth", path = "COPYING.txt" }

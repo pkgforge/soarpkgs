@@ -1,0 +1,18 @@
+name        = "qarma"
+description = "Qt-based clone of zenity for creating GUI dialog boxes"
+homepage    = ["https://github.com/luebking/qarma"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Utility]
+repology    = ["qarma"]
+
+update github { repo = "pkgforge-dev/qarma-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

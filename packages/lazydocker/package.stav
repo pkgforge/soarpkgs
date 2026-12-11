@@ -1,0 +1,28 @@
+name        = "lazydocker"
+description = "TUI for docker resource visualization and management"
+homepage    = ["https://github.com/jesseduffield/lazydocker"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, System, Utility]
+repology    = ["lazydocker"]
+
+update github { repo = "jesseduffield/lazydocker" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86_64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/jesseduffield/lazydocker/releases/download/v#{self.version}/lazydocker_#{self.version}_Linux_#{upstream_arch(a)}.tar.gz"
+    install {
+      LICENSE    = "LICENSE"
+      lazydocker = "bin/lazydocker"
+    }
+  }
+}

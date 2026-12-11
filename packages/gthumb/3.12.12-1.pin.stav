@@ -1,0 +1,17 @@
+date = "2026-11-01T18:29:21Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/gThumb-AppImage/releases/download/3.12.12-1%402026-11-01_1793557759/gThumb-3.12.12-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "b2ee73e07ae30c49f697ab0440c4ecb0bf51c2fd2fd1f711ef0ab30febb7ccfc"
+  sha256 = "3eef0c9a2a2da32e47e37bde2ddd6bec75dd2fb1d9a4daeabe99592b8954f791"
+  size   = 56480107
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/gThumb-AppImage/releases/download/3.12.12-1%402026-11-01_1793557759/gThumb-3.12.12-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "7882041a982d9cdfa24e44d2c4ee43525ae7e8c23e8f0cd0bfa94166dcd50653"
+  sha256 = "dc4d46582ff7ddd4c9e06e7ce3b09d63201d379a9682e4cb3504b86d5198ebfe"
+  size   = 53753483
+}

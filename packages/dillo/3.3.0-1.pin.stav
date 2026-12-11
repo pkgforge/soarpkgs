@@ -1,0 +1,17 @@
+date = "2026-11-01T18:30:37Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Dillo-AppImage/releases/download/3.3.0-1%402026-11-01_1793557836/Dillo-3.3.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "a04584c4106fa423fffa01f307ecbcbfbfa96671aedf446524d6ca595aaa60f9"
+  sha256 = "528ad58cf2b0ad2efd3b7d1aaad51a0e340c21e9a899c5fe288f3f724ad24ffd"
+  size   = 13918921
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Dillo-AppImage/releases/download/3.3.0-1%402026-11-01_1793557836/Dillo-3.3.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "a346934340fe72aa9327d765a7c1a22e7ecb075a7537e8d0097be90fdf1a3eff"
+  sha256 = "8c2637bfaf8a581526b09d5020abbb6c2bb2e43eebe71974a3f701e844c9e9ac"
+  size   = 13709504
+}

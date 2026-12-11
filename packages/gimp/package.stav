@@ -1,0 +1,21 @@
+name        = "gimp"
+description = "GNU Image Manipulation Program"
+homepage    = [
+  "https://www.gimp.org",
+  "https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage",
+]
+license     = "GPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [Graphics, ImageProcessing, RasterGraphics]
+repology    = ["gimp"]
+
+update github { repo = "pkgforge-dev/GIMP-and-PhotoGIMP-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

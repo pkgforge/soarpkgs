@@ -1,0 +1,23 @@
+name        = "bore"
+description = "A command line tool for making tunnels to localhost"
+homepage    = ["https://github.com/ekzhang/bore"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Network, Utility]
+repology    = ["bore-cli"]
+
+update github { repo = "ekzhang/bore" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}-unknown-linux-musl.tar.gz"
+    install {
+      bore = "bin/bore"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/ekzhang/bore", path = "LICENSE" }

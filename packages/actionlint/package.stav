@@ -1,0 +1,23 @@
+name        = "actionlint"
+description = "Static checker for GitHub Actions workflow files"
+homepage    = ["https://rhysd.github.io/actionlint"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Development, Utility]
+repology    = ["actionlint"]
+
+update github { repo = "rhysd/actionlint" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/rhysd/actionlint/releases/download/v#{self.version}/actionlint_#{self.version}_linux_#{goarch(a)}.tar.gz"
+    install {
+      "LICENSE.txt"  = "LICENSE.txt"
+      actionlint     = "bin/actionlint"
+      "actionlint.1" = "share/man/man1/actionlint.1"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+name        = "openscad"
+description = "The Programmers Solid 3D CAD Modeller"
+homepage    = ["https://www.openscad.org", "https://github.com/openscad/openscad"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Graphics, "3DGraphics", Engineering]
+repology    = ["openscad"]
+
+update github { repo = "pkgforge-dev/OpenSCAD-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

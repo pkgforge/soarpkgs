@@ -1,0 +1,23 @@
+name        = "atuin"
+description = "Sync, search and backup tool for shell history"
+homepage    = ["https://atuin.sh"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Shell, Utility]
+repology    = ["atuin"]
+
+update github { repo = "atuinsh/atuin" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/atuinsh/atuin/releases/download/v#{self.version}/atuin-#{a}-unknown-linux-musl.tar.gz"
+    root = "atuin-#{a}-unknown-linux-musl"
+    install {
+      LICENSE = "LICENSE"
+      atuin   = "bin/atuin"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+date = "2026-12-02T07:00:09Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Namida-AppImage/releases/download/v8.6.7%402026-12-02_1796194808/Namida-v8.6.7-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "5d96c1d9d4040744374cfdbeea8c129773613509c69e51ae7baabe2c90606b86"
+  sha256 = "2facddb8e0706bb8127767bb7245221c500d6d85611890dd727a8348db6be3ec"
+  size   = 155001356
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/namidaco/namida/main/LICENSE"
+}

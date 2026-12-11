@@ -1,0 +1,18 @@
+name        = "virt-manager"
+description = "Virtual machine manager"
+homepage    = ["https://virt-manager.org", "https://github.com/pkgforge-dev/virt-manager-AppImage"]
+license     = "GPL-2.0-only"
+maintainer  = [samueru_sama]
+category    = [Emulator, System]
+repology    = ["virt-manager"]
+
+update github { repo = "pkgforge-dev/virt-manager-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

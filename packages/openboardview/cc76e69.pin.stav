@@ -1,0 +1,21 @@
+date = "2026-12-02T07:33:00Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/OpenBoardView-AppImage/releases/download/cc76e69%402026-12-02_1796196779/OpenBoardView-cc76e69-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "e00a585be6a8682693e193e70fa9ba707de236aa2f78f699af8322dbd3d90151"
+  sha256 = "2978ef9df972bc4ae6b34b2a30331909b479aab1d8c28c57c88d4f3653ab2e0f"
+  size   = 21800955
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/OpenBoardView-AppImage/releases/download/cc76e69%402026-12-02_1796196779/OpenBoardView-cc76e69-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "74599f2c6fa749e5cff0c19b0853f160bd5b8cc3cc774b2b9c8bfb086c4ecd48"
+  sha256 = "9c57008b58a0b5c2f1ddbe54149e51bb42f67a90352e9a28cd60f3fa9f1a0be0"
+  size   = 21040158
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/OpenBoardView/OpenBoardView/master/LICENSE"
+}

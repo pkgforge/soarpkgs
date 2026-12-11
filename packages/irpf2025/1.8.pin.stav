@@ -1,0 +1,17 @@
+date = "2026-06-05T21:15:39Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/IRPF2025-AppImage/releases/download/1.8%402026-06-05_1780694138/IRPF_2025-1.8-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "fa232311fc8ea2d9f0bd297dacbaf3fcd8b527f2345049fe69f68cf09e510a36"
+  sha256 = "4c9290a065bda7b31b33173e24539062b28ce60eb2a2309d4a50e2711c46ab2e"
+  size   = 87019530
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/IRPF2025-AppImage/releases/download/1.8%402026-06-05_1780694138/IRPF_2025-1.8-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "84505c9e3d252b77b4d3683af211c4aecda866e15dd76f8f8018e7545eca04e1"
+  sha256 = "864488dd7b91fc06c71d7b641f8ded77562fb5dda7fda2741a38003ae28508cd"
+  size   = 87285630
+}

@@ -1,0 +1,17 @@
+date = "2026-11-01T18:33:10Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/ExtremeGRecomp-AppImage/releases/download/1.0.0%402026-11-01_1793557988/ExtremeGRecompiled-1.0.0-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "49da1417d143ec6b69d464cb2c5757bc4cdfbcc31c156199b35bffbcc0c40a5a"
+  sha256 = "a3dafcead7783fa6e518c8eb51ec7f2772471edbacd03e35a09a19c7bd722bc8"
+  size   = 40703288
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/ExtremeGRecomp-AppImage/releases/download/1.0.0%402026-11-01_1793557988/ExtremeGRecompiled-1.0.0-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "a6410adf01eb20ae4e81e12f7767b553d4a2db018704c6223c16c47264f4aa9c"
+  sha256 = "31a3776c73c5e41866e68c2976ca44feac8066f2cd7b1425ddaa3e448bdc56bd"
+  size   = 41215592
+}

@@ -1,0 +1,23 @@
+name        = "so"
+description = "A terminal interface for Stack Overflow"
+homepage    = ["https://github.com/samtay/so"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["so"]
+
+update github { repo = "samtay/so" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/samtay/so/releases/download/v#{self.version}/so-#{a}-unknown-linux-musl.tar.gz"
+    install {
+      so = "bin/so"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/samtay/so", path = "LICENSE" }

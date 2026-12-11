@@ -1,0 +1,17 @@
+date = "2026-11-01T17:21:22Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/OpenClaw-AppImage/releases/download/5ee5740ca%402026-11-01_1793553679/OpenClaw-5ee5740ca-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "8e021d4536b004af0b070acf27614ec07b181f1e4eacbd2eee58e123f621e26a"
+  sha256 = "c9fad674c523aa6b5a1f8e90cfc15826708b5292dca8ced861790f8044d9a933"
+  size   = 69452374
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/OpenClaw-AppImage/releases/download/5ee5740ca%402026-11-01_1793553679/OpenClaw-5ee5740ca-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "f08e59f16ef1e9c8bd17575975692ddfa5c26d74423096b385d44fb1c2cf3043"
+  sha256 = "c9035e20e000a396211b3931d77c255070a70d5fe2fc38d579135952dce52430"
+  size   = 68130844
+}

@@ -1,0 +1,37 @@
+name        = "intermodal"
+description = "A user-friendly and featureful command-line BitTorrent metainfo utility"
+homepage    = ["https://github.com/casey/intermodal"]
+license     = "CC0-1.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Utility]
+repology    = ["intermodal"]
+
+update github { repo = "casey/intermodal" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/casey/intermodal/releases/download/v#{self.version}/imdl-v#{self.version}-#{a}-unknown-linux-musl.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      imdl = "bin/imdl"
+      "imdl.bash" = "share/bash-completion/completions/imdl"
+      "imdl.fish" = "share/fish/vendor_completions.d/imdl.fish"
+      "imdl-completions.1" = "share/man/man1/imdl-completions.1"
+      "imdl-torrent-announce.1" = "share/man/man1/imdl-torrent-announce.1"
+      "imdl-torrent-create.1" = "share/man/man1/imdl-torrent-create.1"
+      "imdl-torrent-dump.1" = "share/man/man1/imdl-torrent-dump.1"
+      "imdl-torrent-from-link.1" = "share/man/man1/imdl-torrent-from-link.1"
+      "imdl-torrent-link.1" = "share/man/man1/imdl-torrent-link.1"
+      "imdl-torrent-piece-length.1" = "share/man/man1/imdl-torrent-piece-length.1"
+      "imdl-torrent-show.1" = "share/man/man1/imdl-torrent-show.1"
+      "imdl-torrent-stats.1" = "share/man/man1/imdl-torrent-stats.1"
+      "imdl-torrent-verify.1" = "share/man/man1/imdl-torrent-verify.1"
+      "imdl-torrent.1" = "share/man/man1/imdl-torrent.1"
+      "imdl.1" = "share/man/man1/imdl.1"
+      _imdl = "share/zsh/site-functions/_imdl"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+name        = "contour"
+description = "Modern and fast terminal emulator with GPU-accelerated rendering"
+homepage    = ["https://contour-terminal.org", "https://github.com/contour-terminal/contour"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [TerminalEmulator, System, Utility]
+repology    = ["contour-terminal"]
+
+update github { repo = "pkgforge-dev/contour-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/contour-terminal/contour", path = "LICENSE.txt" }

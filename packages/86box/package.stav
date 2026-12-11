@@ -1,0 +1,18 @@
+name        = "86box"
+description = "Emulator of x86-based machines"
+homepage    = ["https://86box.net", "https://github.com/86Box/86Box"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Emulator, System]
+repology    = ["86box"]
+
+update github { repo = "pkgforge-dev/86box-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

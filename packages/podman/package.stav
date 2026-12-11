@@ -1,0 +1,21 @@
+name        = "podman"
+description = "Daemonless container engine for developing, managing, and running OCI containers"
+homepage    = ["https://podman.io", "https://github.com/containers/podman"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, System, Utility]
+repology    = ["podman"]
+source      = "https://github.com/containers/podman"
+
+update github { repo = "onelf-pkgs/podman" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/onelf-pkgs/podman/releases/download/v#{self.version}/podman-#{a}.onelf"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/containers/podman", path = "LICENSE" }

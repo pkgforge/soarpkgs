@@ -1,0 +1,18 @@
+name        = "linuxtoys"
+description = "A collection of user-friendly tools for Linux systems"
+homepage    = ["https://linux.toys", "https://github.com/psygreg/linuxtoys"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Utility, System]
+repology    = ["linuxtoys"]
+
+update github { repo = "pkgforge-dev/LinuxToys-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

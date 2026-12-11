@@ -1,0 +1,18 @@
+name        = "xoreos"
+description = "A reimplementation of BioWare's Aurora engine (NWN, KotOR, etc.)"
+homepage    = ["https://xoreos.org", "https://github.com/xoreos/xoreos"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, RolePlaying, AdventureGame]
+repology    = ["xoreos"]
+
+update github { repo = "pkgforge-dev/xoreos-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

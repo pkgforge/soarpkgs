@@ -1,0 +1,21 @@
+name        = "direnv"
+description = "Unclutter your .profile - per-directory shell configuration"
+homepage    = ["https://direnv.net"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Shell, Development]
+repology    = ["direnv"]
+
+update github { repo = "direnv/direnv" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    url        = "https://github.com/direnv/direnv/releases/download/v#{self.version}/direnv.linux-#{goarch(a)}"
+    install_as = "bin/direnv"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/direnv/direnv", path = "LICENSE" }

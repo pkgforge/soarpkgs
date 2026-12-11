@@ -1,0 +1,18 @@
+name        = "supermariowar"
+description = "A fan-made multiplayer Super Mario Bros. style deathmatch game"
+homepage    = ["https://github.com/mmatyas/supermariowar"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Game, ArcadeGame, ActionGame]
+repology    = ["supermariowar"]
+
+update github { repo = "pkgforge-dev/Supermariowar-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

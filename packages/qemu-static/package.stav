@@ -1,0 +1,23 @@
+name        = "qemu-static"
+description = "QEMU user mode emulation binaries"
+homepage    = ["https://www.qemu.org", "https://codeberg.org/ziglang/qemu-static"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Emulator, Utility]
+repology    = ["qemu-user"]
+source      = "https://gitlab.com/qemu-project/qemu"
+
+update github { repo = "pkgforge/builds", tag = r"qemu-static-v?(\d.*)" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/pkgforge/builds/releases/download/qemu-static-#{self.version}/qemu-static-#{self.version}-x86_64-linux.tar.gz"
+    root = "qemu-static"
+    install {
+      bin = "bin"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+name        = "rsdkv4"
+description = "Decompilation of Sonic 1 & Sonic 2 (2013) and the Retro Engine (v4)"
+homepage    = ["https://github.com/RSDKModding/RSDKv4-Decompilation"]
+license     = "LicenseRef-Custom"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame]
+repology    = ["rsdkv4"]
+
+update github { repo = "pkgforge-dev/RSDKv4-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/RSDKModding/RSDKv4-Decompilation", path = "LICENSE.md" }

@@ -1,0 +1,17 @@
+date = "2026-11-10T15:37:39Z"
+
+artifact x86_64 {
+  url    = "https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_Linux_64bit.tar.gz"
+  format = binary
+  blake3 = "231310e5c60c3a596336cc0228cf9e273692b076214659422f9c1068d514c447"
+  sha256 = "321ee249f44c78053234fec0f36101092bc6021bf24939e15e0cc2449c5ed250"
+  size   = 20111675
+}
+
+artifact aarch64 {
+  url    = "https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_Linux_ARM64.tar.gz"
+  format = binary
+  blake3 = "297d8728dfd9614b9202bbae23d670c336aa575779c40abc313fd49afa29ea94"
+  sha256 = "2ed4e1436bb3be1265966af8eba95dd25e28f3a9f92d0a58d371ed14dbaf550f"
+  size   = 18401779
+}

@@ -1,0 +1,17 @@
+date = "2026-12-02T07:41:23Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Element-Desktop-AppImage/releases/download/1.12.36%402026-12-02_1796197281/Element-1.12.36-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "dd0ff3db0ccc2abc7ed116703d22141ac7080627e9f0508d6fcc1f893a0912e7"
+  sha256 = "2238e49228acd131a0f59df36197fe0165f0d542fc94b444779c48e3a0e30358"
+  size   = 180184807
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Element-Desktop-AppImage/releases/download/1.12.36%402026-12-02_1796197281/Element-1.12.36-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "6bbc0afc14c793606598ef5754fe8843c691ee40c8c37a08ab6b7b1808414d93"
+  sha256 = "e575a796019cd7565c0cecd2bbca57c29b737a8e8c1f78e51cb10b5b43303764"
+  size   = 180463253
+}

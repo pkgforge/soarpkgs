@@ -1,0 +1,18 @@
+name        = "galculator"
+description = "GTK 2 / GTK 3 based scientific calculator"
+homepage    = ["https://github.com/galculator/galculator"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Utility, Calculator, Science]
+repology    = ["galculator"]
+
+update github { repo = "pkgforge-dev/Galculator-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

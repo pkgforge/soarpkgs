@@ -1,0 +1,20 @@
+name        = "simutrans"
+description = "Open-source transportation simulation game"
+homepage    = ["https://www.simutrans.com", "https://github.com/simutrans/simutrans"]
+license     = "Artistic-1.0"
+maintainer  = [qaidvoid]
+category    = [Game, Simulation, StrategyGame]
+repology    = ["simutrans"]
+
+update github { repo = "pkgforge-dev/Simutrans-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/simutrans/simutrans", path = "LICENSE.txt" }

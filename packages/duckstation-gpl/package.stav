@@ -1,0 +1,19 @@
+name        = "duckstation-gpl"
+description = "Fast PlayStation 1 emulator, last GPL-licensed build"
+homepage    = ["https://github.com/stenzek/duckstation"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+repology    = ["duckstation"]
+note        = ["Needs a PlayStation BIOS image, which is not shipped"]
+
+update github { repo = "pkgforge-dev/DuckStation-GPL-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

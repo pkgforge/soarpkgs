@@ -1,0 +1,17 @@
+name        = "super-zsnes"
+description = "GPU-powered SNES emulator with hi-res Mode 7 and per-game enhancements"
+homepage    = ["https://zsnes.com"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+
+update github { repo = "pkgforge-dev/SUPER-ZSNES-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

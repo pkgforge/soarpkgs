@@ -1,0 +1,17 @@
+date = "2026-09-24T09:30:55Z"
+
+artifact x86_64 {
+  url    = "https://github.com/charmbracelet/vhs/releases/download/v0.12.1/vhs_0.12.1_Linux_x86_64.tar.gz"
+  format = binary
+  blake3 = "c0a91d699d47f92b049b868648b4068f671763eb6620198beeb24b2cb19ed52b"
+  sha256 = "eb33787a5b1cebf91fe0b18bd231e2d71d36c1ff4babd99ddac1a6ab411efd10"
+  size   = 9474207
+}
+
+artifact aarch64 {
+  url    = "https://github.com/charmbracelet/vhs/releases/download/v0.12.1/vhs_0.12.1_Linux_arm64.tar.gz"
+  format = binary
+  blake3 = "d40f5e4fff0d2b8af430845944b28eaa79b42b63bc050f6bf61044d0db895201"
+  sha256 = "0b27029809fcc2ca2c381cceb854cbe03479a0f229b963e9bc3a2f2c36ffd3e7"
+  size   = 8803865
+}

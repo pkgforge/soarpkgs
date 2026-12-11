@@ -1,0 +1,21 @@
+name        = "winboat"
+description = "Run Windows apps on Linux with seamless integration"
+homepage    = ["https://github.com/TibixDev/winboat", "https://www.winboat.app/"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [System, Utility]
+repology    = ["winboat"]
+note        = ["Requires Docker or Podman to run Windows apps"]
+
+update github { repo = "pkgforge-dev/WinBoat-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/TibixDev/winboat", path = "LICENSE" }

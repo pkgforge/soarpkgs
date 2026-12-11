@@ -1,0 +1,17 @@
+date = "2026-11-01T18:27:43Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/KTouch-AppImage/releases/download/26.08.2-1%402026-11-01_1793557662/KTouch-26.08.2-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "969bfe5ccb29f5ce431e4dc8afc83c17313f156b080a468f59549af2f536bfb0"
+  sha256 = "7c3654719486b38e11ab9f06bda6150f8bc07d92ea29519e815e0ef4f4cd66a8"
+  size   = 76241432
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/KTouch-AppImage/releases/download/26.08.2-1%402026-11-01_1793557662/KTouch-26.08.2-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "3054dc5c384c5142d3853ed3b7691f7ca14f4e530d4f71d8560bb06f5b4b558a"
+  sha256 = "358502a52a5649217719ac8450d26856bf61ba461aa9a5a57352a543d6e79f44"
+  size   = 75409897
+}

@@ -1,0 +1,18 @@
+name        = "cli-chess"
+description = "Play chess in the terminal, online via Lichess or offline against Fairy-Stockfish"
+homepage    = ["https://github.com/trb346/cli-chess"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Game, BoardGame]
+repology    = ["cli-chess"]
+
+update github { repo = "trb346/cli-chess" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*-#{a}.appimage"
+  }
+}

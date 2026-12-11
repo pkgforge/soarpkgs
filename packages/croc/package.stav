@@ -1,0 +1,28 @@
+name        = "croc"
+description = "Easily and securely send things from one computer to another"
+homepage    = ["https://schollz.com/software/croc6"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [FileTransfer, Network, Utility]
+repology    = ["croc"]
+
+update github { repo = "schollz/croc" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "64bit"
+  aarch64 => "ARM64"
+  riscv64 => "RISCV64"
+}
+
+let arches: List<Arch> = [x86_64, aarch64, riscv64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*Linux-#{upstream_arch(a)}.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      croc    = "bin/croc"
+    }
+  }
+}

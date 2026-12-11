@@ -1,0 +1,18 @@
+name        = "drum-machine"
+description = "A drum machine application built with Python, GTK4 and libadwaita"
+homepage    = ["https://apps.gnome.org/DrumMachine/", "https://github.com/Revisto/drum-machine"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Audio, Music]
+repology    = ["drum-machine"]
+
+update github { repo = "pkgforge-dev/Drum-Machine-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

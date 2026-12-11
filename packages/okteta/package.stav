@@ -1,0 +1,18 @@
+name        = "okteta"
+description = "Hex editor for KDE"
+homepage    = ["https://apps.kde.org/okteta", "https://github.com/pkgforge-dev/okteta-AppImage"]
+license     = "GPL-2.0-only"
+maintainer  = [samueru_sama]
+category    = [Development, Utility]
+repology    = ["okteta"]
+
+update github { repo = "pkgforge-dev/okteta-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

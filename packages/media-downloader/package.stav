@@ -1,0 +1,18 @@
+name        = "media-downloader"
+description = "Qt GUI front end for yt-dlp, youtube-dl, aria2 and other downloaders"
+homepage    = ["https://github.com/mhogomchungu/media-downloader"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Network, AudioVideo, Video]
+repology    = ["media-downloader"]
+
+update github { repo = "pkgforge-dev/Media-Downloader-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

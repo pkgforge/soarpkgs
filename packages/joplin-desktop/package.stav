@@ -1,0 +1,18 @@
+name        = "joplin-desktop"
+description = "Privacy-focused note taking app with sync capabilities"
+homepage    = ["https://joplinapp.org", "https://github.com/laurent22/joplin"]
+license     = "AGPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Office, Utility]
+repology    = ["joplin"]
+
+update github { repo = "pkgforge-dev/Joplin-Desktop-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

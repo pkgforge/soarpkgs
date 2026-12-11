@@ -1,0 +1,17 @@
+date = "2026-11-01T18:27:27Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/KPatience-AppImage/releases/download/26.08.2-1%402026-11-01_1793557646/KPatience-26.08.2-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "d476ffafced2c1f094a8ba7a5ad792577f6079fba82f6d1df84e726f473c018e"
+  sha256 = "9d2821769aa47c7d706ef9edba674a4e40f182fef456d73b1f3422580c0d30af"
+  size   = 73186360
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/KPatience-AppImage/releases/download/26.08.2-1%402026-11-01_1793557646/KPatience-26.08.2-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "1346d2590c1f864cff7cb7243e35b5183c9496f772912042c34f472e47861e5d"
+  sha256 = "7f41ec4a1431856da25224e8b80122b37baf814dd478c33cea37fde8618ef956"
+  size   = 73053894
+}

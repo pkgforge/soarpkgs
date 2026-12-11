@@ -1,0 +1,18 @@
+name        = "themix-gui"
+description = "Theme designer for GTK, Qt and icon themes"
+homepage    = ["https://github.com/themix-project/themix-gui"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Settings, Utility]
+repology    = ["themix-gui"]
+
+update github { repo = "pkgforge-dev/Themix-GUI-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

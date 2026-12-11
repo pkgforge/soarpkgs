@@ -1,0 +1,19 @@
+name        = "iris"
+description = "Sony PlayStation 2 emulator for Windows, Linux and macOS"
+homepage    = ["https://github.com/allkern/iris"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Game, Emulator]
+
+update github { repo = "pkgforge-dev/Iris-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/allkern/iris", path = "LICENSE" }

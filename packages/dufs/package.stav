@@ -1,0 +1,23 @@
+name        = "dufs"
+description = "A file server that supports static serving, uploading, searching, accessing control, webdav"
+homepage    = ["https://github.com/sigoden/dufs"]
+license     = "MIT OR Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Network, Utility]
+repology    = ["dufs"]
+
+update github { repo = "sigoden/dufs" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/sigoden/dufs/releases/download/v#{self.version}/dufs-v#{self.version}-#{a}-unknown-linux-musl.tar.gz"
+    install {
+      dufs = "bin/dufs"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/sigoden/dufs", path = "LICENSE-MIT" }

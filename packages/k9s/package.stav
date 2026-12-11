@@ -1,0 +1,22 @@
+name        = "k9s"
+description = "Terminal UI to interact with Kubernetes clusters"
+homepage    = ["https://k9scli.io"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, System, Utility]
+repology    = ["k9s"]
+
+update github { repo = "derailed/k9s" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/derailed/k9s/releases/download/v#{self.version}/k9s_Linux_#{goarch(a)}.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      k9s     = "bin/k9s"
+    }
+  }
+}

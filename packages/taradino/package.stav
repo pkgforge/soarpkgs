@@ -1,0 +1,18 @@
+name        = "taradino"
+description = "SDL2 port of Rise of the Triad"
+homepage    = ["https://github.com/fabiangreffrath/taradino"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame, Shooter]
+repology    = ["taradino"]
+
+update github { repo = "pkgforge-dev/Taradino-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

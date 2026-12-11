@@ -1,0 +1,20 @@
+name        = "sops"
+description = "Simple and flexible tool for managing secrets"
+homepage    = ["https://github.com/getsops/sops"]
+license     = "MPL-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Security, Utility]
+repology    = ["sops"]
+
+update github { repo = "getsops/sops" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/getsops/sops/releases/download/v#{self.version}/sops-v#{self.version}.linux.#{goarch(a)}"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/getsops/sops", path = "LICENSE" }

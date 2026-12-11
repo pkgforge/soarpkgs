@@ -1,0 +1,18 @@
+name        = "kicad"
+description = "Electronic design automation suite"
+homepage    = ["https://www.kicad.org", "https://github.com/pkgforge-dev/KiCad-AppImage"]
+license     = "GPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [Electronics, Science]
+repology    = ["kicad"]
+
+update github { repo = "pkgforge-dev/KiCad-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

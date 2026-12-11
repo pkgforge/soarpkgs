@@ -1,0 +1,18 @@
+name        = "ymir"
+description = "Sega Saturn emulator"
+homepage    = ["https://github.com/StrikerX3/Ymir"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+repology    = ["ymir"]
+
+update github { repo = "pkgforge-dev/Ymir-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

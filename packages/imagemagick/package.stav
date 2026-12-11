@@ -1,0 +1,20 @@
+name        = "imagemagick"
+description = "Software suite to create, edit, convert and display images in 200+ formats"
+homepage    = ["https://imagemagick.org", "https://github.com/ImageMagick/ImageMagick"]
+license     = "ImageMagick"
+maintainer  = [qaidvoid]
+category    = [Graphics, RasterGraphics, ImageProcessing]
+repology    = ["imagemagick"]
+
+update github { repo = "pkgforge-dev/ImageMagick-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/ImageMagick/ImageMagick", path = "LICENSE" }

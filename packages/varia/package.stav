@@ -1,0 +1,20 @@
+name        = "varia"
+description = "Download manager"
+homepage    = ["https://github.com/giantpinkrobots/varia"]
+license     = "MPL-2.0"
+maintainer  = [fiftydinar]
+category    = [Network, Utility]
+repology    = ["varia"]
+
+update github { repo = "pkgforge-dev/Varia-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/giantpinkrobots/varia", path = "LICENSE" }

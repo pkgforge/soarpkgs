@@ -1,0 +1,18 @@
+name        = "nugget-doom"
+description = "Doom source port forked from Woof! with additional features"
+homepage    = ["https://github.com/MrAlaux/Nugget-Doom"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame]
+repology    = ["nugget-doom"]
+
+update github { repo = "pkgforge-dev/Nugget-Doom-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

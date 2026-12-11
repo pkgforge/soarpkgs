@@ -1,0 +1,18 @@
+name        = "sayonara-player"
+description = "Small, fast and clean Qt audio player for Linux using GStreamer"
+homepage    = ["https://sayonara-player.com", "https://gitlab.com/luciocarreras/sayonara-player"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Audio, Player, AudioVideo]
+repology    = ["sayonara"]
+
+update github { repo = "pkgforge-dev/Sayonara-Player-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

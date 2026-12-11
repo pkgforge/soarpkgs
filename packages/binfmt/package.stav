@@ -1,0 +1,22 @@
+name        = "binfmt"
+description = "Cross-platform emulator collection distributed with Docker images"
+homepage    = ["https://github.com/tonistiigi/binfmt"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Emulator, System]
+
+update github { repo = "tonistiigi/binfmt", tag = r"deploy/v(\d.*)" }
+
+let arches: List<Arch> = [x86_64, aarch64, riscv64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "binfmt_linux-#{goarch(a)}.tar.gz"
+    install {
+      binfmt = "bin/binfmt"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/tonistiigi/binfmt", path = "LICENSE" }

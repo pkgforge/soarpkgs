@@ -1,0 +1,18 @@
+name        = "tuxpuck"
+description = "Air hockey game and Shufflepuck Cafe clone featuring Tux"
+homepage    = ["https://wiki.debian.org/Games/TuxPuck"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ArcadeGame, SportsGame]
+repology    = ["tuxpuck"]
+
+update github { repo = "pkgforge-dev/Tuxpuck-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

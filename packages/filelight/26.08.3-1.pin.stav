@@ -1,0 +1,17 @@
+date = "2026-12-02T04:10:58Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Filelight-AppImage/releases/download/26.08.3-1%402026-12-02_1796184657/Filelight-26.08.3-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "bd0a46c530bf75e06cf4d78d5229a3d0944b957f265c816dcd9c0619c6e02136"
+  sha256 = "ed3c884e5fa8d9b9876e118261f8bbb516ccbb7ddbe96a13288a50b2851a2763"
+  size   = 54368839
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Filelight-AppImage/releases/download/26.08.3-1%402026-12-02_1796184657/Filelight-26.08.3-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "1932cf8707ab84db12b464a6103daf96d57afc1840f09400bf96a4f2c58c9894"
+  sha256 = "ab3baf8800b9d150a1c3b69d63488d2791adae1ed7d65037dbcfb079cafa09e6"
+  size   = 54715478
+}

@@ -1,0 +1,17 @@
+date = "2026-12-02T07:41:03Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/xoreos-AppImage/releases/download/6774724d5%402026-12-02_1796197261/xoreos-6774724d5-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "345507138df47413ef46219819df2a12d579217c641fe5af58cb7eb7fd267e87"
+  sha256 = "2d8af7839d3c225e780722ae51ac9f11a493e5083f79db7d1e1c669c4ebbb6a7"
+  size   = 27187424
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/xoreos-AppImage/releases/download/6774724d5%402026-12-02_1796197261/xoreos-6774724d5-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "564268f0490ae8d398ad71af5d6e4c59cc0d1015a0dd7323e3f0e8b6d5ec1019"
+  sha256 = "da8981cfbbc13843c5e5c1e98c1d681b8ab3835a7d2394fe16bee623f8e13d39"
+  size   = 26478625
+}

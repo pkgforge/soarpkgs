@@ -1,0 +1,18 @@
+name        = "kmines"
+description = "KMines is the classic Minesweeper game"
+homepage    = ["https://apps.kde.org/kmines", "https://invent.kde.org/games/kmines"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Game]
+repology    = ["kmines"]
+
+update github { repo = "pkgforge-dev/KMines-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

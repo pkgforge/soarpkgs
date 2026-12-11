@@ -1,0 +1,18 @@
+name        = "graphs"
+description = "Plot and manipulate data"
+homepage    = ["https://gitlab.gnome.org/World/Graphs"]
+license     = "GPL-3.0-only"
+maintainer  = [fiftydinar]
+category    = [DataVisualization, Math, Science]
+repology    = ["gnome-graphs"]
+
+update github { repo = "pkgforge-dev/Graphs-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

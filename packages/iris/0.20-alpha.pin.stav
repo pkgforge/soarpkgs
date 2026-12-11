@@ -1,0 +1,21 @@
+date = "2026-12-02T07:45:17Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Iris-AppImage-Enhanced/releases/download/0.20-alpha%402026-12-02_1796197515/Iris-0.20-alpha-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "30aae47a869296bdb605566ad4213ef9dc899cb8df3cd0c69e3680b6a4ba94aa"
+  sha256 = "ecf533b68f467b80585b39c5bf325e8c7116a59ed8423fbf1162fc38002d7018"
+  size   = 29594595
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Iris-AppImage-Enhanced/releases/download/0.20-alpha%402026-12-02_1796197515/Iris-0.20-alpha-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "d15c35f3c45c46027f2756aa525c51274b5b397baf2afc761cd807266263afb1"
+  sha256 = "5835c74e9814b1906631880d4d133a7991686572d8bd0c20649ed5a3a6315a68"
+  size   = 30677544
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/allkern/iris/master/LICENSE"
+}

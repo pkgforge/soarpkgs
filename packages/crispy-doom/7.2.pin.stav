@@ -1,0 +1,17 @@
+date = "2026-12-02T07:41:30Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Crispy-Doom-AppImage/releases/download/7.2%402026-12-02_1796197289/Crispy_Doom-7.2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "cf45d40c31d791ad37ceca5e4b975490276f0c2bfb3f116835c98286d41bcccb"
+  sha256 = "12c1b56b460c1b39c12bd167222b29cc39aa2f2d93c13cf5f0a259271f682413"
+  size   = 24076893
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Crispy-Doom-AppImage/releases/download/7.2%402026-12-02_1796197289/Crispy_Doom-7.2-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "520a3a8ebb87db287a518e70178beddce2566117b622238c7013d0d6128a3806"
+  sha256 = "f8a417a224db7e98fb849133e47836616ea6e9359007ee3144ce7f8e92e841dd"
+  size   = 23471092
+}

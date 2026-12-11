@@ -1,0 +1,25 @@
+name        = "f2"
+description = "Cross-platform tool for batch renaming files and directories"
+homepage    = ["https://github.com/ayoisaiah/f2"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, FileTools, Utility]
+repology    = ["f2"]
+
+update github { repo = "ayoisaiah/f2" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/ayoisaiah/f2/releases/download/v#{self.version}/f2_#{self.version}_linux_#{goarch(a)}.tar.gz"
+    install {
+      LICENCE               = "LICENCE"
+      f2                    = "bin/f2"
+      "completions/f2.bash" = "share/bash-completion/completions/f2"
+      "completions/f2.fish" = "share/fish/vendor_completions.d/f2.fish"
+      "completions/f2.zsh"  = "share/zsh/site-functions/_f2"
+    }
+  }
+}

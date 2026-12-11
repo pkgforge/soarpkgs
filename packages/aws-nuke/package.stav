@@ -1,0 +1,22 @@
+name        = "aws-nuke"
+description = "Remove all the resources from an AWS account"
+homepage    = ["https://aws-nuke.ekristen.dev"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Development, Utility]
+repology    = ["aws-nuke"]
+
+update github { repo = "ekristen/aws-nuke" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*linux-#{goarch(a)}.tar.gz"
+    install {
+      LICENSE    = "LICENSE"
+      "aws-nuke" = "bin/aws-nuke"
+    }
+  }
+}

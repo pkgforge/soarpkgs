@@ -1,0 +1,20 @@
+name        = "uad-ng"
+description = "Universal Android Debloater Next Generation"
+homepage    = [
+  "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation",
+]
+license     = "GPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [System, Utility]
+repology    = ["uad-ng"]
+
+update github { repo = "pkgforge-dev/uad-ng-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

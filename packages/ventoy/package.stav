@@ -1,0 +1,29 @@
+name        = "ventoy"
+description = "Creates a bootable USB drive from ISO, WIM, IMG, VHD(x) and EFI files"
+homepage    = ["https://www.ventoy.net", "https://github.com/ventoy/Ventoy"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [System, Utility]
+repology    = ["ventoy"]
+source      = "https://github.com/ventoy/Ventoy"
+note        = ["Requires root and the host's fdisk, mkfs.vfat and losetup to write drives"]
+
+update github { repo = "onelf-pkgs/ventoy" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    url        = "https://github.com/onelf-pkgs/ventoy/releases/download/v#{self.version}/ventoy-#{a}.onelf"
+    install_as = "bin/ventoy"
+    links {
+      "bin/ventoy-web" = "ventoy"
+      "bin/ventoy-plugson" = "ventoy"
+      "bin/ventoy-gui" = "ventoy"
+      "bin/ventoy-vlnk" = "ventoy"
+      "bin/ventoy-create-persistent" = "ventoy"
+      "bin/ventoy-extend-persistent" = "ventoy"
+    }
+  }
+}

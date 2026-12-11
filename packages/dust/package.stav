@@ -1,0 +1,23 @@
+name        = "dust"
+description = "A CLI disk usage analyzer"
+homepage    = ["https://github.com/bootandy/dust"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Filesystem, Utility]
+repology    = ["du-dust"]
+
+update github { repo = "bootandy/dust" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}-unknown-linux-musl.tar.gz"
+    root  = "dust-v#{self.version}-#{a}-unknown-linux-musl"
+    install {
+      LICENSE = "LICENSE"
+      dust    = "bin/dust"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+name        = "delta"
+description = "A syntax-highlighting pager for git, diff, and grep output"
+homepage    = ["https://dandavison.github.io/delta"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, TextTools, Utility]
+repology    = ["git-delta"]
+
+update github { repo = "dandavison/delta" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/dandavison/delta/releases/download/#{self.version}/delta-#{self.version}-#{a}-unknown-linux-musl.tar.gz"
+    root = "delta-#{self.version}-#{a}-unknown-linux-musl"
+    install {
+      LICENSE = "LICENSE"
+      delta   = "bin/delta"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+date = "2026-11-01T18:27:24Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Rewaita-AppImage/releases/download/1.1.8-1%402026-11-01_1793557643/Rewaita-1.1.8-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "647d2f24d49483060fbe048fff5f7f856ebe0b8b67ad2bb47b584e6d4abbbcd2"
+  sha256 = "5f5bfcf61f28545f83220cec945ddda7295072886390ad6e4ec7fa37fb7f2fb8"
+  size   = 59086769
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Rewaita-AppImage/releases/download/1.1.8-1%402026-11-01_1793557643/Rewaita-1.1.8-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "493fad85a0a05ae698798de9e3ce622a18507bc34d967d999b9ea422678a2a21"
+  sha256 = "a7519c26b52b6a4a45b26d763606d8eb6ff55a9bef92709c3dd2bd67e91d0433"
+  size   = 55621403
+}

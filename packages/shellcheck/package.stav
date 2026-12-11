@@ -1,0 +1,23 @@
+name        = "shellcheck"
+description = "Static analysis tool for shell scripts"
+homepage    = ["https://github.com/koalaman/shellcheck"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["shellcheck"]
+
+update github { repo = "koalaman/shellcheck" }
+
+let arches: List<Arch> = [x86_64, aarch64, riscv64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/koalaman/shellcheck/releases/download/v#{self.version}/shellcheck-v#{self.version}.linux.#{a}.tar.xz"
+    root = "shellcheck-v#{self.version}"
+    install {
+      "LICENSE.txt" = "LICENSE.txt"
+      shellcheck    = "bin/shellcheck"
+    }
+  }
+}

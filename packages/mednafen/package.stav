@@ -1,0 +1,18 @@
+name        = "mednafen"
+description = "Multi-system emulator"
+homepage    = ["https://mednafen.github.io", "https://github.com/pkgforge-dev/mednafen-appimage"]
+license     = "GPL-2.0-only"
+maintainer  = [bmsuseluda, samueru_sama]
+category    = [Emulator, Game]
+repology    = ["mednafen"]
+
+update github { repo = "pkgforge-dev/mednafen-appimage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,22 @@
+name        = "xq"
+description = "Command-line XML and HTML beautifier and content extractor"
+homepage    = ["https://github.com/sibprogrammer/xq"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["xq-sibprogrammer"]
+
+update github { repo = "sibprogrammer/xq" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/sibprogrammer/xq/releases/download/v#{self.version}/xq_#{self.version}_linux_#{goarch(a)}.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      xq      = "bin/xq"
+    }
+  }
+}

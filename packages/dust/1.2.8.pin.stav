@@ -1,0 +1,17 @@
+date = "2026-11-25T10:41:22Z"
+
+artifact x86_64 {
+  url    = "https://github.com/bootandy/dust/releases/download/v1.2.8/dust-v1.2.8-x86_64-unknown-linux-musl.tar.gz"
+  format = binary
+  blake3 = "08efd42d379157e9e7f77c3a680fa7d0f870937cbc6daa797de4f78786271670"
+  sha256 = "4480bb9a3936f23cd9a1d5681618821f7f431ae47af0794be99f2baa5a88a60f"
+  size   = 1260020
+}
+
+artifact aarch64 {
+  url    = "https://github.com/bootandy/dust/releases/download/v1.2.8/dust-v1.2.8-aarch64-unknown-linux-musl.tar.gz"
+  format = binary
+  blake3 = "5173b03af03b7694362186115d066b9694911e09ef87705c43a742c898a820ae"
+  sha256 = "02140655d64a490e1b1486ae4b55ff797c2e69666e1993cc3c42a2885e169d3c"
+  size   = 1135792
+}

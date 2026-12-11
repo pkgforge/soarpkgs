@@ -1,0 +1,17 @@
+date = "2026-12-02T04:04:55Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Warp-AppImage/releases/download/1.0.0-2%402026-12-02_1796184294/Warp-1.0.0-2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "b645840101a9eccdd7a8c4276293be1a5121fed6922eccabce8b1b0169d67878"
+  sha256 = "9f6643c4c5afcf6daa0df1d6992f013efcc3eb659e49ae7fa3fbf9bb6afe5682"
+  size   = 77275029
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Warp-AppImage/releases/download/1.0.0-2%402026-12-02_1796184294/Warp-1.0.0-2-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "0ddb0836afb39f083fdd7ca1c76fdf50a8db694e1234eb23a1083957bf7568f0"
+  sha256 = "cd853cdeb0ce490e733f8441cc794e758519e743ca96b1f8d7af4899b19ad307"
+  size   = 73082482
+}

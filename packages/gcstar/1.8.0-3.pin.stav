@@ -1,0 +1,17 @@
+date = "2026-11-01T18:27:34Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/GCstar-AppImage/releases/download/1.8.0-3%402026-11-01_1793557653/GCstar-1.8.0-3-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "0317315b8be63e89468976e7388335904bddb0fe0928bd2880c52221338a9915"
+  sha256 = "18ee3578435fcf46d297918f8c891229bc006fd5d2ba164a9d7e1e35b4798840"
+  size   = 58645226
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/GCstar-AppImage/releases/download/1.8.0-3%402026-11-01_1793557653/GCstar-1.8.0-3-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "822ae417731551ad6dd691a8334782ca7f05c9207fcee42d2806f0d79b5b359f"
+  sha256 = "ee86ef31240629db7a9c7aa145ce88fa76e16a849edcabfacdfa1894d63626e5"
+  size   = 55415970
+}

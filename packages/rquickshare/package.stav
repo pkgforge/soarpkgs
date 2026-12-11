@@ -1,0 +1,18 @@
+name        = "rquickshare"
+description = "Rust implementation of NearbyShare/QuickShare from Android for Linux"
+homepage    = ["https://github.com/Martichou/rquickshare"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [FileTransfer, Network, Utility]
+repology    = ["rquickshare"]
+
+update github { repo = "pkgforge-dev/rquickshare-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

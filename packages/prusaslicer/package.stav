@@ -1,0 +1,18 @@
+name        = "prusaslicer"
+description = "Slicer that turns 3D models into G-code for 3D printers"
+homepage    = ["https://www.prusa3d.com/prusaslicer", "https://github.com/prusa3d/PrusaSlicer"]
+license     = "AGPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = ["3DGraphics", Engineering, Utility]
+repology    = ["prusa-slicer"]
+
+update github { repo = "pkgforge-dev/PrusaSlicer-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,31 @@
+name        = "lnav"
+description = "Log file navigator"
+homepage    = ["https://lnav.org"]
+license     = "BSD-2-Clause"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Monitor, Utility]
+repology    = ["lnav"]
+
+update github { repo = "tstack/lnav" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86_64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/tstack/lnav/releases/download/v#{self.version}/lnav-#{self.version}-linux-musl-#{upstream_arch(a)}.zip"
+    root = "lnav-#{self.version}"
+    install {
+      lnav     = "bin/lnav"
+      "lnav.1" = "share/man/man1/lnav.1"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/tstack/lnav", path = "LICENSE" }

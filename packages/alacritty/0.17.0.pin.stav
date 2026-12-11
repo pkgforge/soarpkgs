@@ -1,0 +1,21 @@
+date = "2026-12-02T07:39:45Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/alacritty-AppImage/releases/download/v0.17.0%402026-12-02_1796197183/Alacritty-v0.17.0-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "b241f42fca023c4e17468299875e5d7b50ff2ae0ca309b8f6eb43189c504d268"
+  sha256 = "f069aaae19d2a64d291d9454b83ee5e24b4f0d424945754dfd42b71f3dd16f49"
+  size   = 20123033
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/alacritty-AppImage/releases/download/v0.17.0%402026-12-02_1796197183/Alacritty-v0.17.0-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "880d7b92cd59cc70767fb0045ce12a9cb4fe2812da673d8f7f8b1a81418e80bd"
+  sha256 = "74c07b7d79364c7d7de4f6212cde98f06ab2b55c1c57a8577a43da900aac3b96"
+  size   = 19498403
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/alacritty/alacritty/master/LICENSE-APACHE"
+}
