@@ -34,12 +34,12 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Install sbuild
+      - name: Install soar
         run: |
-          curl -fsSL "https://github.com/pkgforge/sbuilder/releases/download/nightly/sbuild-$(uname -m)-linux" \
-            -o /usr/local/bin/sbuild
-          chmod +x /usr/local/bin/sbuild
-          sbuild --version
+          curl -fsSL "https://github.com/pkgforge/soar/releases/download/nightly/soar-$(uname -m)-linux" \
+            -o /usr/local/bin/soar
+          chmod +x /usr/local/bin/soar
+          soar --version
 
       - name: Find missing packages
         id: missing
@@ -58,7 +58,7 @@ jobs:
             exit 1
           fi
 
-          grep -rhoP 'pkgforge-dev/\K[A-Za-z0-9_-]+' packages/*/pkg.toml 2>/dev/null \
+          grep -rhoP 'pkgforge-dev/\K[A-Za-z0-9_-]+' packages/*/package.stav 2>/dev/null \
             | sort -u > /tmp/existing.txt
 
           : > /tmp/missing.txt
@@ -107,6 +107,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GITHUB_TOKEN: ${{ github.token }}
+          # Who the recipe names as its maintainer until a human takes it.
+          MAINTAINER: qaidvoid
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -140,18 +142,17 @@ jobs:
             git checkout main
             git checkout -b "$branch"
 
-            # Scaffold, then pin. Resolve is what records the URL and hash;
-            # the scaffold deliberately leaves the human fields as TODO.
-            if ! sbuild new "$pkg" "pkgforge-dev/${repo}" --tag-suffix-strip \
-                 || ! sbuild resolve . "$pkg" \
-                 || ! sbuild hashfill; then
+            # Writes the recipe and pins the current release. Categories and
+            # repology names are left for the human filling the PR in.
+            if ! soar recipe new "$pkg" "pkgforge-dev/${repo}" --maintainer "$MAINTAINER"; then
               echo "::warning::Failed to generate package for ${pkg}"
               git checkout main
               git branch -D "$branch"
+              git clean -fdq packages
               continue
             fi
 
-            recipe_path="packages/${pkg}/pkg.toml"
+            recipe_path="packages/${pkg}/package.stav"
             git add "packages/${pkg}"
             git commit -m "${pkg}: init"
             git push origin "$branch"
@@ -167,10 +168,9 @@ jobs:
 
           ### TODO before merge
           - [ ] \`category\`: pick from [freedesktop menu spec](https://specifications.freedesktop.org/menu-spec/latest/apa.html)
-                    - [ ] \`repology\`: verify at https://repology.org/projects/
-          - [ ] Review description/license/homepage
-          - [ ] `license`: verify upstream license
-          - [ ] Confirm the pinned hash matches upstream
+          - [ ] \`repology\`: verify at https://repology.org/projects/
+          - [ ] Review description and homepage
+          - [ ] \`license\`: the AppImage repository's licence is not the application's, so use upstream's
 
           ---
           <sub>🤖 This PR was automatically created from [Anylinux-AppImages](https://github.com/pkgforge-dev/Anylinux-AppImages)</sub>
