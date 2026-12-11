@@ -9,26 +9,20 @@ source      = "https://github.com/alist-org/alist"
 
 update github { repo = "pkgforge/builds", tag = r"alist-v?(\d.*)" }
 
-artifact x86_64 {
-  arch = x86_64
-  url  = "https://github.com/AlistGo/alist/releases/download/v#{self.version}/alist-linux-musl-amd64.tar.gz"
-  install {
-    alist = "bin/alist"
-  }
-}
+let files: Map<Str, Str> = { alist = "bin/alist" }
 
-artifact aarch64 {
-  arch = aarch64
-  url  = "https://github.com/AlistGo/alist/releases/download/v#{self.version}/alist-linux-musl-arm64.tar.gz"
-  install {
-    alist = "bin/alist"
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch    = a
+    url     = "https://github.com/AlistGo/alist/releases/download/v#{self.version}/alist-linux-musl-#{goarch(a)}.tar.gz"
+    install = files
   }
 }
 
 artifact riscv64 {
-  arch = riscv64
-  url  = "https://github.com/pkgforge/builds/releases/download/alist-#{self.version}/alist-#{self.version}-riscv64-linux.tar.gz"
-  install {
-    alist = "bin/alist"
-  }
+  arch    = riscv64
+  url     = "https://github.com/pkgforge/builds/releases/download/alist-#{self.version}/alist-#{self.version}-riscv64-linux.tar.gz"
+  install = files
 }

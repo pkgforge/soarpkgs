@@ -8,30 +8,25 @@ repology    = ["micro"]
 
 update github { repo = "micro-editor/micro" }
 
+let files: Map<Str, Str> = {
+  micro                 = "bin/micro",
+  LICENSE               = "LICENSE",
+  "LICENSE-THIRD-PARTY" = "LICENSE-THIRD-PARTY",
+  "micro.1"             = "share/man/man1/micro.1",
+  "micro.desktop"       = "share/applications/micro.desktop",
+  "micro.svg"           = "share/icons/hicolor/scalable/apps/micro.svg",
+}
+
 artifact x86_64 {
-  arch = x86_64
-  url  = "https://github.com/micro-editor/micro/releases/download/v#{self.version}/micro-#{self.version}-linux64-static.tar.gz"
-  root = "micro-#{self.version}"
-  install {
-    micro                 = "bin/micro"
-    LICENSE               = "LICENSE"
-    "LICENSE-THIRD-PARTY" = "LICENSE-THIRD-PARTY"
-    "micro.1"             = "share/man/man1/micro.1"
-    "micro.desktop"       = "share/applications/micro.desktop"
-    "micro.svg"           = "share/icons/hicolor/scalable/apps/micro.svg"
-  }
+  arch    = x86_64
+  url     = "https://github.com/micro-editor/micro/releases/download/v#{self.version}/micro-#{self.version}-linux64-static.tar.gz"
+  root    = "micro-#{self.version}"
+  install = files
 }
 
 artifact aarch64 {
-  arch = aarch64
-  url  = "https://github.com/micro-editor/micro/releases/download/v#{self.version}/micro-#{self.version}-linux-arm64.tar.gz"
-  root = "micro-#{self.version}"
-  install {
-    micro                 = "bin/micro"
-    LICENSE               = "LICENSE"
-    "LICENSE-THIRD-PARTY" = "LICENSE-THIRD-PARTY"
-    "micro.1"             = "share/man/man1/micro.1"
-    "micro.desktop"       = "share/applications/micro.desktop"
-    "micro.svg"           = "share/icons/hicolor/scalable/apps/micro.svg"
-  }
+  arch    = aarch64
+  url     = "https://github.com/micro-editor/micro/releases/download/v#{self.version}/micro-#{self.version}-linux-arm64.tar.gz"
+  root    = "micro-#{self.version}"
+  install = files
 }

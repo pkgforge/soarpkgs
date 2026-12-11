@@ -9,21 +9,16 @@ source      = "https://github.com/astral-sh/ruff"
 
 update github { repo = "pkgforge/builds", tag = r"ruff-v?(\d.*)" }
 
-artifact x86_64 {
-  arch = x86_64
-  url  = "https://github.com/astral-sh/ruff/releases/download/#{self.version}/ruff-x86_64-unknown-linux-musl.tar.gz"
-  root = "ruff-x86_64-unknown-linux-musl"
-  install {
-    ruff = "bin/ruff"
-  }
-}
+let arches: List<Arch> = [x86_64, aarch64]
 
-artifact aarch64 {
-  arch = aarch64
-  url  = "https://github.com/astral-sh/ruff/releases/download/#{self.version}/ruff-aarch64-unknown-linux-musl.tar.gz"
-  root = "ruff-aarch64-unknown-linux-musl"
-  install {
-    ruff = "bin/ruff"
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/astral-sh/ruff/releases/download/#{self.version}/ruff-#{a}-unknown-linux-musl.tar.gz"
+    root = "ruff-#{a}-unknown-linux-musl"
+    install {
+      ruff = "bin/ruff"
+    }
   }
 }
 

@@ -8,18 +8,16 @@ repology    = ["fnm"]
 
 update github { repo = "Schniz/fnm" }
 
+let files: Map<Str, Str> = { fnm = "bin/fnm" }
+
 artifact x86_64 {
-  arch = x86_64
-  url  = "https://github.com/Schniz/fnm/releases/download/v#{self.version}/fnm-linux.zip"
-  install {
-    fnm = "bin/fnm"
-  }
+  arch    = x86_64
+  url     = "https://github.com/Schniz/fnm/releases/download/v#{self.version}/fnm-linux.zip"
+  install = files
 }
 
 artifact aarch64 {
-  arch = aarch64
-  url  = "https://github.com/Schniz/fnm/releases/download/v#{self.version}/fnm-arm64.zip"
-  install {
-    fnm = "bin/fnm"
-  }
+  arch    = aarch64
+  url     = "https://github.com/Schniz/fnm/releases/download/v#{self.version}/fnm-arm64.zip"
+  install = files
 }
