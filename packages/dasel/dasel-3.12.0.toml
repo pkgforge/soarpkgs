@@ -1,0 +1,22 @@
+version = "3.12.0"
+date    = "2026-12-09T19:46:48Z"
+
+[url]
+x86_64-linux  = "https://github.com/TomWright/dasel/releases/download/v3.12.0/dasel_linux_amd64"
+aarch64-linux = "https://github.com/TomWright/dasel/releases/download/v3.12.0/dasel_linux_arm64"
+
+[blake3]
+x86_64-linux  = "f7ded03aaa632fb49c13f72f0290a48516a9d0ceba334ac5e57d45ac8e9d8132"
+aarch64-linux = "ced9cd5b53a2713b92bc75c4dad510f8dbe3c923015a32d45dfdb5df3d15c478"
+
+[sha256]
+x86_64-linux  = "1d998f5e56b0adc4c954195537aaffcaea54e07eb33ce23129917af6f892005d"
+aarch64-linux = "d5d1e25bf8106fcc8c1b85e91739b085937da3302f52d555cefd355aeb60f209"
+
+[size]
+x86_64-linux  = 12820640
+aarch64-linux = 11796640
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/TomWright/dasel/master/LICENSE"
+to     = "LICENSE"

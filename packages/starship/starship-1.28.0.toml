@@ -1,0 +1,26 @@
+version = "1.28.0"
+date    = "2026-12-06T14:16:52Z"
+
+[url]
+x86_64-linux  = "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-unknown-linux-musl.tar.gz"
+aarch64-linux = "https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-unknown-linux-musl.tar.gz"
+riscv64-linux = "https://github.com/starship/starship/releases/download/v1.28.0/starship-riscv64gc-unknown-linux-musl.tar.gz"
+
+[blake3]
+x86_64-linux  = "a5b721ed90bf23e7b58a8e1497b34345346a0bd850154b258fa341af8b6aafa4"
+aarch64-linux = "868434d13fb49f8214b511ef52712e179995318af3f8f0d947e2d5449657f629"
+riscv64-linux = "698e0379f0c3249e72c247c8e0231f38fad10cbfb630d572f506f0f7269e2656"
+
+[sha256]
+x86_64-linux  = "fbb1a6b10f148b0cc7a174601430d0f29b80df2a115f2ab2cfc3b1c744df0e04"
+aarch64-linux = "d29296faadd11db877086492dca0a3e8bb042ddaf9c3501323102a35ea20a499"
+riscv64-linux = "ece15e808104475f90016f9c85550a92fffa837d55f829333f7125594517da98"
+
+[size]
+x86_64-linux  = 4966172
+aarch64-linux = 4532874
+riscv64-linux = 4843200
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/starship/starship/master/LICENSE"
+to     = "LICENSE"

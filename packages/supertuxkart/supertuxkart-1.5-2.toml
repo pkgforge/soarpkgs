@@ -1,0 +1,22 @@
+version = "1.5-2"
+date    = "2026-12-06T16:48:27Z"
+
+[url]
+aarch64-linux = "https://github.com/pkgforge-dev/SuperTuxKart-AppImage-Enhanced/releases/download/1.5-2%402026-12-06_1796575705/SuperTuxKart-1.5-2-anylinux-aarch64.AppImage"
+x86_64-linux  = "https://github.com/pkgforge-dev/SuperTuxKart-AppImage-Enhanced/releases/download/1.5-2%402026-12-06_1796575705/SuperTuxKart-1.5-2-anylinux-x86_64.AppImage"
+
+[blake3]
+aarch64-linux = "e2df53f3ce6b7e1c1990c10b1e2319d38c5b60272b903db30d8fb05324a2028b"
+x86_64-linux  = "e1047fefe48edd27cfc6d7899b6db2c030ff2a8a2704d1a36d1632d770d1ddb6"
+
+[sha256]
+aarch64-linux = "09aa7fd6051783ff0fc29036086ad6a77d2dcbfb5f321eb2c3bca08d21dd721f"
+x86_64-linux  = "afa2d155bada6baac1c5cc252c8690ad60f81a3182cc980215af97338f549042"
+
+[size]
+aarch64-linux = 707310258
+x86_64-linux  = 705620753
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/supertuxkart/stk-code/refs/heads/master/COPYING"
+to     = "LICENSE"

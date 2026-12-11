@@ -1,0 +1,22 @@
+version = "2.16.1"
+date    = "2026-12-07T12:58:46Z"
+
+[url]
+x86_64-linux  = "https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-Linux-x86_64"
+aarch64-linux = "https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-Linux-arm64"
+
+[blake3]
+x86_64-linux  = "d467d7a37d1439f3807bde94c6fed0206bca32fe0a548b53573fc25bba973b80"
+aarch64-linux = "f4af94a2fa96c827e9d4c834021fa6aa103dd86c055b4d013c58e7bf312b470d"
+
+[sha256]
+x86_64-linux  = "a61d39d96e6567f80066a978f37374116392ebae7024f1e09130eb1c96402244"
+aarch64-linux = "1456de767eff1cdd566a4a2f73d600f98d9f7af7e010212de98b40a02e02802e"
+
+[size]
+x86_64-linux  = 56665608
+aarch64-linux = 61590440
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/hadolint/hadolint/master/LICENSE"
+to     = "LICENSE"

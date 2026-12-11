@@ -1,0 +1,22 @@
+version = "11.7.2"
+date    = "2026-12-07T21:44:58Z"
+
+[url]
+x86_64-linux  = "https://github.com/schollz/croc/releases/download/v11.7.2/croc_v11.7.2_Linux-64bit.tar.gz"
+aarch64-linux = "https://github.com/schollz/croc/releases/download/v11.7.2/croc_v11.7.2_Linux-ARM64.tar.gz"
+riscv64-linux = "https://github.com/schollz/croc/releases/download/v11.7.2/croc_v11.7.2_Linux-RISCV64.tar.gz"
+
+[blake3]
+x86_64-linux  = "0d62acf26f15292665b2e5da3d63843ba3b0a2a5affee8f46df0802f4f78f389"
+aarch64-linux = "5509e1c749d0fd5b13ed0f5f015729094b3ae4506444e0156051bdc8932abb5d"
+riscv64-linux = "1344c58b6f6a5d715930ae96d3303b8e03457cb89e0bdd9471e7322648614c5f"
+
+[sha256]
+x86_64-linux  = "dbd52fdb8095a6a3219fa68775209bf7c98a8531c6b463aadff553f7319e19a7"
+aarch64-linux = "b362b86bbaaa9f77b49597457dbb4ede47b74ceabdf6439b5eccaa684c3af0d4"
+riscv64-linux = "51a5bb6aaf7558da3ee35a41f3ca6e2fd27262502ecc880cb527b27cd702b622"
+
+[size]
+x86_64-linux  = 13051246
+aarch64-linux = 11781947
+riscv64-linux = 12280545

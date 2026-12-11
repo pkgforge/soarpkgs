@@ -1,0 +1,22 @@
+version = "2.2.0"
+date    = "2026-12-08T10:17:33Z"
+
+[url]
+x86_64-linux  = "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-amd64-v2.2.0.tar.gz"
+aarch64-linux = "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-arm64-v2.2.0.tar.gz"
+riscv64-linux = "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-riscv64-v2.2.0.tar.gz"
+
+[blake3]
+x86_64-linux  = "349f456ff5116964d95d28b001aae206a1de42dae20b8b4088dcc01b29d5c6ab"
+aarch64-linux = "ad25655c02ff6bd6774f2751a5505023745dfe11d351ae1de4d10e8709e6c528"
+riscv64-linux = "e721a2f9b70e2f76082c7574f01ae6ee3dede0d12fdde1d37c5acd587de06de8"
+
+[sha256]
+x86_64-linux  = "7482a95771c7ac7adf1b59dd1c471ca11ab54387c35557a209d09a7b363dcda4"
+aarch64-linux = "b318c3e4952685cc339587a5039a704e5f6c74fe39dd734b5623306f83ae4a36"
+riscv64-linux = "32fdb6585038e7f56bd6211888a1a160fa120c0ba89ccd2a2e20bc7b0f22cc66"
+
+[size]
+x86_64-linux  = 14369964
+aarch64-linux = 13157792
+riscv64-linux = 13653520

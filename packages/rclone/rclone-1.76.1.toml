@@ -1,0 +1,22 @@
+version = "1.76.1"
+date    = "2026-12-09T20:24:19Z"
+
+[url]
+x86_64-linux  = "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.zip"
+aarch64-linux = "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm64.zip"
+
+[blake3]
+x86_64-linux  = "d8baeb910ca249f9dd3494f1bce499811f07ed1e2600ad45d871b92ddd16b344"
+aarch64-linux = "d7e941e96d2000bc096921ade897c07ae7571f8af4b88b1a32be44f4fa14101c"
+
+[sha256]
+x86_64-linux  = "76e009a1d5d9325eeec3f9e0f6140c48f7b06a8cc66cec4d8ce8f1024ffa6c31"
+aarch64-linux = "3eef4b7ed3f71f9d8c37ab63939caafb35f61441819bb91c53b4ce5c1181c698"
+
+[size]
+x86_64-linux  = 31742532
+aarch64-linux = 28776577
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/rclone/rclone/master/COPYING"
+to     = "LICENSE"

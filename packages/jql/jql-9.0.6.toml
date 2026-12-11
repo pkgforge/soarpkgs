@@ -1,0 +1,22 @@
+version = "9.0.6"
+date    = "2026-12-07T20:47:52Z"
+
+[url]
+x86_64-linux  = "https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-x86_64-unknown-linux-musl.tar.gz"
+aarch64-linux = "https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-aarch64-unknown-linux-musl.tar.gz"
+
+[blake3]
+x86_64-linux  = "52838cf5a6a04e55c6b0f894959f8fe1f9b2fd49e97f999b2b376b4d8add5f3d"
+aarch64-linux = "7c7f33354225ad893a29e3f5b07e3d9fb3f000381e80980c6ed1544f687bb819"
+
+[sha256]
+x86_64-linux  = "1db7b9411afaade0a3233f13779ad547e2336639913af9092a84a2c67691beb1"
+aarch64-linux = "879a659300f549aa6c7f5c1a82970b4ac0ac0e133dc44dbc07108c968eb4a89a"
+
+[size]
+x86_64-linux  = 681718
+aarch64-linux = 648886
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/yamafaktory/jql/main/LICENSE-MIT"
+to     = "LICENSE"

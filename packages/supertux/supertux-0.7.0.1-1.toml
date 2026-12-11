@@ -1,0 +1,22 @@
+version = "0.7.0.1-1"
+date    = "2026-12-06T16:44:43Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/SuperTux-AppImage-Enhanced/releases/download/0.7.0.1-1%402026-12-06_1796575482/SuperTux_2-0.7.0.1-1-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/SuperTux-AppImage-Enhanced/releases/download/0.7.0.1-1%402026-12-06_1796575482/SuperTux_2-0.7.0.1-1-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "c0070e1493989bced7bf36c73311d8944dd0da24362af6f0c3b50f6855e84e90"
+aarch64-linux = "e8d57b0eeb3dafd9b1d322891e073325b8465f12049ef9dedf62e982ac6a7bdf"
+
+[sha256]
+x86_64-linux  = "19de33ea5d3b003737890bb40c423673a5850a004d5e4d15c9ccd7cf135fafd0"
+aarch64-linux = "c4932b2fbcabba0a0d7800c5810e2b0bb1aebfa19f11062b840550ae64a95afa"
+
+[size]
+x86_64-linux  = 309462328
+aarch64-linux = 306030393
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/SuperTux/supertux/master/LICENSE.txt"
+to     = "LICENSE"
