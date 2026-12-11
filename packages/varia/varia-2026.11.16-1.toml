@@ -1,0 +1,22 @@
+version = "2026.11.16-1"
+date    = "2026-12-07T02:26:00Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/Varia-AppImage/releases/download/2026.11.16-1%402026-12-07_1796610358/Varia-2026.11.16-1-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/Varia-AppImage/releases/download/2026.11.16-1%402026-12-07_1796610358/Varia-2026.11.16-1-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "674f57886191cb1e029a0b15bd4529c8320f95b3234c75e648414c5f85562c8a"
+aarch64-linux = "c35bfb2b79e35d5c7b883716a63a2f6a0721bfbb6c6eb08877ad03017f3f54e1"
+
+[sha256]
+x86_64-linux  = "c0fd9390573c304f2c0be500667305eae5081742ddf91425f08073debc2b0721"
+aarch64-linux = "7569249eec7e03834d2575735daae07cf7e293c57d717334b0625609b6623fcf"
+
+[size]
+x86_64-linux  = 85580726
+aarch64-linux = 82738645
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/giantpinkrobots/varia/refs/heads/main/LICENSE"
+to     = "LICENSE"

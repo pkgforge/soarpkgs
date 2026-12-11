@@ -1,0 +1,22 @@
+version = "26.12.5-1"
+date    = "2026-12-07T20:47:08Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/QOwnNotes-AppImage/releases/download/26.12.5-1/QOwnNotes-26.12.5-1-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/QOwnNotes-AppImage/releases/download/26.12.5-1/QOwnNotes-26.12.5-1-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "28d024ef708e970933e7d10181e4d736c5d7a9330935fa1e6be760241c4f0fb4"
+aarch64-linux = "84fc8103d57aea040d1d3960ef9ac0b71919fda125798d592f92c709d852f5e0"
+
+[sha256]
+x86_64-linux  = "49970ed279ea06dea8c8bd01d6573e01c650a96552a35493fb68fb9a68f6594e"
+aarch64-linux = "1cb731dee948475af959425094ee862003d48859d55f3dee6fa4bfd5fbdf43c1"
+
+[size]
+x86_64-linux  = 57450960
+aarch64-linux = 57437835
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/pbek/QOwnNotes/main/LICENSE"
+to     = "LICENSE"

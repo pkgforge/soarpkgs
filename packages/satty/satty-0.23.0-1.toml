@@ -1,0 +1,22 @@
+version = "0.23.0-1"
+date    = "2026-12-03T13:17:20Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/Satty-AppImage/releases/download/0.23.0-1%402026-12-03_1796303839/Satty-0.23.0-1-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/Satty-AppImage/releases/download/0.23.0-1%402026-12-03_1796303839/Satty-0.23.0-1-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "1d6b5871e34b278bdf1f20f1e87dc6e6a70541eb9bb7662b3c5ad177db3fa753"
+aarch64-linux = "804ffd4321f969344ab3bf05b21f5db0eeabd0267abb5709202a6abb202e3e08"
+
+[sha256]
+x86_64-linux  = "a835289309d291d41af76706ff275684351239a5cb645795b0957a32cf5eb48b"
+aarch64-linux = "16be9761b075cd0e3659068c17259352abecf3b2211d25e75fed6b1812f2fd33"
+
+[size]
+x86_64-linux  = 24344329
+aarch64-linux = 23778826
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/Satty-org/Satty/main/LICENSE"
+to     = "LICENSE"

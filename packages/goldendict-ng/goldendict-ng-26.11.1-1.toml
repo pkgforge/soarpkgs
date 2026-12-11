@@ -1,0 +1,22 @@
+version = "26.11.1-1"
+date    = "2026-12-07T20:31:28Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/GoldenDict-ng-AppImage/releases/download/26.11.1-1%402026-12-07_1796675487/GoldenDict-ng-26.11.1-1-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/GoldenDict-ng-AppImage/releases/download/26.11.1-1%402026-12-07_1796675487/GoldenDict-ng-26.11.1-1-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "8db2fd4cf441f364f68e105bcc69a2c73842f339c38a4bb18730f43ba5ab6f5a"
+aarch64-linux = "114ffc95a06af9fd1459c0035cac6089f35407f323adf272bfcf03c44f056e46"
+
+[sha256]
+x86_64-linux  = "33d80d3ca49f5e5e57a4d97fe8a41ce9c4992e8ad222c34b0e8956eeb75b2052"
+aarch64-linux = "f9c097d969a51aa5ef6bb471543c9f94f2674cdd2bc3afde555884ff2ed31089"
+
+[size]
+x86_64-linux  = 198330984
+aarch64-linux = 190019669
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/xiaoyifang/goldendict-ng/staged/LICENSE.txt"
+to     = "LICENSE"

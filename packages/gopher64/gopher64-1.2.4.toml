@@ -1,0 +1,22 @@
+version = "1.2.4"
+date    = "2026-12-07T20:25:09Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/Gopher64-AppImage/releases/download/v1.2.4%402026-12-07_1796675106/Gopher64-v1.2.4-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/Gopher64-AppImage/releases/download/v1.2.4%402026-12-07_1796675106/Gopher64-v1.2.4-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "3a4ab885f2908f7e6800c0458135c724d69cf0ce42b4f2fa8069deaf09594252"
+aarch64-linux = "8fb4cd380fc7dffa89b1f29877f8d516d572c77599756e4f81f47633a9c71a30"
+
+[sha256]
+x86_64-linux  = "e9a9859f9bc2e422781f9972c434520d1229a77fde836f130993b74b366ab6b0"
+aarch64-linux = "c126523b0cbfc787358845bdebbb35b4893677da9218dcba84b7b3b6cf2066f0"
+
+[size]
+x86_64-linux  = 46120166
+aarch64-linux = 44033491
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/gopher64/gopher64/main/LICENSE"
+to     = "LICENSE"

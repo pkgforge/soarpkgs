@@ -1,0 +1,22 @@
+version = "6.1.0-1"
+date    = "2026-12-06T16:42:32Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/download/6.1.0-1%402026-12-06_1796575350/Newsflash-6.1.0-1-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/download/6.1.0-1%402026-12-06_1796575350/Newsflash-6.0.2-1-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "24865779f36c2b9d8447cf0ea9d908c9ad902475598b68a430bf4eb3c21bf8e7"
+aarch64-linux = "b77870337f348d39dcffbeba30d5a94af73c31afc069224803bac93e29ac410c"
+
+[sha256]
+x86_64-linux  = "819c7b39e30fcfe8ab4d070f6575120ab4d53623e91299ebf05a768571086f5f"
+aarch64-linux = "309717e72b80cca6fbf331a6c658adfa6653cad407efea07be7588ac528b0101"
+
+[size]
+x86_64-linux  = 122895224
+aarch64-linux = 115315370
+
+[[extra]]
+url    = "https://gitlab.com/news-flash/news_flash_gtk/-/raw/main/LICENSE"
+to     = "LICENSE"

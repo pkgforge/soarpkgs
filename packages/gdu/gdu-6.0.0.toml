@@ -1,0 +1,22 @@
+version = "6.0.0"
+date    = "2026-12-07T21:50:22Z"
+
+[url]
+x86_64-linux  = "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_linux_amd64_static.tgz"
+aarch64-linux = "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_linux_arm64.tgz"
+
+[blake3]
+x86_64-linux  = "cdec6dd8d845d45228fa35360db6589cda0a2f1bd90c5bf505473135fab8e522"
+aarch64-linux = "2f2bcb401cb6b0465368f194d93088bfb436b7cfaf269673bfbcd0dc8d2e541b"
+
+[sha256]
+x86_64-linux  = "c0de68a7f58f69216804d46c3bc24c22a630e770e33081c833cb3a13a6e29d93"
+aarch64-linux = "27c15cf3a7c6d85076e948f02db914501302a91f41e57ea54a7627479900d217"
+
+[size]
+x86_64-linux  = 8070066
+aarch64-linux = 7322295
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/dundee/gdu/master/LICENSE.md"
+to     = "LICENSE"

@@ -1,0 +1,22 @@
+version = "7.1.2.37-1"
+date    = "2026-12-07T20:38:00Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/ImageMagick-AppImage/releases/download/7.1.2.37-1%402026-12-07_1796675878/ImageMagick-7.1.2.37-1-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/ImageMagick-AppImage/releases/download/7.1.2.37-1%402026-12-07_1796675878/ImageMagick-7.1.2.37-1-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "87fc96cb12129bd49fc1deeca39dfb1007467f38af5c2102915b4661d3c06b72"
+aarch64-linux = "ac33d531af58ed6488b88338460dc6730a3a9b13c5ee4ad278ea785a122d2a8b"
+
+[sha256]
+x86_64-linux  = "476d52c6f18223c74c5f9be2a2f3bbd94922a6fb4db22c22697f9f70cfca1264"
+aarch64-linux = "537c7634016ee13fe00a4adfe0aa1e162b7d913257770c22c4edae7ce107fcbd"
+
+[size]
+x86_64-linux  = 33157954
+aarch64-linux = 31384389
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/ImageMagick/ImageMagick/main/LICENSE"
+to     = "LICENSE"

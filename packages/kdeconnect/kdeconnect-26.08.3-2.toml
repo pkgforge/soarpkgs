@@ -1,0 +1,22 @@
+version = "26.08.3-2"
+date    = "2026-12-07T20:44:20Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/kdeconnect-AppImage/releases/download/26.08.3-2%402026-12-07_1796676258/KDE_Connect-26.08.3-2-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/kdeconnect-AppImage/releases/download/26.08.3-2%402026-12-07_1796676258/KDE_Connect-26.08.3-2-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "81637915b7677d8969f38d9915e972d63300722e65139ce238771af67ac4a574"
+aarch64-linux = "4de64924ff3ad06e9862261a7108520b557eb7937da47085182f09c8ea8b8970"
+
+[sha256]
+x86_64-linux  = "6d410de16ce6d046fccb189fec052bbcccd1dedb38e59888579c9d37e158ff05"
+aarch64-linux = "11eede9a40020dfcadecee3efadb46e592dcc6c0ab19ab3443b5270e0cf2bec5"
+
+[size]
+x86_64-linux  = 61488275
+aarch64-linux = 61749024
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/KDE/kdeconnect-kde/refs/heads/master/LICENSES/GPL-2.0-only.txt"
+to     = "LICENSE"

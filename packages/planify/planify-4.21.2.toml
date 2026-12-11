@@ -1,0 +1,22 @@
+version = "4.21.2"
+date    = "2026-12-07T20:42:51Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/Planify-AppImage/releases/download/v4.21.2%402026-12-07_1796676169/Planify-v4.21.2-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/Planify-AppImage/releases/download/v4.21.2%402026-12-07_1796676169/Planify-v4.21.2-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "96924d4799e316c3630bcc81399bebcec451f7bdc91e8cc9348a94031d0381d0"
+aarch64-linux = "bf4f8b09074bcad9c71882c4078329658c8bf486415d8583958dbef5453b3979"
+
+[sha256]
+x86_64-linux  = "6afd5959cdc4386516daa7b67139067ca801dd00ebc55dc2d9f0fdab60df4099"
+aarch64-linux = "fd9f5a691ad19950812ba6f1078a1120b3770509d449a2155ee51f1c781d9afd"
+
+[size]
+x86_64-linux  = 39922706
+aarch64-linux = 39308085
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/alainm23/planify/main/LICENSE"
+to     = "LICENSE"

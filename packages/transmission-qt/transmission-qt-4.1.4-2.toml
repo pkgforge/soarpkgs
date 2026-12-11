@@ -1,0 +1,22 @@
+version = "4.1.4-2"
+date    = "2026-12-07T20:43:49Z"
+
+[url]
+x86_64-linux  = "https://github.com/pkgforge-dev/transmission-qt-AppImage/releases/download/4.1.4-2%402026-12-07_1796676227/Transmission_Qt-4.1.4-2-anylinux-x86_64.AppImage"
+aarch64-linux = "https://github.com/pkgforge-dev/transmission-qt-AppImage/releases/download/4.1.4-2%402026-12-07_1796676227/Transmission_Qt-4.1.4-2-anylinux-aarch64.AppImage"
+
+[blake3]
+x86_64-linux  = "85aab12a4951a7dce70ea183670dd0743e3bb964d5ba552d6d3acb23794f5a38"
+aarch64-linux = "c3c9248edd6fdb8b2af019168833c45485a939c79bc299c3f71b65ccd5852b70"
+
+[sha256]
+x86_64-linux  = "d58be0b381584348878337bb529865ecb202630141925dd59cbe767b58460233"
+aarch64-linux = "8e9248be837bd4062351be90068bec4e0c144c8bf964c95bdbc3c69f2060c05d"
+
+[size]
+x86_64-linux  = 27509568
+aarch64-linux = 27306759
+
+[[extra]]
+url    = "https://raw.githubusercontent.com/transmission/transmission/main/COPYING"
+to     = "LICENSE"
