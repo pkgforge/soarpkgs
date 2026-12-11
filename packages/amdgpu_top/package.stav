@@ -14,5 +14,9 @@ for a in arches {
   artifact "#{a}" {
     arch  = a
     asset = "amdgpu_top-#{self.version}-#{a}-linux.tar.gz"
+    install {
+      amdgpu_top = "bin/amdgpu_top"
+      LICENSE    = "LICENSE"
+    }
   }
 }
