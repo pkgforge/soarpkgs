@@ -1,0 +1,18 @@
+name        = "ptyxis"
+description = "Terminal for a container-oriented desktop"
+homepage    = ["https://gitlab.gnome.org/chergert/ptyxis"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [System, TerminalEmulator, Utility]
+repology    = ["ptyxis"]
+
+update github { repo = "pkgforge-dev/Ptyxis-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

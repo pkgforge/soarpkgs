@@ -1,0 +1,24 @@
+name        = "syncthing"
+description = "Open Source Continuous File Synchronization"
+homepage    = ["https://syncthing.net"]
+license     = "MPL-2.0"
+maintainer  = [qaidvoid]
+category    = [Filesystem, FileTransfer]
+repology    = ["syncthing"]
+
+update github { repo = "syncthing/syncthing" }
+
+let arches: List<Arch> = [x86_64, aarch64, riscv64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/syncthing/syncthing/releases/download/v#{self.version}/syncthing-linux-#{goarch(a)}-v#{self.version}.tar.gz"
+    root = "syncthing-linux-#{goarch(a)}-v#{self.version}"
+    install {
+      "LICENSE.txt" = "LICENSE.txt"
+      syncthing = "bin/syncthing"
+      "etc/linux-desktop/syncthing-ui.desktop" = "syncthing-ui.desktop"
+    }
+  }
+}

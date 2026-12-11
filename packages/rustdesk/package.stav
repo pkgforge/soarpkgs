@@ -1,0 +1,18 @@
+name        = "rustdesk"
+description = "Open-source remote desktop, a self-hosted alternative to TeamViewer"
+homepage    = ["https://rustdesk.com", "https://github.com/rustdesk/rustdesk"]
+license     = "AGPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Network, Utility, RemoteAccess]
+repology    = ["rustdesk"]
+
+update github { repo = "pkgforge-dev/RustDesk-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

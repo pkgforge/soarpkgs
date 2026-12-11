@@ -1,0 +1,23 @@
+name        = "jql"
+description = "A JSON Query Language CLI tool"
+homepage    = ["https://github.com/yamafaktory/jql"]
+license     = "MIT OR Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["jql"]
+
+update github { repo = "yamafaktory/jql", tag = r"jql-v(\d.*)" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/yamafaktory/jql/releases/download/jql-v#{self.version}/jql-v#{self.version}-#{a}-unknown-linux-musl.tar.gz"
+    install {
+      jql = "bin/jql"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/yamafaktory/jql", path = "LICENSE-MIT" }

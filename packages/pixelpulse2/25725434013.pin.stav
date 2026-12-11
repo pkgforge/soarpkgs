@@ -1,0 +1,13 @@
+date = "2026-05-12T09:25:59Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Pixelpulse2-AppImage/releases/download/25725434013/Pixelpulse2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "6cc75d891a86d9a4f39478c0f4ae7ce8c6f50c44fb02b2bc90e448102476541d"
+  sha256 = "6ccc53c3a0de529a88cf1a7eaf6b531de03545112475e96a3451e3c583477a5e"
+  size   = 106423211
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/analogdevicesinc/Pixelpulse2/refs/heads/master/LICENSE"
+}

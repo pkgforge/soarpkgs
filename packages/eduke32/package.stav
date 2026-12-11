@@ -1,0 +1,18 @@
+name        = "eduke32"
+description = "Advanced source port of Duke Nukem 3D"
+homepage    = ["https://www.eduke32.com", "https://voidpoint.io/terminx/eduke32"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame]
+repology    = ["eduke32"]
+
+update github { repo = "pkgforge-dev/EDuke32-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

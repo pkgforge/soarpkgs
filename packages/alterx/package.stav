@@ -1,0 +1,22 @@
+name        = "alterx"
+description = "Fast and customizable subdomain wordlist generator using DSL"
+homepage    = ["https://github.com/projectdiscovery/alterx"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Network, Security]
+repology    = ["alterx"]
+
+update github { repo = "projectdiscovery/alterx" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/projectdiscovery/alterx/releases/download/v#{self.version}/alterx_#{self.version}_linux_#{goarch(a)}.zip"
+    install {
+      LICENSE = "LICENSE"
+      alterx  = "bin/alterx"
+    }
+  }
+}

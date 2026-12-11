@@ -1,0 +1,21 @@
+date = "2026-07-23T05:27:57Z"
+
+artifact x86_64 {
+  url    = "https://github.com/getsops/sops/releases/download/v3.13.3/sops-v3.13.3.linux.amd64"
+  format = binary
+  blake3 = "2e0d82a8f6389f7a5340c187bc86eeefc9b4cf06b7a4604bbdbc32a5346bb052"
+  sha256 = "e5bec3346a873ae91d871550f3e698c1aad962aff462a080e40f25fde17fef6b"
+  size   = 52121762
+}
+
+artifact aarch64 {
+  url    = "https://github.com/getsops/sops/releases/download/v3.13.3/sops-v3.13.3.linux.arm64"
+  format = binary
+  blake3 = "9213c5ad5ce6b89d14b34c67191a4aa6887283b89b057950915f50db03312037"
+  sha256 = "53b0abacd38ef1b12a66d6c100956691b9cefce018d91f81e73ddf7438b94d77"
+  size   = 48300194
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/getsops/sops/main/LICENSE"
+}

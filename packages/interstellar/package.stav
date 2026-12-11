@@ -1,0 +1,17 @@
+name        = "interstellar"
+description = "App for Mbin, Lemmy and PieFed, connecting you to the fediverse"
+homepage    = ["https://interstellar.jwr.one", "https://github.com/interstellar-app/interstellar"]
+license     = "AGPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Network, News]
+
+update github { repo = "interstellar-app/interstellar" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*linux-#{a}.appimage"
+  }
+}

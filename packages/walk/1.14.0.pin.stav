@@ -1,0 +1,21 @@
+date = "2026-11-21T14:16:20Z"
+
+artifact x86_64 {
+  url    = "https://github.com/antonmedv/walk/releases/download/v1.14.0/walk_linux_amd64"
+  format = binary
+  blake3 = "14bfb5e9c00589a3b03dd70e76d435b4a37bdb5fbdf0ad7a3acccd4356f3bc72"
+  sha256 = "00d2555d0cc3d5cee71f89724f57150e3ebc4ed1c38fa9da78023e76744dbd3b"
+  size   = 13499744
+}
+
+artifact aarch64 {
+  url    = "https://github.com/antonmedv/walk/releases/download/v1.14.0/walk_linux_arm64"
+  format = binary
+  blake3 = "94fc5b037a141bcd697df95efe6029d640342e35ec485e1f2df312f541217cdb"
+  sha256 = "3cb402abb7a281dda2933739afc8d4c7289097f75a162a5f246a61470acb1f0e"
+  size   = 12818444
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/antonmedv/walk/master/LICENSE"
+}

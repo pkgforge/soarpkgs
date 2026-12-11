@@ -1,0 +1,17 @@
+date = "2026-12-02T07:31:14Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Clapper-AppImage/releases/download/0.10.0%402026-12-02_1796196672/Clapper-0.10.0-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "3cacba0ca8b211950cf1b65c18b632acbde58e501682d384b8ba49ef3355a318"
+  sha256 = "12382c00ced4938984c1d9c146a1df54c59bb29fc2fea44131231c249bfceb91"
+  size   = 99257514
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Clapper-AppImage/releases/download/0.10.0%402026-12-02_1796196672/Clapper-0.10.0-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "aa3ca5201262d65e759e2363bee012eae19212bc480cde30e2e2970ffaace92f"
+  sha256 = "9e4042c140e67e8ada8b234c57695c68a9ba8c33b16a1e7433b92c040d39e530"
+  size   = 92792484
+}

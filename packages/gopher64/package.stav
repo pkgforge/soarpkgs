@@ -1,0 +1,18 @@
+name        = "gopher64"
+description = "Highly compatible cross-platform Nintendo 64 emulator written in Rust"
+homepage    = ["https://github.com/gopher64/gopher64"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+repology    = ["gopher64"]
+
+update github { repo = "pkgforge-dev/Gopher64-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

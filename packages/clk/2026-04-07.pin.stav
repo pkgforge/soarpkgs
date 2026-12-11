@@ -1,0 +1,21 @@
+date = "2026-05-01T12:03:22Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/CLK-AppImage/releases/download/2026-04-07%402026-05-01_1777637001/Clock_Signal-2026-04-07-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "4bb72e4b06ef2a41b6add81ab3b5c7c943cc1a6aa4b19fc1bd17b80e75ce7acd"
+  sha256 = "8e2d332281c6c19083d87ea9f28e10adeea7606136b79dbb1a5a043f409fc1ec"
+  size   = 76514848
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/CLK-AppImage/releases/download/2026-04-07%402026-05-01_1777637001/Clock_Signal-2026-04-07-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "aa162d16ab41ff54b21f8a7db37c1e196a186fc1be8f9afe03dd9061980a3324"
+  sha256 = "37077694c9463cc937fe4f3c8858b432954c8eb7772ac793929bb3a50ad2f31b"
+  size   = 69952505
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/TomHarte/CLK/master/LICENCE"
+}

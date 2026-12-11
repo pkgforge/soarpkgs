@@ -1,0 +1,27 @@
+name        = "bandwhich"
+description = "Terminal bandwidth utilization tool"
+homepage    = ["https://github.com/imsnif/bandwhich"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Monitor, Network]
+repology    = ["bandwhich"]
+
+update github { repo = "imsnif/bandwhich" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/imsnif/bandwhich/releases/download/v#{self.version}/bandwhich-v#{self.version}-#{a}-unknown-linux-musl.tar.gz"
+    install {
+      bandwhich               = "bin/bandwhich"
+      "assets/bandwhich.1"    = "share/man/man1/bandwhich.1"
+      "assets/bandwhich.bash" = "share/bash-completion/completions/bandwhich"
+      "assets/bandwhich.fish" = "share/fish/vendor_completions.d/bandwhich.fish"
+      "assets/_bandwhich"     = "share/zsh/site-functions/_bandwhich"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/imsnif/bandwhich", path = "LICENSE.md" }

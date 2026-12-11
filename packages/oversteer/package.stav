@@ -1,0 +1,18 @@
+name        = "oversteer"
+description = "Steering wheel configuration tool"
+homepage    = ["https://github.com/berarma/oversteer"]
+license     = "GPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [Game, HardwareSettings]
+repology    = ["oversteer"]
+
+update github { repo = "pkgforge-dev/Oversteer-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,20 @@
+name        = "rofi"
+description = "Window switcher, run dialog and dmenu replacement"
+homepage    = ["https://github.com/davatorium/rofi"]
+license     = "MIT"
+maintainer  = [samueru_sama]
+category    = [System, Utility]
+repology    = ["rofi"]
+
+update github { repo = "pkgforge-dev/rofi-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { url = "https://raw.githubusercontent.com/davatorium/rofi/next/COPYING" }

@@ -1,0 +1,23 @@
+name        = "fzf"
+description = "A command-line fuzzy finder"
+homepage    = ["https://github.com/junegunn/fzf"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Utility]
+repology    = ["fzf"]
+
+update github { repo = "junegunn/fzf" }
+
+let arches: List<Arch> = [aarch64, x86_64, riscv64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*linux_#{goarch(a)}.tar.gz"
+    install {
+      fzf = "bin/fzf"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/junegunn/fzf", path = "LICENSE" }

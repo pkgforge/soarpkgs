@@ -1,0 +1,28 @@
+name        = "alist"
+description = "A file list/WebDAV program that supports multiple storages"
+homepage    = ["https://alistgo.com"]
+license     = "AGPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [FileManager, Network]
+repology    = ["alist"]
+source      = "https://github.com/alist-org/alist"
+
+update github { repo = "pkgforge/builds", tag = r"alist-v?(\d.*)" }
+
+let files: Map<Str, Str> = { alist = "bin/alist" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch    = a
+    url     = "https://github.com/AlistGo/alist/releases/download/v#{self.version}/alist-linux-musl-#{goarch(a)}.tar.gz"
+    install = files
+  }
+}
+
+artifact riscv64 {
+  arch    = riscv64
+  url     = "https://github.com/pkgforge/builds/releases/download/alist-#{self.version}/alist-#{self.version}-riscv64-linux.tar.gz"
+  install = files
+}

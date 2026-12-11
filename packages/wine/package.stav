@@ -1,0 +1,18 @@
+name        = "wine"
+description = "Compatibility layer to run Windows applications on POSIX systems"
+homepage    = ["https://www.winehq.org", "https://github.com/wine-mirror/wine"]
+license     = "LGPL-2.1-or-later"
+maintainer  = [qaidvoid]
+category    = [System, Utility, Emulator]
+repology    = ["wine"]
+
+update github { repo = "pkgforge-dev/wine-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

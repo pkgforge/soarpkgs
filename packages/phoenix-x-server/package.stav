@@ -1,0 +1,18 @@
+name        = "phoenix-x-server"
+description = "X Server for Android"
+homepage    = ["https://git.dec05eba.com/phoenix"]
+license     = "GPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [System]
+repology    = ["phoenix-x-server"]
+
+update github { repo = "pkgforge-dev/phoenix-x-server-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

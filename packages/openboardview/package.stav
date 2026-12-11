@@ -1,0 +1,20 @@
+name        = "openboardview"
+description = "Software for viewing .brd circuit board files"
+homepage    = ["https://github.com/OpenBoardView/OpenBoardView"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Electronics, Utility]
+repology    = ["openboardview"]
+
+update github { repo = "pkgforge-dev/OpenBoardView-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/OpenBoardView/OpenBoardView", path = "LICENSE" }

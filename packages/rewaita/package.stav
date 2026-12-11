@@ -1,0 +1,18 @@
+name        = "rewaita"
+description = "Recolor GTK4/LibAdwaita apps to popular color schemes"
+homepage    = ["https://github.com/SwordPuffin/Rewaita"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Settings, Utility, Graphics]
+repology    = ["rewaita"]
+
+update github { repo = "pkgforge-dev/Rewaita-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

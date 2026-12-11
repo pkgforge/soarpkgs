@@ -1,0 +1,17 @@
+name        = "postal"
+description = "POSTAL (1997), the classic isometric shooter by Running With Scissors"
+homepage    = ["https://github.com/RWS-Studios/POSTAL-SourceCode"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame]
+
+update github { repo = "pkgforge-dev/POSTAL-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

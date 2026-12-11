@@ -1,0 +1,17 @@
+date = "2026-10-24T07:14:48Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/ECWolf-AppImage/releases/download/1.4.2%402026-10-24_1792826086/ECWolf-1.4.2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "3599234a523fecd2eb9dccc9f3e74b0f99bbc6e29837f5e0039e90fe3ca8ec3d"
+  sha256 = "ef286b063f294dadf1b5c9160bc804417130685eac6cc33e16e23bb7c8ab7a77"
+  size   = 30894066
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/ECWolf-AppImage/releases/download/1.4.2%402026-10-24_1792826086/ECWolf-1.4.2-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "7fe0abaa56fd9e28add90b254a8b10299fcf5f9249dd4af0885b52bffcb3f23a"
+  sha256 = "8a3f6a08609bcec32cae19981a7d32503f3316e6c13eeb83aaa5c10a75f31228"
+  size   = 29824294
+}

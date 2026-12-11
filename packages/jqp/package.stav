@@ -1,0 +1,28 @@
+name        = "jqp"
+description = "A TUI playground to experiment with jq"
+homepage    = ["https://github.com/noahgorstein/jqp"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["jqp"]
+
+update github { repo = "noahgorstein/jqp" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86_64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/noahgorstein/jqp/releases/download/v#{self.version}/jqp_Linux_#{upstream_arch(a)}.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      jqp     = "bin/jqp"
+    }
+  }
+}

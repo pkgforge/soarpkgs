@@ -1,0 +1,17 @@
+date = "2026-12-02T07:39:25Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Gapless-AppImage/releases/download/4.6.2-1%402026-12-02_1796197164/Gapless-4.6.2-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "6a209abd3ea24832dba6f2e53d22047b840db2a5c862fecba78bb368cbff0d7c"
+  sha256 = "7b29fc892bd750f11ecc321058d7a7a3b21d9c37b80d5a424cf5319464b61063"
+  size   = 66145570
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Gapless-AppImage/releases/download/4.6.2-1%402026-12-02_1796197164/Gapless-4.6.2-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "92cf3ce931be8778343f0f99247c1461a3d017a8124da052c338efc5e52166d9"
+  sha256 = "d23070dd331765bdcf29f8c78c1787d5891872e158553714faae6e8afb2c04c2"
+  size   = 61827763
+}

@@ -1,0 +1,20 @@
+name        = "ocrmypdf"
+description = "Adds an OCR text layer to scanned PDF files, making them searchable"
+homepage    = ["https://github.com/ocrmypdf/OCRmyPDF"]
+license     = "MPL-2.0"
+maintainer  = [qaidvoid]
+category    = [Utility, Office]
+repology    = ["ocrmypdf"]
+
+update github { repo = "pkgforge-dev/OCRmyPDF-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/ocrmypdf/OCRmyPDF", path = "LICENSE" }

@@ -1,0 +1,18 @@
+name        = "starfox64recomp"
+description = "Static recompilation of the Nintendo 64 game Star Fox 64"
+homepage    = ["https://github.com/pkgforge-dev/Starfox64Recomp-AppImage"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame, Shooter]
+repology    = ["starfox64recomp"]
+
+update github { repo = "pkgforge-dev/Starfox64Recomp-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

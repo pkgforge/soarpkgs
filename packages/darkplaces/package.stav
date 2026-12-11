@@ -1,0 +1,21 @@
+name        = "darkplaces"
+description = "Modernized Quake game engine with advanced graphics and rendering"
+homepage    = [
+  "https://icculus.org/twilight/darkplaces/",
+  "https://github.com/DarkPlacesEngine/DarkPlaces",
+]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame]
+repology    = ["darkplaces"]
+
+update github { repo = "pkgforge-dev/DarkPlaces-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

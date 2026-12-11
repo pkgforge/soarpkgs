@@ -1,0 +1,17 @@
+date = "2026-11-01T18:16:31Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage/releases/download/3.2.6-2%402026-11-01_1793556989/GIMP-3.2.6-2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "01e5911ea09cacfacee7389d6373817a982d757e4a77a8c7e07ae66361964956"
+  sha256 = "108efe903906d19373268c6df0b10dfc664c0613627664af162001acc19a72e2"
+  size   = 197910496
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage/releases/download/3.2.6-2%402026-11-01_1793556989/GIMP-3.2.6-2-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "769c2ac633086782db81676e29259ca206bc849eb69161c14e426b174add1373"
+  sha256 = "b4f856c44fab36f5e61a5d037bd580a7451ddb9c0048d0b9e59ab3d04442c874"
+  size   = 176345494
+}

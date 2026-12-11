@@ -1,0 +1,25 @@
+name        = "dunst"
+description = "Lightweight and customizable notification daemon"
+homepage    = ["https://dunst-project.org", "https://github.com/pkgforge-dev/dunst-AppImage"]
+license     = "BSD-3-Clause"
+maintainer  = [samueru_sama]
+category    = [System, Utility]
+repology    = ["dunst"]
+
+update github { repo = "pkgforge-dev/dunst-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    asset      = "*#{a}*.appimage"
+    install_as = "bin/dunst"
+    links {
+      "bin/dunstctl" = "dunst"
+      "bin/dunstify" = "dunst"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/dunst-project/dunst", path = "LICENSE" }

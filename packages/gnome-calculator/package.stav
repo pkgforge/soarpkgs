@@ -1,0 +1,21 @@
+name        = "gnome-calculator"
+description = "GNOME Calculator"
+homepage    = [
+  "https://wiki.gnome.org/Apps/Calculator",
+  "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage",
+]
+license     = "GPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [Calculator, Utility]
+repology    = ["gnome-calculator"]
+
+update github { repo = "pkgforge-dev/Gnome-Calculator-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

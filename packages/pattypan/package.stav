@@ -1,0 +1,20 @@
+name        = "pattypan"
+description = "Bulk upload tool for Wikimedia Commons"
+homepage    = ["https://github.com/yarl/pattypan"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Utility, Network]
+repology    = ["pattypan"]
+
+update github { repo = "pkgforge-dev/Pattypan-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/yarl/pattypan", path = "LICENSE" }

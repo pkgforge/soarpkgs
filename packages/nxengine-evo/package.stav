@@ -1,0 +1,18 @@
+name        = "nxengine-evo"
+description = "Refactored and enhanced version of the NXEngine Cave Story game engine"
+homepage    = ["https://github.com/nxengine/nxengine-evo"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, AdventureGame, ActionGame]
+repology    = ["nxengine-evo"]
+
+update github { repo = "pkgforge-dev/NXEngine-evo-AppImage-Enhanced", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

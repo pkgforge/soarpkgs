@@ -1,0 +1,21 @@
+name        = "restic"
+description = "Fast, secure, efficient backup program"
+homepage    = ["https://restic.net"]
+license     = "BSD-2-Clause"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Archiving, Utility]
+repology    = ["restic"]
+
+update github { repo = "restic/restic" }
+
+let arches: List<Arch> = [x86_64, aarch64, riscv64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    url        = "https://github.com/restic/restic/releases/download/v#{self.version}/restic_#{self.version}_linux_#{goarch(a)}.bz2"
+    install_as = "bin/restic"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/restic/restic", path = "LICENSE" }

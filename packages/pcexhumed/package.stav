@@ -1,0 +1,17 @@
+name        = "pcexhumed"
+description = "Source port of PowerSlave/Exhumed built on EDuke32 Build engine technology"
+homepage    = ["https://github.com/NBlood/NBlood"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame]
+
+update github { repo = "pkgforge-dev/PCExhumed-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

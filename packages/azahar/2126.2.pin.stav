@@ -1,0 +1,17 @@
+date = "2026-11-01T18:30:45Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Azahar-AppImage-Enhanced/releases/download/2126.2%402026-11-01_1793557844/Azahar-2126.2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "ae76717c6a991e1a1fca3baddb8d83999f465282524f4336892fdefa73b5ed2e"
+  sha256 = "e05551104e9800b349dd06b4b0852c79838f7d465e84a3564a4ea5acf6964eac"
+  size   = 85216958
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Azahar-AppImage-Enhanced/releases/download/2126.2%402026-11-01_1793557844/Azahar-2126.2-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "331ed9c715bf557c1ee8b3cf726a331f28a43555c7bb6e99ac503a6497149cee"
+  sha256 = "0f7a0fb6cced722a73f424ad039f6b9fc667be18492412dc5ee7a6015ff479a3"
+  size   = 84004748
+}

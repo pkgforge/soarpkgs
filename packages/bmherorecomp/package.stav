@@ -1,0 +1,17 @@
+name        = "bmherorecomp"
+description = "Static recompilation of Bomberman Hero for the Nintendo 64"
+homepage    = ["https://github.com/RevoSucks/BMHeroRecomp"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame, AdventureGame]
+
+update github { repo = "pkgforge-dev/BMHeroRecomp-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

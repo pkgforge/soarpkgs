@@ -1,0 +1,18 @@
+name        = "mixxx"
+description = "Free and open-source DJ mixing software for live performances"
+homepage    = ["https://mixxx.org", "https://github.com/mixxxdj/mixxx"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Audio, Music, AudioVideo]
+repology    = ["mixxx"]
+
+update github { repo = "pkgforge-dev/Mixxx-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

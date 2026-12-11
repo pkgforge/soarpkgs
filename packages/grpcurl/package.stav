@@ -1,0 +1,28 @@
+name        = "grpcurl"
+description = "CLI tool for interacting with gRPC servers"
+homepage    = ["https://github.com/fullstorydev/grpcurl"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Network, Development]
+repology    = ["grpcurl"]
+
+update github { repo = "fullstorydev/grpcurl" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86_64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/fullstorydev/grpcurl/releases/download/v#{self.version}/grpcurl_#{self.version}_linux_#{upstream_arch(a)}.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      grpcurl = "bin/grpcurl"
+    }
+  }
+}

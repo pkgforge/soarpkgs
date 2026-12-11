@@ -1,0 +1,20 @@
+name        = "cemu"
+description = "Wii U emulator"
+homepage    = ["https://cemu.info", "https://github.com/cemu-project/Cemu"]
+license     = "MPL-2.0"
+maintainer  = [samueru_sama]
+category    = [Emulator, Game]
+repology    = ["cemu-wii-u-emulator"]
+
+update github { repo = "pkgforge-dev/Cemu-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/cemu-project/Cemu", path = "LICENSE.txt" }

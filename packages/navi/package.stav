@@ -1,0 +1,23 @@
+name        = "navi"
+description = "Interactive cheatsheet tool for the command-line"
+homepage    = ["https://github.com/denisidoro/navi"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Utility]
+repology    = ["navi"]
+
+update github { repo = "denisidoro/navi" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/denisidoro/navi/releases/download/v#{self.version}/navi-v#{self.version}-#{a}-unknown-linux-musl.tar.gz"
+    install {
+      navi = "bin/navi"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/denisidoro/navi", path = "LICENSE" }

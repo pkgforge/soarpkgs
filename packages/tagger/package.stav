@@ -1,0 +1,20 @@
+name        = "tagger"
+description = "Music tag editor"
+homepage    = ["https://github.com/nlogozzo/NickvisionTagger"]
+license     = "MIT"
+maintainer  = [fiftydinar]
+category    = [Audio, Utility]
+repology    = ["tagger"]
+
+update github { repo = "pkgforge-dev/Tagger-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/NickvisionApps/Tagger", path = "LICENSE" }

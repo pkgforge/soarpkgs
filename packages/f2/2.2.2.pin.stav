@@ -1,0 +1,17 @@
+date = "2025-11-10T19:30:49Z"
+
+artifact x86_64 {
+  url    = "https://github.com/ayoisaiah/f2/releases/download/v2.2.2/f2_2.2.2_linux_amd64.tar.gz"
+  format = binary
+  blake3 = "f19fc713ed38baa5e4a432d54b13b7a824caf32f4663a0890b83e813cf61be30"
+  sha256 = "d44bca9d9a08721655e0fd4a3459f4c2b844abb896de3e6a74551e8bf5f51432"
+  size   = 5547223
+}
+
+artifact aarch64 {
+  url    = "https://github.com/ayoisaiah/f2/releases/download/v2.2.2/f2_2.2.2_linux_arm64.tar.gz"
+  format = binary
+  blake3 = "d612c4e55c088ef95fff2d2019f1125c7950199fd6658c8428ee2a55a5c8155a"
+  sha256 = "65a38d8fe73a386d86f5163235ba3df04fc6cd45f73a6f67bf90ea02f1b9abfd"
+  size   = 5123839
+}

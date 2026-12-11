@@ -1,0 +1,20 @@
+name        = "whatsie"
+description = "Fast lightweight WhatsApp client based on Qt WebEngine"
+homepage    = ["https://github.com/keshavbhatt/whatsie"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Network, InstantMessaging, Chat]
+repology    = ["whatsie"]
+
+update github { repo = "pkgforge-dev/WhatSie-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/keshavbhatt/whatsie", path = "LICENSE" }

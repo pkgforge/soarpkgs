@@ -1,0 +1,17 @@
+date = "2026-11-28T00:32:25Z"
+
+artifact x86_64 {
+  url    = "https://github.com/xrelkd/clipcat/releases/download/v0.27.1/clipcat-0.27.1-x86_64-unknown-linux-musl.tar.gz"
+  format = binary
+  blake3 = "0f6369cb6ffa3387270d7a146f64b4fa2866d721bbdfe4ef578588c576fc5586"
+  sha256 = "421af9aaa6d1ba2c9623cec362690a07d98762f6b94a35e099d0d8fe4b63f606"
+  size   = 21565700
+}
+
+artifact aarch64 {
+  url    = "https://github.com/xrelkd/clipcat/releases/download/v0.27.1/clipcat-0.27.1-aarch64-unknown-linux-musl.tar.gz"
+  format = binary
+  blake3 = "77d37d7c8636310095a23edd13c4567e0e50f9ca714b4d30883faff08904f447"
+  sha256 = "b3edf0e0d0d074eeaebcc087e838ab157e60dbd597115f2f8a101f9efc55e1aa"
+  size   = 20588798
+}

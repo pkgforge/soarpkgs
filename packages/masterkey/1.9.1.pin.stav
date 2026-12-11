@@ -1,0 +1,17 @@
+date = "2026-12-02T07:47:27Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/masterkey-AppImage/releases/download/v1.9.1%402026-12-02_1796197646/Master_Key-v1.9.1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "5c86d8d27f8bbc4052d08b20d36b4e0e44d305bf30567436fd105083d1e2a26a"
+  sha256 = "c573f16463f926d6d408b1fdd56ad03f3d35a34f932b0062c2375531744c9b71"
+  size   = 37014683
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/masterkey-AppImage/releases/download/v1.9.1%402026-12-02_1796197646/Master_Key-v1.9.1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "0d8055a7b616ff96bf0dffd647c21998a4b0916fa8fe53a3de590569c468ab76"
+  sha256 = "04144bd4b5ba84b8a3b4eb103ddef2167f761d3b4174f87f252a1bdd8153db1d"
+  size   = 37025790
+}

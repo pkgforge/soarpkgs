@@ -1,0 +1,20 @@
+name        = "opencode-desktop"
+description = "AI coding agent desktop client"
+homepage    = ["https://github.com/VSCodium/vscodium"]
+license     = "MIT"
+maintainer  = [samueru_sama]
+category    = [Development, IDE, TextEditor]
+repology    = ["opencode-desktop"]
+
+update github { repo = "pkgforge-dev/opencode-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/anomalyco/opencode", path = "LICENSE" }

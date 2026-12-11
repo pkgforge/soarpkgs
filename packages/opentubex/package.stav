@@ -1,0 +1,17 @@
+name        = "opentubex"
+description = "Privacy-minded YouTube client that also plays from any yt-dlp supported site"
+homepage    = ["https://opentubex.org", "https://github.com/OpenTubeX/OpenTubeX"]
+license     = "AGPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [AudioVideo, Video, Network]
+
+update github { repo = "OpenTubeX/OpenTubeX" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*-#{goarch(a)}.appimage"
+  }
+}

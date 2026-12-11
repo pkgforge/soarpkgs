@@ -1,0 +1,18 @@
+name        = "mini-vmac"
+description = "Emulator of early Macintosh computers such as the Mac Plus and 128K"
+homepage    = ["https://www.gryphel.com/c/minivmac/", "https://github.com/minivmac/minivmac"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+repology    = ["minivmac"]
+
+update github { repo = "pkgforge-dev/Mini-vMac-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

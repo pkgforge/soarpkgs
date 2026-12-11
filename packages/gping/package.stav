@@ -1,0 +1,30 @@
+name        = "gping"
+description = "Ping, but with a graph"
+homepage    = ["https://github.com/orf/gping"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Network, Utility]
+repology    = ["gping"]
+
+update github { repo = "orf/gping", tag = r"gping-v(\d.*)" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86_64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/orf/gping/releases/download/gping-v#{self.version}/gping-Linux-musl-#{upstream_arch(a)}.tar.gz"
+    install {
+      gping     = "bin/gping"
+      "gping.1" = "share/man/man1/gping.1"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/orf/gping", path = "LICENSE" }

@@ -1,0 +1,17 @@
+date = "2026-11-01T18:20:58Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Kate-AppImage-Enhanced/releases/download/26.08.2-1%402026-11-01_1793557257/Kate-26.08.2-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "e945887e9b362d774d6c7ce5d01ae076aa1c398446ece3be8d58abcfcf5ab0a6"
+  sha256 = "b5a2a49c18eed31f386f7300e9c6da66e5ac3ddbe9848acea60ec08c052f12ae"
+  size   = 70136910
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Kate-AppImage-Enhanced/releases/download/26.08.2-1%402026-11-01_1793557257/Kate-26.08.2-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "01dbcd19b0229cdffe183c94534d64ad613c405d9b55c2ce8f24cb4ff6445aaa"
+  sha256 = "ddd227a9791e3badffa237716be2336fd305b7c9d2c10f1fea5a83005b8a4e2e"
+  size   = 69958729
+}

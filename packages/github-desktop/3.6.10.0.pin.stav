@@ -1,0 +1,21 @@
+date = "2026-11-01T18:29:07Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/download/3.6.10.0%402026-11-01_1793557746/Desktop_Plus-3.6.10.0-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "08e82712d152cb531b98d011bf9cc411e73f230d3e3bc569676991b2a4a56878"
+  sha256 = "3a5e8299490e11aa441d942900b75b3981d62d781e6fd6501b3c5501aade148f"
+  size   = 254796708
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/download/3.6.10.0%402026-11-01_1793557746/Desktop_Plus-3.6.10.0-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "06be7af67b50527681cabb2eb6a048390dff06b3a9388c8438c119ade4c5c989"
+  sha256 = "e06dfa6402c9863bedcd007d7daf3ef4943050175e475d29274bb5f1bc934d87"
+  size   = 216958412
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/shiftkey/desktop/linux/LICENSE"
+}

@@ -1,0 +1,17 @@
+date = "2026-12-02T07:29:20Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/download/2.4.3-19%402026-12-02_1796196558/EasyTAG-2.4.3-19-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "71473d4c2664d8da60611e71d9035774e3091b13aa1f645d55875ceb15f91cc5"
+  sha256 = "3766f2495c5e332d0fb8714708b52796b367ccb74a7c9dcdefebe130bca40e82"
+  size   = 19803833
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/download/2.4.3-19%402026-12-02_1796196558/EasyTAG-2.4.3-19-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "d7bb886724373bff5ae290e7a796dd22249d7f4059c83e1404f009156674275c"
+  sha256 = "493def959876f53245fec7454a17d86ade6fd143f84bdc6cb514cf529ee70efb"
+  size   = 19166178
+}

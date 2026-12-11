@@ -1,0 +1,18 @@
+name        = "rnote"
+description = "Sketch and take handwritten notes"
+homepage    = ["https://rnote.flxzt.net", "https://github.com/pkgforge-dev/Rnote-AppImage"]
+license     = "GPL-3.0-only"
+maintainer  = [fiftydinar]
+category    = [Graphics, Office]
+repology    = ["rnote"]
+
+update github { repo = "pkgforge-dev/Rnote-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

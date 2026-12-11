@@ -1,0 +1,20 @@
+name        = "sameboy"
+description = "Accurate Game Boy and Game Boy Color emulator written in C"
+homepage    = ["https://sameboy.github.io", "https://github.com/LIJI32/SameBoy"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+repology    = ["sameboy"]
+
+update github { repo = "pkgforge-dev/SameBoy-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/LIJI32/SameBoy", path = "LICENSE" }

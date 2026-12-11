@@ -1,0 +1,18 @@
+name        = "plus42"
+description = "Scientific programmable calculator, an enhanced HP-42S simulator"
+homepage    = ["https://thomasokken.com/plus42"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Calculator, Science, Utility]
+repology    = ["plus42"]
+
+update github { repo = "pkgforge-dev/Plus42-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

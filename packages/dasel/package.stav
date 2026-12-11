@@ -1,0 +1,20 @@
+name        = "dasel"
+description = "Select, put and delete data from JSON, TOML, YAML, XML and CSV"
+homepage    = ["https://github.com/TomWright/dasel"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["dasel"]
+
+update github { repo = "TomWright/dasel" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/TomWright/dasel/releases/download/v#{self.version}/dasel_linux_#{goarch(a)}"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/TomWright/dasel", path = "LICENSE" }

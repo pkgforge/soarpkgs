@@ -1,0 +1,17 @@
+date = "2026-11-01T18:26:28Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/CopyQ-AppImage/releases/download/16.0.0-1%402026-11-01_1793557587/CopyQ-16.0.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "264fd2931b79dab601e546f24eb955e05721b0a059749c96c43fb08c7173ae66"
+  sha256 = "a83dba9ba6c017cecf1f482f1c413968775797a96f1993892dbfbdb24412aa42"
+  size   = 48477239
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/CopyQ-AppImage/releases/download/16.0.0-1%402026-11-01_1793557587/CopyQ-16.0.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "80d9efdbe940b9d734fe66d8a3744a025c3b7f44fa60ff90b81b19acba77f14e"
+  sha256 = "cb29c0972781f6238e9d0bfcd5663276036c72ee6c9e734db8c37b8b226fa1fa"
+  size   = 48568743
+}

@@ -1,0 +1,18 @@
+name        = "dillo"
+description = "Lightweight multi-platform graphical web browser built on FLTK"
+homepage    = ["https://dillo-browser.org", "https://github.com/dillo-browser/dillo"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Network, WebBrowser]
+repology    = ["dillo"]
+
+update github { repo = "pkgforge-dev/Dillo-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

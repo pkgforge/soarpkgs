@@ -1,0 +1,23 @@
+name        = "lf"
+description = "Terminal file manager"
+homepage    = ["https://github.com/gokcehan/lf"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, FileManager, Utility]
+repology    = ["lf"]
+
+update github { repo = "gokcehan/lf", tag = r"(.+)" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/gokcehan/lf/releases/download/#{self.version}/lf-linux-#{goarch(a)}.tar.gz"
+    install {
+      lf = "bin/lf"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/gokcehan/lf", path = "LICENSE" }

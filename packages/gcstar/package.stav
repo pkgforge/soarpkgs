@@ -1,0 +1,18 @@
+name        = "gcstar"
+description = "Personal collection manager for movies, books, music, games and more"
+homepage    = ["https://www.gcstar.org", "https://gitlab.com/GCstar/GCstar"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Utility, Database]
+repology    = ["gcstar"]
+
+update github { repo = "pkgforge-dev/GCstar-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

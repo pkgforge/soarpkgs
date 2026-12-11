@@ -1,0 +1,18 @@
+name        = "vice"
+description = "Versatile Commodore Emulator for C64, C128, VIC20, PET and more"
+homepage    = ["https://vice-emu.sourceforge.io", "https://github.com/VICE-Team/svn-mirror"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+repology    = ["vice"]
+
+update github { repo = "pkgforge-dev/VICE-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

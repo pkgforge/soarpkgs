@@ -1,0 +1,22 @@
+name        = "dyff"
+description = "Diff tool for YAML files, and sometimes JSON"
+homepage    = ["https://github.com/homeport/dyff"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["dyff"]
+
+update github { repo = "homeport/dyff" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/homeport/dyff/releases/download/v#{self.version}/dyff_#{self.version}_linux_#{goarch(a)}.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      dyff    = "bin/dyff"
+    }
+  }
+}

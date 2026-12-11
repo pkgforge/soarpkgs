@@ -1,0 +1,21 @@
+name        = "qtcreator"
+description = "Cross-platform C++/QML IDE for Qt application development"
+homepage    = [
+  "https://www.qt.io/product/development-tools",
+  "https://github.com/qt-creator/qt-creator",
+]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Development, IDE]
+repology    = ["qtcreator"]
+
+update github { repo = "pkgforge-dev/QtCreator-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

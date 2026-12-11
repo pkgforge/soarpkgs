@@ -1,0 +1,22 @@
+name        = "bingrep"
+description = "Cross-platform binary parser and colorizer"
+homepage    = ["https://github.com/m4b/bingrep"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["bingrep"]
+
+update github { repo = "pkgforge/builds", tag = r"bingrep-v?(\d.*)" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "bingrep-#{self.version}-#{a}-linux.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      bingrep = "bin/bingrep"
+    }
+  }
+}

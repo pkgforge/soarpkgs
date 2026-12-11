@@ -1,0 +1,17 @@
+name        = "tachoparser"
+description = "Parser for tachograph files, supporting VU and driver card data"
+homepage    = ["https://github.com/traconiq/tachoparser"]
+license     = "AGPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Utility]
+
+update github { repo = "pkgforge-dev/tachoparser-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,28 @@
+name        = "git-cliff"
+description = "Highly customizable changelog generator following Conventional Commits"
+homepage    = ["https://git-cliff.org"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["git-cliff"]
+
+update github { repo = "orhun/git-cliff" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/orhun/git-cliff/releases/download/v#{self.version}/git-cliff-#{self.version}-#{a}-unknown-linux-musl.tar.gz"
+    root = "git-cliff-#{self.version}"
+    install {
+      "LICENSE-MIT" = "LICENSE-MIT"
+      "LICENSE-APACHE" = "LICENSE-APACHE"
+      "git-cliff" = "bin/git-cliff"
+      "completions/git-cliff.bash" = "share/bash-completion/completions/git-cliff"
+      "completions/git-cliff.fish" = "share/fish/vendor_completions.d/git-cliff.fish"
+      "man/git-cliff.1" = "share/man/man1/git-cliff.1"
+      "completions/_git-cliff" = "share/zsh/site-functions/_git-cliff"
+    }
+  }
+}

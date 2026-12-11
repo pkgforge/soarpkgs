@@ -1,0 +1,18 @@
+name        = "shiru"
+description = "A personal anime library manager for watching and tracking your collection in real time"
+homepage    = ["https://github.com/RockinChaos/Shiru"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [AudioVideo, Video]
+repology    = ["shiru"]
+
+update github { repo = "pkgforge-dev/Shiru-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,18 @@
+name        = "flashrom"
+description = "Utility for detecting, reading, writing, verifying and erasing flash chips"
+homepage    = ["https://flashrom.org", "https://github.com/flashrom/flashrom"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Utility, System, Electronics]
+repology    = ["flashrom"]
+
+update github { repo = "pkgforge-dev/Flashrom-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,17 @@
+name        = "hp-15c-simulator"
+description = "Simulator of the HP-15C RPN scientific programmable calculator"
+homepage    = ["https://hp-15c-simulator.de"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Calculator, Utility, Science]
+
+update github { repo = "pkgforge-dev/HP-15C-Simulator-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

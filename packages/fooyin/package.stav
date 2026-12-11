@@ -1,0 +1,18 @@
+name        = "fooyin"
+description = "A customisable Qt music player for Linux"
+homepage    = ["https://fooyin.org", "https://github.com/fooyin/fooyin"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Audio, Music, Player]
+repology    = ["fooyin"]
+
+update github { repo = "pkgforge-dev/fooyin-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,17 @@
+name        = "asphyxia-core"
+description = "Local private server for Konami BEMANI arcade rhythm games"
+homepage    = ["https://asphyxia-core.github.io", "https://github.com/asphyxia-core/core"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, Network, Emulator]
+
+update github { repo = "pkgforge-dev/Asphyxia-CORE-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,20 @@
+name        = "drally"
+description = "Open source game engine remake of Death Rally (1996)"
+homepage    = ["https://github.com/urxp/dRally"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Game, ArcadeGame, ActionGame]
+repology    = ["drally"]
+
+update github { repo = "pkgforge-dev/dRally-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/urxp/dRally", path = "LICENSE" }

@@ -1,0 +1,23 @@
+name        = "firefox"
+description = "Mozilla Firefox web browser"
+homepage    = [
+  "https://www.mozilla.org/firefox",
+  "https://github.com/pkgforge-dev/Firefox-AppImage",
+]
+license     = "MPL-2.0"
+maintainer  = [qaidvoid]
+category    = [Network, WebBrowser]
+repology    = ["firefox"]
+
+update github { repo = "pkgforge-dev/Firefox-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/mozilla-firefox/firefox", path = "LICENSE" }

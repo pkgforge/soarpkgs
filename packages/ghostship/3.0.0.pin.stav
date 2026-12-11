@@ -1,0 +1,21 @@
+date = "2026-11-07T13:58:50Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Ghostship-AppImage-Enhanced/releases/download/3.0.0%402026-11-07_1794059929/Ghostship-3.0.0-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "027623b6f76336b88195c0eb0695af25d459f9809f149a218e50fb748a24b1f8"
+  sha256 = "37f0068a4d2ab61e492c6dbb9b26ae688c5c08b9e5869bc57d0b7e61732f43ae"
+  size   = 35321121
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Ghostship-AppImage-Enhanced/releases/download/3.0.0%402026-11-07_1794059929/Ghostship-3.0.0-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "60eda64f731043781b0d29e93352ff28f6b4e219a5b936688b77120e2381fa7c"
+  sha256 = "410e07000bb97ec80c983b429cef90a0bbeabf002840be82b4dda7b514b63886"
+  size   = 35725815
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/HarbourMasters/Ghostship/develop/LICENSE.md"
+}

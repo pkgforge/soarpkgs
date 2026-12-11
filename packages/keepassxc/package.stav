@@ -1,0 +1,20 @@
+name        = "keepassxc"
+description = "Cross-platform community-driven port of the KeePass password manager"
+homepage    = ["https://keepassxc.org/", "https://github.com/keepassxreboot/keepassxc"]
+license     = "GPL-2.0-only OR GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Security, Utility]
+repology    = ["keepassxc"]
+
+update github { repo = "pkgforge-dev/KeePassXC-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/keepassxreboot/keepassxc", path = "COPYING" }

@@ -1,0 +1,27 @@
+name        = "ncdu"
+description = "Disk usage analyzer with an ncurses interface"
+homepage    = ["https://dev.yorhel.nl/ncdu"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Filesystem, Utility]
+repology    = ["ncdu"]
+source      = "https://code.blicky.net/yorhel/ncdu"
+
+update html {
+  url     = "https://dev.yorhel.nl/ncdu"
+  pattern = r"ncdu-(\d+\.\d+(?:\.\d+)?)-linux"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://dev.yorhel.nl/download/ncdu-#{self.version}-linux-#{a}.tar.gz"
+    install {
+      ncdu = "bin/ncdu"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://code.blicky.net/yorhel/ncdu", path = "LICENSES/MIT.txt" }

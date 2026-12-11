@@ -1,0 +1,17 @@
+date = "2026-10-27T05:22:47Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/POSTAL-AppImage/releases/download/adb5a30c1%402026-10-27_1793078566/POSTAL-adb5a30c1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "94548a85e1a6458a56a0bdcf2e93e3bd48d01e924c7bdbe879c02951945a8aac"
+  sha256 = "b7e2ca7db674b44e083f619dae570c719a390c2b6ee2766ae3eb5425c8593210"
+  size   = 19652190
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/POSTAL-AppImage/releases/download/adb5a30c1%402026-10-27_1793078566/POSTAL-adb5a30c1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "5a0874b7afbafb436be243327e7cb31d10bf021819799b333c18f65aa3ef4df3"
+  sha256 = "84ce61e4f3f49c6dfd5abe001d97fb6b2f774210f3498064cd931eee1c6992a6"
+  size   = 18683963
+}

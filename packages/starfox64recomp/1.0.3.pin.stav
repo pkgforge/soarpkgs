@@ -1,0 +1,17 @@
+date = "2026-12-02T07:39:48Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Starfox64Recomp-AppImage/releases/download/1.0.3%402026-12-02_1796197186/Starfox_64_Recompiled-1.0.3-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "f5219e1122dec647ffd82ac4af2bbc3c7e2ead74d0a0c3f24702aced4ad5c8c2"
+  sha256 = "0773b4e17e02c7d4e438f98cb86bb7427db0c5122faadefbeed308fb4f54417f"
+  size   = 44441452
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Starfox64Recomp-AppImage/releases/download/1.0.3%402026-12-02_1796197186/Starfox_64_Recompiled-1.0.3-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "11d3cf88daae7918fa6229c016e6c95e55b18b7ce81a7f749c50d8b92c159a5b"
+  sha256 = "91e7262bb1de78045138ab8fec1aa53d89139a1d7d0dfcaac96f7070541340be"
+  size   = 45805048
+}

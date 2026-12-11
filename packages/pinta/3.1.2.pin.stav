@@ -1,0 +1,13 @@
+date = "2026-11-02T17:00:48Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Pinta-AppImage/releases/download/3.1.2%402026-11-02_1793638846/Pinta-3.1.2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "5feafeaa3973d8f6b97834baadd2968185ca8b498cc623988dc54c2165ce2faf"
+  sha256 = "d47cbfb71c359bb2da3e1427b8b2d1896ba941da3df518be5eaad6a7a7191071"
+  size   = 46337640
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/PintaProject/Pinta/refs/heads/master/license-mit.txt"
+}

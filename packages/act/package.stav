@@ -1,0 +1,28 @@
+name        = "act"
+description = "Run your GitHub Actions locally"
+homepage    = ["https://nektosact.com", "https://github.com/nektos/act"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Development, Utility]
+repology    = ["act-github-actions"]
+
+update github { repo = "nektos/act" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  aarch64 => "arm64"
+  riscv64 => "riscv64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64, riscv64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/nektos/act/releases/download/v#{self.version}/act_Linux_#{upstream_arch(a)}.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      act     = "bin/act"
+    }
+  }
+}

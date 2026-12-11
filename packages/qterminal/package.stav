@@ -1,0 +1,18 @@
+name        = "qterminal"
+description = "Lightweight Qt-based terminal emulator for the LXQt desktop environment"
+homepage    = ["https://lxqt-project.org", "https://github.com/lxqt/qterminal"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [System, TerminalEmulator, Utility]
+repology    = ["qterminal"]
+
+update github { repo = "pkgforge-dev/QTerminal-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,33 @@
+name        = "melt"
+description = "Backup and restore Ed25519 SSH keys with seed words"
+homepage    = ["https://github.com/charmbracelet/melt"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Security, Utility]
+repology    = ["melt"]
+
+update github { repo = "charmbracelet/melt" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86_64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/charmbracelet/melt/releases/download/v#{self.version}/melt_#{self.version}_Linux_#{upstream_arch(a)}.tar.gz"
+    root = "melt_#{self.version}_Linux_#{upstream_arch(a)}"
+    install {
+      "LICENSE.md"            = "LICENSE.md"
+      melt                    = "bin/melt"
+      "completions/melt.bash" = "share/bash-completion/completions/melt"
+      "completions/melt.fish" = "share/fish/vendor_completions.d/melt.fish"
+      "manpages/melt.1.gz"    = "share/man/man1/melt.1.gz"
+      "completions/melt.zsh"  = "share/zsh/site-functions/_melt"
+    }
+  }
+}

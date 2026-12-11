@@ -1,0 +1,21 @@
+date = "2026-11-07T13:58:55Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/ares-emu-appimage/releases/download/v148%402026-11-07_1794059934/ares-v148-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "6d8d18e1cb1c8bae5b2050eeeb73a429480497e2190dbbebeb2febd0c1dd36b3"
+  sha256 = "7edefb3431b15bde8ef1a5f756fb87950cd70bd5346aab8e0273d866c3865a60"
+  size   = 83391521
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/ares-emu-appimage/releases/download/v148%402026-11-07_1794059934/ares-v148-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "bd2ae9ff868473b8a9bd2d22371dc5980e9aa1a81cfe35e80854a2c92d7d9b92"
+  sha256 = "48a58b00015f60f2d5100dc45bf2610de429ea317ccbdb3d81cb145e1d080c2d"
+  size   = 81938452
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/ares-emulator/ares/refs/heads/master/LICENSE"
+}

@@ -1,0 +1,17 @@
+date = "2026-11-22T18:52:09Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/soh-AppImage-Enhanced/releases/download/9.3.1%402026-11-22_1795373527/SOH-9.3.1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "0e7edf2c6ab7c1750c4d4e96cd7480bf3249bd5046a25faff9577acd34d596c3"
+  sha256 = "f7b097bd74d02502a98e5a9a9ed0a0df79ba61f57b60a6e1f7072a97fe6b68c6"
+  size   = 41215572
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/soh-AppImage-Enhanced/releases/download/9.3.1%402026-11-22_1795373527/SOH-9.3.1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "0c966721f2a8191c2a6188f18ff4c27380ee3114f8696f1253dad1945a37c4e1"
+  sha256 = "5ca56e2e3ea99ecce558c967a97e3347d2b07bc3f19d0cdb3a9d03523f9cf39b"
+  size   = 37239538
+}

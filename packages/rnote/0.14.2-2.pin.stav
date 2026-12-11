@@ -1,0 +1,17 @@
+date = "2026-10-01T17:42:49Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Rnote-AppImage/releases/download/0.14.2-2%402026-10-01_1790876568/Rnote-0.14.2-2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "c258c94ccfccd10673a01116d33d2b3bd0b448f68605e0e07a57b5b120a732e1"
+  sha256 = "19a46f4b5d20e583771fdf5f4d02a0db8de3412c9c3e67c932fdeddbd9247603"
+  size   = 50019565
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Rnote-AppImage/releases/download/0.14.2-2%402026-10-01_1790876568/Rnote-0.14.2-2-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "e688dff56ed6fb644e4be024647f537ed44f82f81cf66628007a626360096563"
+  sha256 = "2369424ae0fc6d87c2dbd0154b4ceb928c2c667f05e1a2662540efa200cf31d2"
+  size   = 48401420
+}

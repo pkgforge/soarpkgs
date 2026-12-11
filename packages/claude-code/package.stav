@@ -1,0 +1,20 @@
+name        = "claude-code"
+description = "Agentic coding tool that lives in your terminal and understands your codebase"
+homepage    = ["https://claude.com/claude-code", "https://github.com/anthropics/claude-code"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Development, Utility]
+repology    = ["claude-code"]
+
+update github { repo = "pkgforge-dev/claude-code-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/anthropics/claude-code", path = "LICENSE.md" }

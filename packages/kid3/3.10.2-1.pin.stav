@@ -1,0 +1,17 @@
+date = "2026-12-02T07:29:02Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Kid3-AppImage/releases/download/3.10.2-1%402026-12-02_1796196540/Kid3-3.10.2-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "96ccfe3fea9aa8c3abb5513f78d524bd6ea9e68f56733bd6d8edb888dde55493"
+  sha256 = "48537ec352bdcc5094086396568c4308671730b72dcc889524a57c6c0f137317"
+  size   = 84039233
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Kid3-AppImage/releases/download/3.10.2-1%402026-12-02_1796196540/Kid3-3.10.2-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "7f88d7ab3022553dc6d36629425a99bd5f0a443f2056a1b911308778259590fb"
+  sha256 = "cc07850858a3e80ef90b5972d5bd5efff21f06fbf4c987e2e8c986dd947fc34b"
+  size   = 85093129
+}

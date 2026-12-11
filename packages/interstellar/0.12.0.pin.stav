@@ -1,0 +1,17 @@
+date = "2026-11-28T20:51:41Z"
+
+artifact x86_64 {
+  url    = "https://github.com/interstellar-app/interstellar/releases/download/v0.12.0/interstellar-linux-x86_64.AppImage"
+  format = appimage
+  blake3 = "986dd7156df92d46d25e794b570445e8510d0635420da58a2abbd6698bc32a91"
+  sha256 = "17d011169b8b2412f7f540f1ce34bff2aa5d44c08d8af5b8905dfbcf419a17d5"
+  size   = 93397341
+}
+
+artifact aarch64 {
+  url    = "https://github.com/interstellar-app/interstellar/releases/download/v0.12.0/interstellar-linux-aarch64.AppImage"
+  format = appimage
+  blake3 = "b4405877d5618845f4b3b1302624023dcb28bd79e84937a8c683accefb233fd7"
+  sha256 = "7f7642d05e1891e1b28a5298b3155fb1f9840306bffa15ed3bce02220206114f"
+  size   = 85994924
+}

@@ -1,0 +1,17 @@
+date = "2026-12-02T07:33:09Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/PDF-Tricks-AppImage/releases/download/0.4.1-2%402026-12-02_1796196788/PDF_Tricks-0.4.1-2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "f84ace72afb77120113ee1d9cdce4dea81bded43dddfca1fbe98ed7f85d5b2ca"
+  sha256 = "968e7040c39e16bd22598df2b3d0df0cf8a37c32797fc3041a8e9fb892bf9cbb"
+  size   = 51420522
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/PDF-Tricks-AppImage/releases/download/0.4.1-2%402026-12-02_1796196788/PDF_Tricks-0.4.1-2-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "6aabfdb881ed04b37ceaae140a43ac2d944338c54e5873c7be6111392aa9b53d"
+  sha256 = "db18485b5285ee4e6795b30de7a2c4b8f662c10f63c217f282b02d0e590e3ea3"
+  size   = 49582983
+}

@@ -1,0 +1,17 @@
+name        = "sacdextractgui"
+description = "GUI for sacd_extract to extract audio from SACD ISO images"
+homepage    = ["https://github.com/PickRecalled/SACDExtractGUI"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Audio, Utility]
+
+update github { repo = "pkgforge-dev/SACDExtractGUI-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

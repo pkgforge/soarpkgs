@@ -1,0 +1,20 @@
+name        = "defold"
+description = "Game engine for development of desktop, mobile and web games"
+homepage    = ["https://defold.com", "https://github.com/defold/defold"]
+license     = "LicenseRef-Custom"
+maintainer  = [qaidvoid]
+category    = [Development, Game]
+repology    = ["defold"]
+
+update github { repo = "pkgforge-dev/Defold-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/defold/defold", path = "LICENSE.txt" }

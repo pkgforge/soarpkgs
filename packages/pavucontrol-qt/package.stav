@@ -1,0 +1,18 @@
+name        = "pavucontrol-qt"
+description = "Qt port of volume control pavucontrol for PulseAudio"
+homepage    = ["https://github.com/lxqt/pavucontrol-qt"]
+license     = "GPL-2.0-only"
+maintainer  = [samueru_sama]
+category    = [Audio, Mixer]
+repology    = ["pavucontrol-qt"]
+
+update github { repo = "pkgforge-dev/pavucontrol-qt-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

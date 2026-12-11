@@ -1,0 +1,27 @@
+name        = "gdu"
+description = "Fast disk usage calculator with console interface"
+homepage    = ["https://github.com/dundee/gdu"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Filesystem, Utility]
+repology    = ["gdu"]
+
+update github { repo = "dundee/gdu" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "amd64_static"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch    = a
+    url     = "https://github.com/dundee/gdu/releases/download/v#{self.version}/gdu_linux_#{upstream_arch(a)}.tgz"
+    install = { "gdu_linux_#{upstream_arch(a)}" = "bin/gdu" }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/dundee/gdu", path = "LICENSE.md" }

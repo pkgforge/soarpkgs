@@ -1,0 +1,18 @@
+name        = "spek"
+description = "Acoustic spectrum analyser"
+homepage    = ["http://spek.cc", "https://github.com/alexkay/spek"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Audio, AudioVideo]
+repology    = ["spek"]
+
+update github { repo = "pkgforge-dev/Spek-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

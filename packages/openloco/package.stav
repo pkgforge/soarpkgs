@@ -1,0 +1,20 @@
+name        = "openloco"
+description = "Open source re-implementation of Chris Sawyer's Locomotion"
+homepage    = ["https://openloco.io", "https://github.com/OpenLoco/OpenLoco"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Game, StrategyGame, Simulation]
+repology    = ["openloco"]
+
+update github { repo = "pkgforge-dev/OpenLoco-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/OpenLoco/OpenLoco", path = "LICENSE" }

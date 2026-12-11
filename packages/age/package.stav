@@ -1,0 +1,26 @@
+name        = "age"
+description = "A simple, modern and secure encryption tool"
+homepage    = ["https://age-encryption.org"]
+license     = "BSD-3-Clause"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Security, Utility]
+repology    = ["age-encryption"]
+
+update github { repo = "FiloSottile/age" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/FiloSottile/age/releases/download/v#{self.version}/age-v#{self.version}-linux-#{goarch(a)}.tar.gz"
+    root = "age"
+    install {
+      LICENSE                = "LICENSE"
+      age                    = "bin/age"
+      "age-inspect"          = "bin/age-inspect"
+      "age-keygen"           = "bin/age-keygen"
+      "age-plugin-batchpass" = "bin/age-plugin-batchpass"
+    }
+  }
+}

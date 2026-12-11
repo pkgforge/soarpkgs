@@ -1,0 +1,18 @@
+name        = "qimgv"
+description = "Image viewer"
+homepage    = ["https://github.com/easymodo/qimgv"]
+license     = "GPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [Graphics, Viewer]
+repology    = ["qimgv"]
+
+update github { repo = "pkgforge-dev/Qimgv-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

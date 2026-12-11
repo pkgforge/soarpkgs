@@ -1,0 +1,20 @@
+name        = "taisei-project"
+description = "A free and open-source Touhou Project fangame (shoot-em-up)"
+homepage    = ["https://taisei-project.org/", "https://github.com/taisei-project/taisei"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Game, ArcadeGame, ActionGame]
+repology    = ["taisei"]
+
+update github { repo = "pkgforge-dev/Taisei-Project-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/taisei-project/taisei", path = "COPYING.txt" }

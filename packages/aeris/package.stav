@@ -1,0 +1,19 @@
+name        = "aeris"
+description = "Manages your package managers"
+homepage    = ["https://github.com/pkgforge/aeris"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [System, PackageManager]
+
+update github { repo = "pkgforge/aeris" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/pkgforge/aeris/releases/download/v#{self.version}/aeris-#{a}-linux.onelf"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/pkgforge/aeris", path = "LICENSE" }

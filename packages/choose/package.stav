@@ -1,0 +1,18 @@
+name        = "choose"
+description = "A human-friendly and fast alternative to cut and (sometimes) awk"
+homepage    = ["https://github.com/theryangeary/choose"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Utility]
+repology    = ["choose"]
+
+update github { repo = "theryangeary/choose" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/theryangeary/choose/releases/download/v#{self.version}/choose-#{a}-unknown-linux-musl"
+  }
+}

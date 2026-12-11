@@ -1,0 +1,17 @@
+date = "2026-09-01T15:55:22Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Nestopia-AppImage/releases/download/1.53.2-1%402026-09-01_1788278120/Nestopia-1.53.2-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "87082d0034a12f6582e016a321394a56704002ae3b6cd07892a2397d61170fe5"
+  sha256 = "a7b230f865f47ec9ad36e2e45dba3aa24a0680723869d094ca88951d35668d8b"
+  size   = 29774448
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Nestopia-AppImage/releases/download/1.53.2-1%402026-09-01_1788278120/Nestopia-1.53.2-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "913bc3546d8023efceb37ff771e2ceb2cf07d710c41a70defb4a5f3a21a09487"
+  sha256 = "c4756226b80fb13c73fd0c5ef8e325d92fa66b62b2b5cb6e08694855978903a2"
+  size   = 30087606
+}

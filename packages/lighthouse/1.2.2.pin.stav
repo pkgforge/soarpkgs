@@ -1,0 +1,21 @@
+date = "2026-12-02T07:38:27Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Lighthouse-AppImage-Enhanced/releases/download/1.2.2%402026-12-02_1796197106/Lighthouse-1.2.2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "94479ac93747436380e5039e84f395025ffab323ac3a92898777c2706e90551b"
+  sha256 = "e5a0dda9270a3e2ce955edf86ea971ea8f53a624d0c88547c68b5eb6654e411f"
+  size   = 28527583
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Lighthouse-AppImage-Enhanced/releases/download/1.2.2%402026-12-02_1796197106/Lighthouse-1.2.2-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "f94e747c9bace7bdb2831733c211bfb0bff2adaa7a706ffb46a4136a714db9c2"
+  sha256 = "e43e39c2b0be606ef5e75de3749cd401ce61fb5493adabf119420a825c1a120f"
+  size   = 28251202
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/HarbourMasters/Lighthouse/develop/LICENSE.md"
+}

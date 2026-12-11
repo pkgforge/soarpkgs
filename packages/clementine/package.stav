@@ -1,0 +1,21 @@
+name        = "clementine"
+description = "Modern music player and library organizer"
+homepage    = [
+  "https://www.clementine-player.org",
+  "https://github.com/pkgforge-dev/Clementine-AppImage",
+]
+license     = "GPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [Audio, Music, Player]
+repology    = ["clementine-player"]
+
+update github { repo = "pkgforge-dev/Clementine-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

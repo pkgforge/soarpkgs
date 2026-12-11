@@ -1,0 +1,18 @@
+name        = "cursor-cli"
+description = "Command-line interface for Cursor editor"
+homepage    = ["https://www.cursor.com", "https://github.com/pkgforge-dev/cursor-cli-AppImage"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [samueru_sama]
+category    = [Development, Utility]
+repology    = ["cursor-cli"]
+
+update github { repo = "pkgforge-dev/cursor-cli-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,21 @@
+name        = "fselect"
+description = "Find files with SQL-like queries"
+homepage    = ["https://github.com/jhspetersson/fselect"]
+license     = "MIT OR Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, FileTools, Utility]
+repology    = ["fselect"]
+
+update github { repo = "jhspetersson/fselect" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    url        = "https://github.com/jhspetersson/fselect/releases/download/#{self.version}/fselect-#{a}-linux-musl.gz"
+    install_as = "bin/fselect"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/jhspetersson/fselect", path = "LICENSE-MIT" }

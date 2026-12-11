@@ -1,0 +1,19 @@
+name        = "bettermediainfo"
+description = "A better GUI for MediaInfo media file metadata inspection"
+homepage    = ["https://github.com/caoccao/BetterMediaInfo"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [Utility, AudioVideo, Video]
+
+update github { repo = "pkgforge-dev/BetterMediaInfo-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/caoccao/BetterMediaInfo", path = "LICENSE" }

@@ -1,0 +1,17 @@
+date = "2026-11-01T18:31:05Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/fooyin-AppImage/releases/download/0.14.1-1%402026-11-01_1793557864/fooyin-0.14.1-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "4146f0fdec0864a8c7ba11f6373d7c23df4dd86b6221d4295fa59da79e0a5303"
+  sha256 = "70d5a75cc7fc7fa3063a21142cb3ca6135d378d87d137a11b45cc6f8280a67a2"
+  size   = 70862201
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/fooyin-AppImage/releases/download/0.14.1-1%402026-11-01_1793557864/fooyin-0.14.1-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "93a985fe5d7aec3360082c3ab5b28fb1ce42111090284acf79d4e149eedb3b7e"
+  sha256 = "32e8af76704666d5b84c18a41c0e8b1bf1e120fafb5ae00d09cc1a22834fdace"
+  size   = 68674512
+}

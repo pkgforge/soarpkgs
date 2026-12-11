@@ -1,0 +1,17 @@
+date = "2026-12-02T07:45:02Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Clementine-AppImage/releases/download/1.4.8-1%402026-12-02_1796197500/Clementine-1.4.8-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "c27ecf9b7dd6ba5756780152632dd3273abbf5160813407f3a2147bf312f4a9e"
+  sha256 = "c3566b7c9ca5fa8afb29d13512f9a15a846f4618058d1b652655d7b04ef0a3fa"
+  size   = 97170881
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Clementine-AppImage/releases/download/1.4.8-1%402026-12-02_1796197500/Clementine-1.4.8-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "1c2d601ded55425776afb5917e84282edecfd5c5ee71da967f88813483dff68f"
+  sha256 = "3f0d8ee64933c69632be084fa255993c7a4b29f35e68fd73613af8fd185dca7f"
+  size   = 92790879
+}

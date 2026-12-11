@@ -1,0 +1,23 @@
+name        = "optiimage"
+description = "An image compressor that supports PNG, JPEG, WebP and SVG file types"
+homepage    = ["https://invent.kde.org/graphics/optiimage"]
+license     = "LGPL-2.1-only OR LGPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Graphics, Utility, RasterGraphics]
+repology    = ["optiimage"]
+
+update github { repo = "pkgforge-dev/OptiImage-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE {
+  repo = "https://invent.kde.org/graphics/optiimage"
+  path = "LICENSES/LGPL-2.1-only.txt"
+}

@@ -1,0 +1,20 @@
+name        = "cannonball"
+description = "Enhanced OutRun arcade game engine, a C++ rewrite of the Sega original"
+homepage    = ["https://github.com/djyt/cannonball"]
+license     = "LicenseRef-Custom"
+maintainer  = [qaidvoid]
+category    = [Game, ArcadeGame]
+repology    = ["cannonball"]
+
+update github { repo = "pkgforge-dev/Cannonball-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/djyt/cannonball", path = "docs/license.txt" }

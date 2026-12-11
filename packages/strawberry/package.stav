@@ -1,0 +1,21 @@
+name        = "strawberry"
+description = "Music player and music collection organizer"
+homepage    = [
+  "https://www.strawberrymusicplayer.org",
+  "https://github.com/pkgforge-dev/strawberry-AppImage",
+]
+license     = "GPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [Audio, Music, Player]
+repology    = ["strawberry"]
+
+update github { repo = "pkgforge-dev/strawberry-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

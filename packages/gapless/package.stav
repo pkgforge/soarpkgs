@@ -1,0 +1,18 @@
+name        = "gapless"
+description = "Light-weight music player with gapless playback"
+homepage    = ["https://github.com/neithern/g4music"]
+license     = "GPL-3.0-only"
+maintainer  = [fiftydinar]
+category    = [Audio, Music, Player]
+repology    = ["gapless"]
+
+update github { repo = "pkgforge-dev/Gapless-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

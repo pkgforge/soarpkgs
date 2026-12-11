@@ -1,0 +1,19 @@
+name        = "goverlay"
+description = "Graphical interface to configure MangoHud, vkBasalt and other Linux gaming tools"
+homepage    = ["https://github.com/benjamimgois/goverlay"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, Settings]
+repology    = ["goverlay"]
+note        = ["Configures MangoHud, which must be installed separately"]
+
+update github { repo = "benjamimgois/goverlay" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*-#{a}.appimage"
+  }
+}

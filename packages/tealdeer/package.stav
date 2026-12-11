@@ -1,0 +1,23 @@
+name        = "tealdeer"
+description = "Very fast implementation of tldr in Rust"
+homepage    = ["https://github.com/dbrgn/tealdeer"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Utility]
+repology    = ["tealdeer"]
+
+update github { repo = "tealdeer-rs/tealdeer" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    url        = "https://github.com/tealdeer-rs/tealdeer/releases/download/v#{self.version}/tealdeer-linux-#{a}-musl"
+    install_as = "bin/tldr"
+  }
+}
+
+extra LICENSE {
+  url = "https://github.com/dbrgn/tealdeer/releases/download/v#{self.version}/LICENSE-APACHE.txt"
+}

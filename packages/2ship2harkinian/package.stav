@@ -1,0 +1,21 @@
+name        = "2ship2harkinian"
+description = "Native PC port of The Legend of Zelda: Majora's Mask"
+homepage    = ["https://github.com/HarbourMasters/2ship2harkinian"]
+license     = "CC0-1.0"
+maintainer  = [qaidvoid]
+category    = [Game, AdventureGame]
+repology    = ["2ship2harkinian"]
+note        = ["Needs an original Majora's Mask ROM, which is not shipped"]
+
+update github { repo = "pkgforge-dev/2ship2harkinian-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/HarbourMasters/2ship2harkinian", path = "LICENSE" }

@@ -1,0 +1,20 @@
+name        = "clk"
+description = "Latency-hating emulator of many 8- and 16-bit retro computers and consoles"
+homepage    = ["https://github.com/TomHarte/CLK"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Emulator]
+repology    = ["clock-signal"]
+
+update github { repo = "pkgforge-dev/CLK-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/TomHarte/CLK", path = "LICENCE" }

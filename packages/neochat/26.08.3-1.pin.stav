@@ -1,0 +1,17 @@
+date = "2026-12-02T07:45:14Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/NeoChat-AppImage/releases/download/26.08.3-1%402026-12-02_1796197512/NeoChat-26.08.3-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "c49ff01ed7f283321004d508da7e8281d0df42273d0ae125553b60c3fc3bd752"
+  sha256 = "015fd273c440f404c4c6480403b48c01ad49d0ea836aa563bd31eaa2e3b9b62d"
+  size   = 176270613
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/NeoChat-AppImage/releases/download/26.08.3-1%402026-12-02_1796197512/NeoChat-26.08.3-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "24beb460b140aaf68460595c1146f945e1539e7e8861afe7569fcbcffced4a71"
+  sha256 = "5d9603f399411ee0b0f36357e52d86c86f1104c648fe341aead122c063ada5f8"
+  size   = 170654389
+}

@@ -1,0 +1,18 @@
+name        = "gram"
+description = "Code editor forked from Zed, without AI or subscriptions"
+homepage    = ["https://codeberg.org/GramEditor/gram"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Development, TextEditor, IDE]
+repology    = ["gram"]
+
+update github { repo = "pkgforge-dev/Gram-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

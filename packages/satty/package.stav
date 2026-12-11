@@ -1,0 +1,20 @@
+name        = "satty"
+description = "Modern screenshot annotation tool built on GTK"
+homepage    = ["https://github.com/Satty-org/Satty"]
+license     = "MPL-2.0"
+maintainer  = [qaidvoid]
+category    = [Graphics, Utility]
+repology    = ["satty"]
+
+update github { repo = "pkgforge-dev/Satty-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/Satty-org/Satty", path = "LICENSE" }

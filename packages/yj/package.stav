@@ -1,0 +1,20 @@
+name        = "yj"
+description = "Convert between YAML, TOML, JSON, and HCL"
+homepage    = ["https://github.com/sclevine/yj"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["yj"]
+
+update github { repo = "sclevine/yj" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/sclevine/yj/releases/download/v#{self.version}/yj-linux-#{goarch(a)}"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/sclevine/yj", path = "LICENSE" }

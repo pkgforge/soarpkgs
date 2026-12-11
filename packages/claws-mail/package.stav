@@ -1,0 +1,18 @@
+name        = "claws-mail"
+description = "The user-friendly, lightweight, and fast GTK+ e-mail client and news reader"
+homepage    = ["https://www.claws-mail.org", "https://git.claws-mail.org/?p=claws.git"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Network, Email]
+repology    = ["claws-mail"]
+
+update github { repo = "pkgforge-dev/Claws-Mail-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

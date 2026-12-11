@@ -1,0 +1,32 @@
+name        = "ubi"
+description = "The universal binary installer"
+homepage    = ["https://github.com/houseabsolute/ubi"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["ubi"]
+source      = "https://github.com/houseabsolute/ubi"
+
+update github { repo = "pkgforge/builds", tag = r"ubi-v?(\d.*)" }
+
+let files: Map<Str, Str> = { ubi = "bin/ubi" }
+
+artifact x86_64 {
+  arch    = x86_64
+  url     = "https://github.com/houseabsolute/ubi/releases/download/v#{self.version}/ubi-Linux-musl-x86_64.tar.gz"
+  install = files
+}
+
+artifact aarch64 {
+  arch    = aarch64
+  url     = "https://github.com/houseabsolute/ubi/releases/download/v#{self.version}/ubi-Linux-musl-arm64.tar.gz"
+  install = files
+}
+
+artifact riscv64 {
+  arch    = riscv64
+  url     = "https://github.com/pkgforge/builds/releases/download/ubi-#{self.version}/ubi-#{self.version}-riscv64-linux.tar.gz"
+  install = files
+}
+
+extra LICENSE { repo = "https://github.com/houseabsolute/ubi", path = "LICENSE-APACHE" }

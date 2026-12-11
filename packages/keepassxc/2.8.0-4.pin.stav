@@ -1,0 +1,21 @@
+date = "2026-12-02T07:43:01Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/KeePassXC-AppImage-Enhanced/releases/download/2.8.0-4%402026-12-02_1796197380/KeePassXC-2.8.0-4-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "d118d543b1d9caabf3a0c98f9539073895faa4b1ee309c324ae344d07b125e8e"
+  sha256 = "05eb31cdc8a9388dfed9fa7ebafc1e7df3f2ae056113730088d3f30aa442b389"
+  size   = 41023123
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/KeePassXC-AppImage-Enhanced/releases/download/2.8.0-4%402026-12-02_1796197380/KeePassXC-2.8.0-4-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "6151c596e3d7335e5f23776018c27905234bbeb985d4b1b2fd4c0cfcc4dbf9fc"
+  sha256 = "6f9e9da22d77794ddf1b6a60057d0362fe1f50ebc7696dc5ce99fcd219c49f52"
+  size   = 41421900
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/keepassxreboot/keepassxc/develop/COPYING"
+}

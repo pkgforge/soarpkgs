@@ -1,0 +1,18 @@
+name        = "irpf2025"
+description = "Brazilian personal income tax (Receita Federal) declaration program for 2025"
+homepage    = ["https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/download/pgd/dirpf"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Finance, Office]
+repology    = ["irpf2025"]
+
+update github { repo = "pkgforge-dev/IRPF2025-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,21 @@
+date = "2026-11-22T18:44:43Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/D1X-Rebirth-AppImage/releases/download/fda30d3aa%402026-11-22_1795373081/D1X-Rebirth-fda30d3aa-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "351f9462dc7a84698b3a9ea6841adbc1d3a1ae882a27393c4913f44eec108857"
+  sha256 = "89ab13a9298551a8bff4e6234a1fe588ff0765c5a25d6299335cc499c01b11bb"
+  size   = 97917762
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/D1X-Rebirth-AppImage/releases/download/fda30d3aa%402026-11-22_1795373081/D1X-Rebirth-fda30d3aa-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "3d60c88ee9e221cc4908a75f461055d022ec8a12cf24d22081e688a868eb0e0f"
+  sha256 = "876da0412a9dc71fac27d536354285e9c17e62d453bd1fae247d3763736b035a"
+  size   = 97185583
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/dxx-rebirth/dxx-rebirth/master/COPYING.txt"
+}

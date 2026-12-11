@@ -1,0 +1,17 @@
+date = "2026-10-27T08:02:21Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/RigelEngine-AppImage/releases/download/0.9.1-30afeff8%402026-10-27_1793088140/RigelEngine-0.9.1-30afeff8-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "8faf4ea3a272abccd9be0794b0c99d6b529382ae1bd3d1d405ff01f935d19dd5"
+  sha256 = "881d3de462c1b9d65306ab56b3726ca8ea7da0414e6ddb8e15ef00b8a1aa2050"
+  size   = 20768307
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/RigelEngine-AppImage/releases/download/0.9.1-30afeff8%402026-10-27_1793088140/RigelEngine-0.9.1-30afeff8-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "008fe97c4b544fd94db1c7c3becf4ed234c3375cf7438162dfbc2ff11022b12d"
+  sha256 = "5e4f57173b9828e70fbb6bfb75d139a2de0cae7711f16c73ef9880a27826df05"
+  size   = 19745476
+}

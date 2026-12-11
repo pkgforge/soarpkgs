@@ -1,0 +1,18 @@
+name        = "xournalpp"
+description = "Handwriting notetaking software with PDF annotation support"
+homepage    = ["https://xournalpp.github.io", "https://github.com/xournalpp/xournalpp"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Office, Graphics, Utility]
+repology    = ["xournalpp"]
+
+update github { repo = "pkgforge-dev/xournalpp-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

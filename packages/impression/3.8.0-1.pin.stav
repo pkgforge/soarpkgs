@@ -1,0 +1,17 @@
+date = "2026-11-01T18:30:23Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Impression-AppImage/releases/download/3.8.0-1%402026-11-01_1793557821/Impression-3.8.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "7a78f75e7f56ab0cbe030d2435a39a843103724f8168b00e3834f2661f86fb7b"
+  sha256 = "624ba69d7199b0256da1a824b7c5608c17600929002f36e9cc93a7c02510bc55"
+  size   = 36057106
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Impression-AppImage/releases/download/3.8.0-1%402026-11-01_1793557821/Impression-3.8.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "569116b8d85a568423c73049cfbec41414d86ac84ea332c6575e7b4b2ebdc36c"
+  sha256 = "6800a8969a0a9a40453aa3b6fb1a8b25d3774b437e65bacb8dff5fb966fd56f7"
+  size   = 35401508
+}

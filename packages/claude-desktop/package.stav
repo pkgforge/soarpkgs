@@ -1,0 +1,18 @@
+name        = "claude-desktop"
+description = "Desktop application for Anthropic's Claude AI assistant"
+homepage    = ["https://claude.ai", "https://www.anthropic.com/claude"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Network, Chat, Utility]
+repology    = ["claude-desktop"]
+
+update github { repo = "pkgforge-dev/Claude-Desktop-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
