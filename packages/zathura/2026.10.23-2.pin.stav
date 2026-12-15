@@ -1,0 +1,28 @@
+date = "2026-12-02T07:43:20Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Zathura-AppImage/releases/download/2026.10.23-2%402026-12-02_1796197398/Zathura-2026.10.23-2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "ff0560ab06cfae76138037d963969ba979fe44c07a8111b6181bb24c0648f894"
+  sha256 = "57b02cb4f2aeb60b94f08baf95e81cf3eb7e44181850534bce7e63cefb1b516d"
+  size   = 73953562
+}
+
+artifact riscv64 {
+  url    = "https://github.com/pkgforge-dev/Zathura-AppImage/releases/download/2026.10.23-2%402026-12-02_1796197398/Zathura-2026.10.23-2-anylinux-riscv64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "90a9924dbc3260b123b63966ed965f17b55e5e4379e028285717bad25bac2460"
+  sha256 = "aa2afd9fed0a5b1c116da2c0b4d6b5b0db130e226be41ab3a043257f7b67bb6b"
+  size   = 84801843
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Zathura-AppImage/releases/download/2026.10.23-2%402026-12-02_1796197398/Zathura-2026.10.23-2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "f7d74877f4b2074fbeb1963fb16aa73888b98984069ce4997bdcac3a12353b3c"
+  sha256 = "b5bbd4f257889799a177b9d56e6eeff8f9f9cf844e16752245928f636410ac16"
+  size   = 74360655
+}
