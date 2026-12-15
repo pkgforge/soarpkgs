@@ -129,6 +129,18 @@ struct Extra {
   check self.repo != none || self.url != none : "an extra needs `repo` and `path`, or `url`"
 }
 
+## The name Go and most of its tools give an architecture.
+fn goarch(a: Arch) -> Str = match a {
+  x86_64  => "amd64"
+  aarch64 => "arm64"
+  riscv64 => "riscv64"
+}
+
+## Whether the relative path `p` stays inside the directory it starts from,
+## written one way only: no `..`, `.` or empty parts.
+fn inside(p: Str) -> Bool = all(split(p, "/"), fn(c) = nonEmpty(c) && c != "." && c != "..")
+
+
 ## A package: what it is, where its releases come from, and how to install
 ## one. A pin file written by `soar recipe resolve` adds what was downloaded.
 struct Package {
@@ -167,17 +179,6 @@ struct Package {
   check nonEmpty(self.artifacts) : "a package needs at least one artifact"
   check all(keys(self.extras), fn(p) = inside(p)) : "extras stay inside the package"
 }
-
-## The name Go and most of its tools give an architecture.
-fn goarch(a: Arch) -> Str = match a {
-  x86_64  => "amd64"
-  aarch64 => "arm64"
-  riscv64 => "riscv64"
-}
-
-## Whether the relative path `p` stays inside the directory it starts from,
-## written one way only: no `..`, `.` or empty parts.
-fn inside(p: Str) -> Bool = all(split(p, "/"), fn(c) = nonEmpty(c) && c != "." && c != "..")
 
 #! module soar/release
 ## The version being evaluated.
