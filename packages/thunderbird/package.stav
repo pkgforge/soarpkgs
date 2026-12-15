@@ -1,0 +1,12 @@
+name        = "thunderbird"
+description = "Unofficial AppImage of Thunderbird [Maintainer=@Samueru-sama]"
+homepage    = ["https://github.com/pkgforge-dev/Thunderbird-AppImage"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+
+update github { repo = "pkgforge-dev/Thunderbird-AppImage" }
+
+artifact x86_64 {
+  arch  = x86_64
+  asset = "Thunderbird-#{self.version}-anylinux-x86_64.AppImage"
+}
