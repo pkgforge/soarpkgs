@@ -1,0 +1,19 @@
+date = "2026-12-05T09:56:17Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Neovim-AppImage/releases/download/0.12.7-1%402026-12-05_1796464575/Neovim-0.12.7-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "64d0b759b35d28dcd446dd571b64e21c83247f3550e7a067b4e4ca11569818be"
+  sha256 = "5df6f55197a291cb71e165e0f6a5fa9ff6021055c2e1ef71a0793e054e5a2afc"
+  size   = 12672243
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Neovim-AppImage/releases/download/0.12.7-1%402026-12-05_1796464575/Neovim-0.12.7-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "2e5cd980dc4d9ab394065c4296fdb2a2a463ea662196ce3393a1e75528be9ad2"
+  sha256 = "45897f3becea68effa90c514ad41acc587c9e0da219cf44c48585ed79ac0da5d"
+  size   = 13252056
+}

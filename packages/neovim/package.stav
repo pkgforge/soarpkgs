@@ -1,0 +1,17 @@
+name        = "neovim"
+description = "Unofficial AppImage of Neovim [Maintainer=@domesya]"
+homepage    = ["https://github.com/pkgforge-dev/Neovim-AppImage"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+
+update github { repo = "pkgforge-dev/Neovim-AppImage" }
+
+artifact x86_64 {
+  arch  = x86_64
+  asset = "Neovim-#{self.version}-anylinux-x86_64.AppImage"
+}
+
+artifact aarch64 {
+  arch  = aarch64
+  asset = "Neovim-#{self.version}-anylinux-aarch64.AppImage"
+}
