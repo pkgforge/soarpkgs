@@ -1,0 +1,22 @@
+name        = "zathura"
+description = "Unofficial AppImage of Zathura that can work on any linux system [Maintainer=@nubesurrealista]"
+homepage    = ["https://github.com/pkgforge-dev/Zathura-AppImage"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+
+update github { repo = "pkgforge-dev/Zathura-AppImage" }
+
+artifact x86_64 {
+  arch  = x86_64
+  asset = "Zathura-#{self.version}-anylinux-x86_64.AppImage"
+}
+
+artifact aarch64 {
+  arch  = aarch64
+  asset = "Zathura-#{self.version}-anylinux-aarch64.AppImage"
+}
+
+artifact riscv64 {
+  arch  = riscv64
+  asset = "Zathura-#{self.version}-anylinux-riscv64.AppImage"
+}
