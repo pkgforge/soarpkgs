@@ -1,0 +1,21 @@
+name        = "jq"
+description = "Lightweight and flexible command-line JSON processor"
+homepage    = ["https://jqlang.github.io/jq"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, TextTools, Utility]
+repology    = ["jq"]
+
+update github { repo = "jqlang/jq", tag = r"jq-(\d.*)" }
+
+let arches: List<Arch> = [x86_64, aarch64, riscv64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    url        = "https://github.com/jqlang/jq/releases/download/jq-#{self.version}/jq-linux-#{goarch(a)}"
+    install_as = "bin/jq"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/jqlang/jq", path = "COPYING" }

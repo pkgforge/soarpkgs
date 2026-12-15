@@ -1,0 +1,18 @@
+name        = "vokoscreenng"
+description = "Powerful screencast creator to record the screen, an area or a window"
+homepage    = ["https://github.com/vkohaupt/vokoscreenNG"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [AudioVideo, Recorder, Video]
+repology    = ["vokoscreen"]
+
+update github { repo = "pkgforge-dev/vokoscreenNG-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

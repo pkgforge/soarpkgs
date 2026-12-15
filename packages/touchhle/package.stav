@@ -1,0 +1,20 @@
+name        = "touchhle"
+description = "High-level iOS emulator"
+homepage    = ["https://github.com/touchHLE/touchHLE"]
+license     = "MPL-2.0"
+maintainer  = [samueru_sama]
+category    = [Emulator, Game]
+repology    = ["touchhle"]
+
+update github { repo = "pkgforge-dev/TouchHLE-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/touchHLE/touchHLE", path = "LICENSE" }

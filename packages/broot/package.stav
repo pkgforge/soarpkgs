@@ -1,0 +1,30 @@
+name        = "broot"
+description = "A new way to see and navigate directory trees"
+homepage    = ["https://dystroy.org/broot"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, FileManager, Utility]
+repology    = ["broot"]
+
+update github { repo = "Canop/broot" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch    = a
+    url     = "https://github.com/Canop/broot/releases/download/v#{self.version}/broot_#{self.version}.zip"
+    install = {
+      "#{a}-unknown-linux-musl/broot" = "bin/broot",
+      "completion/br.bash" = "share/bash-completion/completions/br",
+      "completion/broot.bash" = "share/bash-completion/completions/broot",
+      "completion/br.fish" = "share/fish/vendor_completions.d/br.fish",
+      "completion/broot.fish" = "share/fish/vendor_completions.d/broot.fish",
+      "completion/_br" = "share/zsh/site-functions/_br",
+      "completion/_broot" = "share/zsh/site-functions/_broot",
+      "broot.1" = "share/man/man1/broot.1",
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/Canop/broot", path = "LICENSE" }

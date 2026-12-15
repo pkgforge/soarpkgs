@@ -1,0 +1,17 @@
+date = "2026-11-22T18:51:43Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/ffmpeg-AppImage/releases/download/9.1-1%402026-11-22_1795373502/ffmpeg-9.1-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "0bbdadb9af3ef5f46023c49263ac75541d1d164ff6c7dc8e06f21a9bb4baf193"
+  sha256 = "8043c0c35b9f3e4c8e9427faa75a172a4aa9cdf078e5878aef72c5ec10aafa4f"
+  size   = 63769915
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/ffmpeg-AppImage/releases/download/9.1-1%402026-11-22_1795373502/ffmpeg-9.1-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "22db88964828195acdfa1e7e1c5887760517f26245016cf229907c350c907989"
+  sha256 = "e6a6934754c633a240e05d6772038ed4ff49a381278b0dd6b28a9b4f9147bcb8"
+  size   = 57386199
+}

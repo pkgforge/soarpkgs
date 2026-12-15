@@ -1,0 +1,18 @@
+name        = "ghostscript"
+description = "PostScript and PDF interpreter"
+homepage    = ["https://www.ghostscript.com"]
+license     = "AGPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Graphics, Utility]
+repology    = ["ghostscript"]
+
+update github { repo = "pkgforge-dev/Ghostscript-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

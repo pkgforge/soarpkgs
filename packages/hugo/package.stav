@@ -1,0 +1,22 @@
+name        = "hugo"
+description = "The world's fastest framework for building websites"
+homepage    = ["https://gohugo.io"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, WebDevelopment]
+repology    = ["hugo-sitegen"]
+
+update github { repo = "gohugoio/hugo" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/gohugoio/hugo/releases/download/v#{self.version}/hugo_#{self.version}_linux-#{goarch(a)}.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      hugo    = "bin/hugo"
+    }
+  }
+}

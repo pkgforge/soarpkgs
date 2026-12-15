@@ -1,0 +1,18 @@
+name        = "freac"
+description = "Free audio converter and CD ripper supporting many formats"
+homepage    = ["https://www.freac.org/", "https://github.com/enzo1982/freac"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Audio, AudioVideo, Utility]
+repology    = ["freac"]
+
+update github { repo = "pkgforge-dev/freac-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

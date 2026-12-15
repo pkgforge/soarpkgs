@@ -1,0 +1,21 @@
+date = "2025-06-09T20:13:37Z"
+
+artifact x86_64 {
+  url    = "https://github.com/ekzhang/bore/releases/download/v0.6.0/bore-v0.6.0-x86_64-unknown-linux-musl.tar.gz"
+  format = binary
+  blake3 = "fb6a384b0c3d37c95a2504abac5a57c137a3b3c1eb0aadc9073b334c72307ed8"
+  sha256 = "e484d1e3acba77169b773f31a5bfb34192d4b660f44a094a658a2522cd2270f7"
+  size   = 1097869
+}
+
+artifact aarch64 {
+  url    = "https://github.com/ekzhang/bore/releases/download/v0.6.0/bore-v0.6.0-aarch64-unknown-linux-musl.tar.gz"
+  format = binary
+  blake3 = "13f6e1dfefd047fe94a5402215c01e548d08927e48872b6a847e714ebb102a9d"
+  sha256 = "ffc4515f3617420b243758cf36ed6a63208d7dba76b2ec3e90d1f476a9742951"
+  size   = 1073405
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/ekzhang/bore/master/LICENSE"
+}

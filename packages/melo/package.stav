@@ -1,0 +1,17 @@
+name        = "melo"
+description = "YouTube integrated native desktop music player"
+homepage    = ["https://melo-foundation.github.io/melo", "https://github.com/melo-foundation/melo"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Audio, AudioVideo, Music, Player]
+
+update github { repo = "melo-foundation/melo", tag = r"(.+)" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "melo-anylinux-#{a}.appimage"
+  }
+}

@@ -1,0 +1,17 @@
+date = "2026-12-02T05:28:42Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/download/0.4.2-1%402026-12-02_1796189321/Cubyz-0.4.2-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "de3229b8a87369e83c87df4ad29791f85c1f0d6c118925ddf8b1b66bc2ec1844"
+  sha256 = "71f0fc6c03649f86c085f3f94352a1f968211f8e6879c8a56ef911dfbce82298"
+  size   = 132762807
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/download/0.4.2-1%402026-12-02_1796189321/Cubyz-0.4.2-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "ec8c970f75d37b498d289e127369b078aa645dc04710689c90c0e8a86ae09686"
+  sha256 = "8fcae217b8d7b78061495fe97fe4b14ca15eee4bf5c10811ff238dbb03448e51"
+  size   = 133129984
+}

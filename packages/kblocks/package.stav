@@ -1,0 +1,18 @@
+name        = "kblocks"
+description = "Classic falling blocks (Tetris-like) game for KDE"
+homepage    = ["https://apps.kde.org/kblocks", "https://invent.kde.org/games/kblocks"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Game, BlocksGame, KDE]
+repology    = ["kblocks"]
+
+update github { repo = "pkgforge-dev/KBlocks-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

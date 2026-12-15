@@ -1,0 +1,41 @@
+name        = "yazi"
+description = "Blazing fast terminal file manager written in Rust, based on async I/O"
+homepage    = ["https://yazi-rs.github.io"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, FileManager, Utility]
+repology    = ["yazi"]
+source      = "https://github.com/sxyazi/yazi"
+
+update github { repo = "pkgforge/builds", tag = r"yazi-v?(\d.*)" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/sxyazi/yazi/releases/download/v#{self.version}/yazi-#{a}-unknown-linux-musl.zip"
+    root = "yazi-#{a}-unknown-linux-musl"
+    install {
+      LICENSE                 = "LICENSE"
+      ya                      = "bin/ya"
+      yazi                    = "bin/yazi"
+      "completions/ya.bash"   = "share/bash-completion/completions/ya"
+      "completions/yazi.bash" = "share/bash-completion/completions/yazi"
+      "completions/ya.fish"   = "share/fish/vendor_completions.d/ya.fish"
+      "completions/yazi.fish" = "share/fish/vendor_completions.d/yazi.fish"
+      "completions/_ya"       = "share/zsh/site-functions/_ya"
+      "completions/_yazi"     = "share/zsh/site-functions/_yazi"
+    }
+  }
+}
+
+artifact riscv64 {
+  arch = riscv64
+  url  = "https://github.com/pkgforge/builds/releases/download/yazi-#{self.version}/yazi-#{self.version}-riscv64-linux.tar.gz"
+  install {
+    yazi    = "bin/yazi"
+    ya      = "bin/ya"
+    LICENSE = "LICENSE"
+  }
+}

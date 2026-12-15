@@ -1,0 +1,20 @@
+name        = "fx"
+description = "Terminal JSON viewer & processor"
+homepage    = ["https://fx.wtf"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["fx"]
+
+update github { repo = "antonmedv/fx" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/antonmedv/fx/releases/download/#{self.version}/fx_linux_#{goarch(a)}"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/antonmedv/fx", path = "LICENSE" }

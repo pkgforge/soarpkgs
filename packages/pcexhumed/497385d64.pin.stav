@@ -1,0 +1,17 @@
+date = "2026-10-26T20:59:00Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/PCExhumed-AppImage/releases/download/497385d64%402026-10-26_1793048339/PCExhumed-497385d64-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "f7d51be7600dc19398ec09f45e3b2bfffd0c1ee1dcdbf333ea1a6ff1009c1f1e"
+  sha256 = "79640abb56d12408ba7f48d82d4a068c932e878b6b8dfdb75bdb5bbb52f21557"
+  size   = 29544610
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/PCExhumed-AppImage/releases/download/497385d64%402026-10-26_1793048339/PCExhumed-497385d64-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "1da0f40abe47640e49b8dacaaf0cfa979e5ed1a6ec2358ec85a1604ef22bd043"
+  sha256 = "4697a96b62506c287b07eac9b600ac9e74f27917e65dddca38a40ad372c00c13"
+  size   = 28590826
+}

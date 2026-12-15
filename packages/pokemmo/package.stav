@@ -1,0 +1,18 @@
+name        = "pokemmo"
+description = "Free MMO client for Pokemon games with online multiplayer and trading"
+homepage    = ["https://pokemmo.com"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Game, RolePlaying, Network]
+repology    = ["pokemmo"]
+
+update github { repo = "pkgforge-dev/PokeMMO-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

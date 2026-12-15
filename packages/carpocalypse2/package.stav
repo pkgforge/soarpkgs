@@ -1,0 +1,18 @@
+name        = "carpocalypse2"
+description = "Decompilation and native port of Carmageddon 2"
+homepage    = ["https://github.com/Link4Electronics/Carpocalypse2"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame]
+note        = ["Needs the original Carmageddon 2 game data, which is not shipped"]
+
+update github { repo = "Link4Electronics/Carpocalypse2" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*anylinux-#{a}.appimage"
+  }
+}

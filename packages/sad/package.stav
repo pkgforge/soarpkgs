@@ -1,0 +1,23 @@
+name        = "sad"
+description = "CLI search and replace, Space Age seD"
+homepage    = ["https://github.com/ms-jpq/sad"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["sad"]
+
+update github { repo = "ms-jpq/sad" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/ms-jpq/sad/releases/download/v#{self.version}/#{a}-unknown-linux-musl.zip"
+    install {
+      sad = "bin/sad"
+    }
+  }
+}
+
+extra LICENSE { url = "https://raw.githubusercontent.com/ms-jpq/sad/senpai/LICENSE" }

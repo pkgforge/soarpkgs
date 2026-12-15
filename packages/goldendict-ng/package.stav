@@ -1,0 +1,21 @@
+name        = "goldendict-ng"
+description = "Advanced multi-format dictionary lookup program, the next generation GoldenDict"
+homepage    = [
+  "https://xiaoyifang.github.io/goldendict-ng/",
+  "https://github.com/xiaoyifang/goldendict-ng",
+]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Utility, Education]
+repology    = ["goldendict-ng"]
+
+update github { repo = "pkgforge-dev/GoldenDict-ng-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

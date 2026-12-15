@@ -1,0 +1,18 @@
+name        = "myth-ii"
+description = "Myth II: Soulblighter real-time tactics game with the Project Magma update"
+homepage    = ["https://projectmagma.net", "https://github.com/pkgforge-dev/Myth-II-AppImage"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Game, StrategyGame]
+note        = ["Needs the original Myth II: Soulblighter game data, which is not shipped"]
+
+update github { repo = "pkgforge-dev/Myth-II-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

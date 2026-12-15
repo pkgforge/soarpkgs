@@ -1,0 +1,17 @@
+date = "2026-10-22T17:09:15Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/download/13.0.2%402026-10-22_1792688953/Flacon-13.0.2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "beb949280121eaa085b393c82c06e6eec7764cd02f789f4e54299170154d6ff9"
+  sha256 = "34c23a5a7648b13df03f39e6425d32058b6803608e24f2e2dbe4e87d4532f480"
+  size   = 42883740
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/download/13.0.2%402026-10-22_1792688953/Flacon-13.0.2-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "b477f9eb6bb890ae309fa51795824e4bbd89831ad6a3b446f75853758271e6fd"
+  sha256 = "ac811deb174bb2b3d33ba13ffedc028fc7cd4723f221f8f18c0bf364927b1bdd"
+  size   = 42310858
+}

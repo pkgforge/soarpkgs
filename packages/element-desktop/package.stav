@@ -1,0 +1,18 @@
+name        = "element-desktop"
+description = "A glossy Matrix collaboration client for desktop"
+homepage    = ["https://element.io", "https://github.com/element-hq/element-desktop"]
+license     = "AGPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Network, InstantMessaging, Chat]
+repology    = ["element-desktop"]
+
+update github { repo = "pkgforge-dev/Element-Desktop-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

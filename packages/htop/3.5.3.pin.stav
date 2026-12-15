@@ -1,0 +1,17 @@
+date = "2026-11-02T16:42:59Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/htop-AppImage/releases/download/3.5.3%402026-11-02_1793637778/Htop-3.5.3-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "3220515a64ec4e70512f9933d13292ab9578a8049787e9a66b44420f5bec82aa"
+  sha256 = "3d9de04f3406af8e20aa8c24b3826f38a44145663c25a927e199d6d9b6c97054"
+  size   = 2493975
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/htop-AppImage/releases/download/3.5.3%402026-11-02_1793637778/Htop-3.5.3-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "65b53e63e8103921c1dba3d7868cf8dc7be466bc005e48992fdacee1888a6848"
+  sha256 = "8a2a8705706293dbc934576f86c61c9db443565794571de2566e15440f0296ef"
+  size   = 2233671
+}

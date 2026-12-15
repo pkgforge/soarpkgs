@@ -1,0 +1,17 @@
+name        = "xed"
+description = "X-Apps text editor with a traditional UI"
+homepage    = ["https://xapp-project.org", "https://github.com/linuxmint/xed"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Utility, TextEditor]
+
+update github { repo = "pkgforge-dev/Xed-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,22 @@
+name        = "ffuf"
+description = "Fast web fuzzer written in Go"
+homepage    = ["https://github.com/ffuf/ffuf"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Network, Security]
+repology    = ["ffuf"]
+
+update github { repo = "ffuf/ffuf" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/ffuf/ffuf/releases/download/v#{self.version}/ffuf_#{self.version}_linux_#{goarch(a)}.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      ffuf    = "bin/ffuf"
+    }
+  }
+}

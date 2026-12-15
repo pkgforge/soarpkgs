@@ -1,0 +1,21 @@
+name        = "sirikali"
+description = "Qt GUI front end to sshfs, cryfs, gocryptfs, securefs, fscrypt and encfs"
+homepage    = [
+  "https://mhogomchungu.github.io/sirikali",
+  "https://github.com/mhogomchungu/sirikali",
+]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Utility, Security, System]
+repology    = ["sirikali"]
+
+update github { repo = "pkgforge-dev/SiriKali-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

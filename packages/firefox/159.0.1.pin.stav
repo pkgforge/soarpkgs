@@ -1,0 +1,21 @@
+date = "2026-11-10T10:58:44Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Firefox-AppImage/releases/download/159.0.1%402026-11-10_1794308322/Firefox-159.0.1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "27144002ef43a62d2cc7339a8a8bbcecdbe1b1d863f104d47d6cb6d34be0ddd9"
+  sha256 = "d3a0d57683459b62ca355d7821525f92489df62989aacced88cf17db9a773f7d"
+  size   = 203776363
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Firefox-AppImage/releases/download/159.0.1%402026-11-10_1794308322/Firefox-159.0.1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "fdf4abc2309977ff70a141f81c8584fdc9cb4c3c230fc7bc633872069d341608"
+  sha256 = "afc1cb645c675a0b03530dc496a216746cbab79dfadd330c3dc882e8d053a6d7"
+  size   = 188915302
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/LICENSE"
+}

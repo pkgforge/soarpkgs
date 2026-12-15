@@ -1,0 +1,19 @@
+name        = "swiftynotes"
+description = "Native GTK markdown notes for Linux and macOS, written in Swift"
+homepage    = ["https://github.com/makoni/swifty-notes-gtk"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Utility, TextEditor, Office]
+
+update github { repo = "pkgforge-dev/swiftynotes-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/makoni/swifty-notes-gtk", path = "LICENSE" }

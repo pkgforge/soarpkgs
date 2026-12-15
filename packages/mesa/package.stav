@@ -1,0 +1,20 @@
+name        = "mesa"
+description = "Open source implementations of OpenGL, Vulkan and other graphics APIs"
+homepage    = ["https://www.mesa3d.org", "https://gitlab.freedesktop.org/mesa/mesa"]
+license     = "MIT"
+maintainer  = [samueru_sama]
+category    = [Graphics, System]
+repology    = ["mesa"]
+
+update github { repo = "pkgforge-dev/MESA-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://gitlab.freedesktop.org/mesa/mesa", path = "docs/license.rst" }

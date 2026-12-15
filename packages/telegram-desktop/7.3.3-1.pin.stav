@@ -1,0 +1,17 @@
+date = "2026-11-01T18:33:01Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Telegram-AppImage/releases/download/7.3.3-1%402026-11-01_1793557980/Telegram-7.3.3-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "fbccec78b7f0f4afe9edb5dea505e317d7be93c180f5e9c47089230a002175f2"
+  sha256 = "14bd4229e4bcbdde16829d5bc8fae09107abcb62fec424ab4291a5679f5df532"
+  size   = 203729720
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Telegram-AppImage/releases/download/7.3.3-1%402026-11-01_1793557980/Telegram-7.3.3-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "86823f780b1a3eefb6c42b577db0449f78a7dddf5db347e9fae641392e18abba"
+  sha256 = "9d56bab8c6f4db51e9774b5906281ea48cfb5f71765ad0ea9be6b5839777a475"
+  size   = 207079205
+}

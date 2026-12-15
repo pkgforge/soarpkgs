@@ -1,0 +1,18 @@
+name        = "neverball"
+description = "Tilt the floor to roll a ball through obstacle courses before time runs out"
+homepage    = ["https://neverball.org", "https://github.com/Neverball/neverball"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ArcadeGame]
+repology    = ["neverball"]
+
+update github { repo = "pkgforge-dev/Neverball-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

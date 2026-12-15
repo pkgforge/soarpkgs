@@ -1,0 +1,17 @@
+date = "2026-11-07T13:48:12Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/mpv-AppImage/releases/download/v0.42.0%402026-11-07_1794059289/mpv-v0.42.0-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "4cedf8f2178efdfb8ceb4e34038ad5c244549926531ed1d1c1ae364d5230c73c"
+  sha256 = "c9c367a4038e85b8061ecf974521f56692f68df06f3b2cc37990ab1f43ed6203"
+  size   = 31853153
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/mpv-AppImage/releases/download/v0.42.0%402026-11-07_1794059289/mpv-v0.42.0-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "ae55a9f5f1a9ccc538687147fe6a0383211e8fe266adfbae930129cf9b338ce1"
+  sha256 = "0926e601e37f5fcba21f85f1440dedb9c664e19f898a7cfc938fa4d36d24e851"
+  size   = 31134778
+}

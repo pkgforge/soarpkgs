@@ -1,0 +1,21 @@
+name        = "quantumlauncher"
+description = "A simple, powerful Minecraft launcher written in Rust"
+homepage    = [
+  "https://mrmayman.github.io/quantumlauncher",
+  "https://github.com/Mrmayman/quantumlauncher",
+]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, Utility]
+repology    = ["quantumlauncher"]
+
+update github { repo = "pkgforge-dev/QuantumLauncher-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

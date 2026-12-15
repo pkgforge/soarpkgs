@@ -1,0 +1,17 @@
+date = "2026-12-02T07:40:45Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Mousai-AppImage/releases/download/0.7.10-1%402026-12-02_1796197243/Mousai-0.7.10-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "d8032b50d030a07af82778ffa5fbd9cf9477cf7283382f45b65f0e1cebe5befb"
+  sha256 = "c7f531edb1e60641454bb2629ac378c0e70c588a87cb15edee752286022229bd"
+  size   = 54870962
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Mousai-AppImage/releases/download/0.7.10-1%402026-12-02_1796197243/Mousai-0.7.10-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "f0e1689557702a45dbcf0008f5d0a3bfe17b69b1504f9fb7cd1d058c9ce6c15e"
+  sha256 = "f59ee4320bfe9fd3c8bd0a698cadde544d99b673eb0eaf7669e8baa1be798a80"
+  size   = 53955585
+}

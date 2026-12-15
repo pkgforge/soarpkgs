@@ -1,0 +1,21 @@
+date = "2026-06-27T15:04:42Z"
+
+artifact x86_64 {
+  url    = "https://github.com/TomWright/dasel/releases/download/v3.11.2/dasel_linux_amd64"
+  format = binary
+  blake3 = "0923333015382aeaa3974c07f6349137d336b7c12483e15966b1a060ab22ce3c"
+  sha256 = "5006ee3a4239ab6a3edb1bf5c932874d814f7c276117ca677352697a4f547799"
+  size   = 10477730
+}
+
+artifact aarch64 {
+  url    = "https://github.com/TomWright/dasel/releases/download/v3.11.2/dasel_linux_arm64"
+  format = binary
+  blake3 = "933af45726215b22ae7f43a9656b98ff3646e9defa1a02a4d8592299d009d047"
+  sha256 = "df33920a792cd8ee5573cec3632a710cd2178d7bc4fc3892c6be78f35e7cbcc6"
+  size   = 9765026
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/TomWright/dasel/master/LICENSE"
+}

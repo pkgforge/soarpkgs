@@ -1,0 +1,17 @@
+name        = "itr2025"
+description = "Brazilian Federal Revenue rural land tax (ITR) declaration program for 2025"
+homepage    = ["https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/download/pgd/ditr"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Finance, Office, Utility]
+
+update github { repo = "pkgforge-dev/ITR2025-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

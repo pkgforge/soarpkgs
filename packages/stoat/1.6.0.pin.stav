@@ -1,0 +1,17 @@
+date = "2026-11-30T19:32:35Z"
+
+artifact x86_64 {
+  url    = "https://github.com/stoatchat/for-desktop/releases/download/v1.6.0/Stoat-1.6.0-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "96efd2e127d6f7d9f460509d4ec65c04601ff559893b9a28fe136f481594015f"
+  sha256 = "437bc493e925973e1c9b4702f7a2e7df2e3cc2b19811fcb64af1936f7c0a7060"
+  size   = 134139554
+}
+
+artifact aarch64 {
+  url    = "https://github.com/stoatchat/for-desktop/releases/download/v1.6.0/Stoat-1.6.0-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "6366304baab445239ba3ff7e0f8e39c62e1ca206ac3619effcfe8c4a857780ac"
+  sha256 = "384b3ad921d0bfacd799cfa6a026443e2453b2ce5fa72b26f2312391b998eba6"
+  size   = 134228380
+}

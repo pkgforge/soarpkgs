@@ -1,0 +1,17 @@
+date = "2026-11-22T18:44:01Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Identity-AppImage/releases/download/26.03-2%402026-11-22_1795373040/Identity-26.03-2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "b957e543823b7b85ea0d4aa2f07391274c0ebf9e299b2ed591aa9fa57c4132f9"
+  sha256 = "73ddd94797ce3c9d6e9d4afbe54b2988b14e32d47ec1611ae288f354635a793f"
+  size   = 99051113
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Identity-AppImage/releases/download/26.03-2%402026-11-22_1795373040/Identity-26.03-2-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "c079bb3b914948ec38621e8674423171a4372a1c4c811a36117f022b9889512c"
+  sha256 = "218bfe0afe098993fead2013dcefcbe64f09fc15956dfad10530f19e7f647792"
+  size   = 92231746
+}

@@ -1,0 +1,19 @@
+name        = "video2x"
+description = "A machine learning-based video super resolution and frame interpolation framework"
+homepage    = ["https://docs.video2x.org", "https://github.com/k4yt3x/video2x"]
+license     = "AGPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [AudioVideo, Video]
+repology    = ["video2x"]
+source      = "https://github.com/k4yt3x/video2x"
+
+update github { repo = "onelf-pkgs/video2x" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/onelf-pkgs/video2x/releases/download/v#{self.version}/video2x-x86_64.onelf"
+  }
+}

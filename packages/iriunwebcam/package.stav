@@ -1,0 +1,21 @@
+name        = "iriunwebcam"
+description = "Use your phone's camera as a wireless webcam in your PC or Mac"
+homepage    = ["https://iriun.gitlab.io", "https://iriun.com"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [mohamed_elsharnouby]
+category    = [AudioVideo, Video, Utility]
+repology    = ["iriunwebcam"]
+note        = [
+  "Requires the v4l2loopback kernel module (v4l2loopback-dkms) and PipeWire for the virtual camera",
+]
+
+update github { repo = "sharno/IriunWebcam-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.AppImage"
+  }
+}

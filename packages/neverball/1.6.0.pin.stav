@@ -1,0 +1,17 @@
+date = "2026-12-02T07:40:06Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Neverball-AppImage/releases/download/1.6.0%402026-12-02_1796197204/Neverball-1.6.0-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "7b173de301c1e9f5c56aa1b2ae8317f6a12f41c63b7c83c433687f8d7d05083d"
+  sha256 = "4a4357a15e62f7aab2167630cd5dde9dee0472175b2804da90aed12fdb165ed2"
+  size   = 77603966
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Neverball-AppImage/releases/download/1.6.0%402026-12-02_1796197204/Neverball-1.6.0-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "2adcf27ac915807c7fe2989efdddb764bd1360afa7043fb8c622915ca5f1bea4"
+  sha256 = "1d23d447cc561ddf156ebdf5561a58a13d2da5fa5c72cf82542319c7430c5523"
+  size   = 76935197
+}

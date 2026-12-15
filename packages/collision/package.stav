@@ -1,0 +1,20 @@
+name        = "collision"
+description = "Check hashes for your files"
+homepage    = ["https://github.com/GeopJr/Collision"]
+license     = "BSD-2-Clause"
+maintainer  = [fiftydinar]
+category    = [Security, Utility]
+repology    = ["collision"]
+
+update github { repo = "pkgforge-dev/Collision-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/GeopJr/Collision", path = "LICENSE" }

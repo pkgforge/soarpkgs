@@ -1,0 +1,23 @@
+name        = "vegeta"
+description = "Versatile HTTP load testing tool"
+homepage    = ["https://github.com/tsenart/vegeta"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Network, Utility]
+repology    = ["vegeta"]
+
+update github { repo = "tsenart/vegeta" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/tsenart/vegeta/releases/download/v#{self.version}/vegeta_#{self.version}_linux_#{goarch(a)}.tar.gz"
+    install {
+      vegeta = "bin/vegeta"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/tsenart/vegeta", path = "LICENSE" }

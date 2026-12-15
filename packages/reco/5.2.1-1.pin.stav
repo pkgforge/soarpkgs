@@ -1,0 +1,17 @@
+date = "2026-12-02T07:41:41Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Reco-AppImage/releases/download/5.2.1-1%402026-12-02_1796197300/Reco-5.2.1-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "20f5a5a51dc043728aac63e287a8cf442a905b59c7c703f054aa768a76a0a70a"
+  sha256 = "1b05f079188ab49d0aeb77689a2ba1934e5560bbb7cc47340ba621a9817f0f20"
+  size   = 69467307
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Reco-AppImage/releases/download/5.2.1-1%402026-12-02_1796197300/Reco-5.2.1-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "87cd43d0069bc67d6fb469e538b02f999c1a8870fb3a9eaa9c79c5139486c8a2"
+  sha256 = "9725964194c1cdb98b4ceb43b3f64113446045cd71417e212ec02b37ce1bdd6b"
+  size   = 67653171
+}

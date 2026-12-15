@@ -1,0 +1,17 @@
+date = "2026-10-22T17:12:32Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/download/3.2.0-3%402026-10-22_1792689150/BibleTime-3.2.0-3-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "df249214041198369f60e64a449d69e143417cbb1906c1dbf9d213f544edfb83"
+  sha256 = "2794c5b5e04577c21ab94003f47f61b24c7c16b687e6315c8b01961ac951ceb9"
+  size   = 81448873
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/download/3.2.0-3%402026-10-22_1792689150/BibleTime-3.2.0-3-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "2af9bbafc6324cf8ac4eec0b18af586d73f75ef445dc2345ccc27e12d8ce0ff4"
+  sha256 = "1c39320a349fea2ad165db71e6e0fac32b0ca0a0a355dc6ae40a9250cecbaa24"
+  size   = 73930151
+}

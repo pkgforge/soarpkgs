@@ -1,0 +1,20 @@
+name        = "scrcpy"
+description = "Display and control Android devices"
+homepage    = ["https://github.com/Genymobile/scrcpy"]
+license     = "Apache-2.0"
+maintainer  = [samueru_sama]
+category    = [Network, Utility]
+repology    = ["scrcpy"]
+
+update github { repo = "pkgforge-dev/scrcpy-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/Genymobile/scrcpy", path = "LICENSE" }

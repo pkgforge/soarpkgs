@@ -37,30 +37,22 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y zstd xz-utils jq
 
-          # Download sbuild
-          curl -fsSL "https://github.com/pkgforge/sbuilder/releases/download/nightly/sbuild-${ARCH}" \
-            -o /usr/local/bin/sbuild || {
-            echo "::error::Failed to download sbuild"
-            exit 1
-          }
-          chmod +x /usr/local/bin/sbuild
-          sbuild --version
-
-          # Download soar for SDB generation
-          curl -fsSL "https://github.com/pkgforge/soar/releases/latest/download/soar-${ARCH}" \
+          curl -fsSL "https://github.com/pkgforge/soar/releases/download/nightly/soar-${ARCH}" \
             -o /usr/local/bin/soar || {
             echo "::error::Failed to download soar"
             exit 1
           }
           chmod +x /usr/local/bin/soar
+          soar --version
 
       # Pure function: tree in, index out. No network, no build state.
       - name: Generate metadata
         run: |
           mkdir -p /tmp/output
 
-          sbuild meta \
+          soar recipe index \
             --arch "${{ matrix.arch }}" \
+            --licenses-url "https://raw.githubusercontent.com/${{ github.repository }}/main/licenses" \
             --output /tmp/output/metadata.json \
             || {
             echo "::error::metadata generation failed"
@@ -70,7 +62,7 @@ jobs:
           if [ -f "/tmp/output/metadata.json" ]; then
             mv "/tmp/output/metadata.json" "/tmp/output/metadata-${{ matrix.arch }}.json"
             echo "::notice::metadata generated"
-            jq 'length' "/tmp/output/metadata-${{ matrix.arch }}.json"
+            jq '.packages | length' "/tmp/output/metadata-${{ matrix.arch }}.json"
           else
             echo "::warning::No metadata generated"
           fi
@@ -83,7 +75,7 @@ jobs:
           for f in /tmp/output/*.json; do
             if [ -f "$f" ]; then
               echo "=== $(basename $f) ==="
-              jq '.[0:2]' "$f" 2>/dev/null || cat "$f"
+              jq '.packages[0:2]' "$f" 2>/dev/null || cat "$f"
             fi
           done
 

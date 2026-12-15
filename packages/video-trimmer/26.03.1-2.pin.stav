@@ -1,0 +1,17 @@
+date = "2026-12-02T07:40:26Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/download/26.03.1-2%402026-12-02_1796197224/Video_Trimmer-26.03.1-2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "f6c3e324546cd48dc1c6619ffec7e5a9dd4c8a3f8b6755d0d3257a4ed3b124a1"
+  sha256 = "1afdfdeb0748e7bab36c0ed821f17620c3b91615b43e762febcea928596f3816"
+  size   = 109942373
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/download/26.03.1-2%402026-12-02_1796197224/Video_Trimmer-26.03.1-2-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "5132ba1221846454fc3e368f8d7aa882b0718bfd0a5c6cad87b809d636c71cb6"
+  sha256 = "747b86567aee7fc07cf958df22b973e51cbfe371856abd6d76a94f2ea3790848"
+  size   = 100666851
+}

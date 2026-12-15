@@ -1,0 +1,23 @@
+name        = "jnv"
+description = "Interactive JSON filter using jq"
+homepage    = ["https://github.com/ynqa/jnv"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["jnv"]
+
+update github { repo = "ynqa/jnv" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/ynqa/jnv/releases/download/v#{self.version}/jnv-#{a}-unknown-linux-musl.tar.xz"
+    root = "jnv-#{a}-unknown-linux-musl"
+    install {
+      LICENSE = "LICENSE"
+      jnv     = "bin/jnv"
+    }
+  }
+}

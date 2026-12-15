@@ -1,0 +1,20 @@
+name        = "opengothic"
+description = "Open-source reimplementation of the Gothic 1/2 game engine"
+homepage    = ["https://github.com/Try/opengothic"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Game, RolePlaying, AdventureGame]
+repology    = ["opengothic"]
+
+update github { repo = "pkgforge-dev/OpenGothic-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/Try/opengothic", path = "LICENSE" }

@@ -1,0 +1,18 @@
+name        = "haruna"
+description = "Open source video player built with Qt/QML and libmpv"
+homepage    = ["https://apps.kde.org/haruna", "https://invent.kde.org/multimedia/haruna"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [AudioVideo, Video, Player]
+repology    = ["haruna"]
+
+update github { repo = "pkgforge-dev/Haruna-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

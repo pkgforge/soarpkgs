@@ -1,0 +1,18 @@
+name        = "dolphin-emu"
+description = "GameCube and Wii emulator"
+homepage    = ["https://dolphin-emu.org", "https://github.com/pkgforge-dev/Dolphin-emu-AppImage"]
+license     = "GPL-2.0-only"
+maintainer  = [samueru_sama]
+category    = [Emulator, Game]
+repology    = ["dolphin-emu"]
+
+update github { repo = "pkgforge-dev/Dolphin-emu-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

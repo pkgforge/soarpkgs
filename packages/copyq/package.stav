@@ -1,0 +1,18 @@
+name        = "copyq"
+description = "Clipboard manager with advanced features"
+homepage    = ["https://hluk.github.io/CopyQ/", "https://github.com/hluk/CopyQ"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Utility]
+repology    = ["copyq"]
+
+update github { repo = "pkgforge-dev/CopyQ-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

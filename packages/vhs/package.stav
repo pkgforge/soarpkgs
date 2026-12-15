@@ -1,0 +1,33 @@
+name        = "vhs"
+description = "Your CLI home video recorder"
+homepage    = ["https://github.com/charmbracelet/vhs"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Utility]
+repology    = ["vhs"]
+
+update github { repo = "charmbracelet/vhs" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86_64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/charmbracelet/vhs/releases/download/v#{self.version}/vhs_#{self.version}_Linux_#{upstream_arch(a)}.tar.gz"
+    root = "vhs_#{self.version}_Linux_#{upstream_arch(a)}"
+    install {
+      LICENSE                = "LICENSE"
+      vhs                    = "bin/vhs"
+      "completions/vhs.bash" = "share/bash-completion/completions/vhs"
+      "completions/vhs.fish" = "share/fish/vendor_completions.d/vhs.fish"
+      "manpages/vhs.1.gz"    = "share/man/man1/vhs.1.gz"
+      "completions/vhs.zsh"  = "share/zsh/site-functions/_vhs"
+    }
+  }
+}

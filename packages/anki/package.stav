@@ -1,0 +1,18 @@
+name        = "anki"
+description = "Powerful, intelligent flash cards"
+homepage    = ["https://apps.ankiweb.net", "https://github.com/pkgforge-dev/anki-AppImage"]
+license     = "AGPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [Education]
+repology    = ["anki"]
+
+update github { repo = "pkgforge-dev/anki-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

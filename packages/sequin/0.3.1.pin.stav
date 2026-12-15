@@ -1,0 +1,17 @@
+date = "2025-01-27T18:16:50Z"
+
+artifact x86_64 {
+  url    = "https://github.com/charmbracelet/sequin/releases/download/v0.3.1/sequin_0.3.1_Linux_x86_64.tar.gz"
+  format = binary
+  blake3 = "72156da95834dc590fb548c5e488fc241034f92fc67e0821f61d5eb0ed83d3dd"
+  sha256 = "62a5f1378421a0fef4d747eb29cb9e85d5f8597469df612ee26b21c012556f82"
+  size   = 1925969
+}
+
+artifact aarch64 {
+  url    = "https://github.com/charmbracelet/sequin/releases/download/v0.3.1/sequin_0.3.1_Linux_arm64.tar.gz"
+  format = binary
+  blake3 = "fd50494716f5bc8aeda5d0ea2000058ec3f251509eefd4fee20b27de75428a30"
+  sha256 = "25f56f76a73e37cb5b3d4d5b7740b7e1c4c4c8fa45c407c0723542b996df369d"
+  size   = 1789367
+}

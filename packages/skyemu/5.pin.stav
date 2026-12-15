@@ -1,0 +1,21 @@
+date = "2026-12-02T07:35:45Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/SkyEmu-AppImage/releases/download/5%402026-12-02_1796196943/SkyEmu-5-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "9b366c02f1c3baaf4208854db71dcf9460d9079f506f46b2948ea46ef0ba4455"
+  sha256 = "30124fd722ac65cef8d8a0cf7b803f329ac5603e0c419f89a45108e98be102e9"
+  size   = 38403619
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/SkyEmu-AppImage/releases/download/5%402026-12-02_1796196943/SkyEmu-5-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "be8fbb7963ac089f240b9ad4bb0bd2568507de42d66fdf24bbbef86b35ba5938"
+  sha256 = "a7d4d47f47f111a7eaad46cd2b0bc14becff2584230ca65c4b0e6365bcda0039"
+  size   = 38231431
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/skylersaleh/SkyEmu/dev/LICENSE"
+}

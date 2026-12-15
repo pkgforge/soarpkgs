@@ -1,0 +1,17 @@
+date = "2026-11-01T18:28:19Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/KTorrent-AppImage/releases/download/26.08.2-1%402026-11-01_1793557698/KTorrent-26.08.2-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "1ecc8b3285dbe4b05681e66ee592e9635d41222c763e20ce08228b99be824548"
+  sha256 = "05284c7005712a7bb5123f12d8317102985c48636d24bd47f90061da762caca4"
+  size   = 167786740
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/KTorrent-AppImage/releases/download/26.08.2-1%402026-11-01_1793557698/KTorrent-26.08.2-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "11ed1a912f2034fa1543349399777379ce8093c4f791ca794868f0a8412c9094"
+  sha256 = "4f2ccf385ea9a4cc4308a3dc319a3ece77fcf385d3d36baa18065d26d556abb4"
+  size   = 161992904
+}

@@ -1,0 +1,17 @@
+date = "2026-12-01T14:22:08Z"
+
+artifact x86_64 {
+  url    = "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-amd64.tar.gz"
+  format = binary
+  blake3 = "b0941e0f8d34044d61762c74ca417ae0c5a125d09c916ae6cd1c345628289cbc"
+  sha256 = "63d2f666efd5456eff86c956449ecb322f2b6eb6c5a5af4714ebb318650867cd"
+  size   = 19429511
+}
+
+artifact aarch64 {
+  url    = "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm64.tar.gz"
+  format = binary
+  blake3 = "daa80f1ba9b0420ca87bb1489ae069e441c0034f1dea4a32b2370065da3240b6"
+  sha256 = "2d6f8a8c3eb30f365103993601a71fce71e57eeccf6a4c43c42192f899eab436"
+  size   = 17791351
+}

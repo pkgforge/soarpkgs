@@ -1,0 +1,22 @@
+name        = "dive"
+description = "A tool for exploring each layer in a Docker image"
+homepage    = ["https://github.com/wagoodman/dive"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, System, Utility]
+repology    = ["dive"]
+
+update github { repo = "wagoodman/dive" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/wagoodman/dive/releases/download/v#{self.version}/dive_#{self.version}_linux_#{goarch(a)}.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      dive    = "bin/dive"
+    }
+  }
+}

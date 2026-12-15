@@ -1,0 +1,17 @@
+date = "2026-11-01T18:28:56Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/BigPEmu-AppImage/releases/download/1.221%402026-11-01_1793557735/BigPEmu-1.221-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "1fb49674aa687961123227792325d7321dbc426d5ab53a4c9428661036c8e98b"
+  sha256 = "cd37fc51f7bf9d1827e8338679f31b4c6bcea5067f6773ce4ecdbeab390577e2"
+  size   = 26782671
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/BigPEmu-AppImage/releases/download/1.221%402026-11-01_1793557735/BigPEmu-1.221-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "32473efb33e54f5b03cf53aae93ad7e958d29e8f245ae34860dd98bea8191f71"
+  sha256 = "9effb91f0b8a7965bca4f0f14dd64041e07c30d094e7cbfa8eeafde0f846d326"
+  size   = 25557834
+}

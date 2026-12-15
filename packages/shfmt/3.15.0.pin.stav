@@ -1,0 +1,21 @@
+date = "2026-12-01T14:26:00Z"
+
+artifact x86_64 {
+  url    = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_amd64"
+  format = binary
+  blake3 = "827e3d7c5a95b0e6cff26536b1d5405be76a1bdcb99c3869918ee1a239de52cd"
+  sha256 = "f2492d84c0608cccadabf7b1f94f0b669352f17c5d19ecac5f1418b6835f5e41"
+  size   = 3682464
+}
+
+artifact aarch64 {
+  url    = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_arm64"
+  format = binary
+  blake3 = "d1dcd01b2286d4b5eb6e899602ce2fb7f22d725658b9f37c1f88821b67c4c1af"
+  sha256 = "80d76b688845a088c186a33842ab92678de473535e8c4a52a8777d0c69bd435a"
+  size   = 3473568
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/mvdan/sh/master/LICENSE"
+}

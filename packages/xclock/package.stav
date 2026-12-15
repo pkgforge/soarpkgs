@@ -1,0 +1,20 @@
+name        = "xclock"
+description = "Classic X11 analog and digital clock application from X.Org"
+homepage    = ["https://gitlab.freedesktop.org/xorg/app/xclock"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Utility, Clock, System]
+repology    = ["xclock"]
+
+update github { repo = "pkgforge-dev/xclock-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://gitlab.freedesktop.org/xorg/app/xclock", path = "COPYING" }

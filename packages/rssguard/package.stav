@@ -1,0 +1,18 @@
+name        = "rssguard"
+description = "Feed reader supporting RSS, Atom, JSON and many web-based feed services"
+homepage    = ["https://github.com/martinrotter/rssguard"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Network, Feed, News]
+repology    = ["rssguard"]
+
+update github { repo = "martinrotter/rssguard" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*-web-qt6-linux64.appimage"
+  }
+}

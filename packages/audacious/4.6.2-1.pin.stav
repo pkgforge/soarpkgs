@@ -1,0 +1,21 @@
+date = "2026-12-02T07:44:32Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Audacious-AppImage/releases/download/4.6.2-1%402026-12-02_1796197471/Audacious-4.6.2-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "a059ebdcb11939c16aa10108f7425e8de450ed4a23ef45bcd264e6158ab3ed14"
+  sha256 = "086aad968d13b17a2e4a6a0e92da752acc364b588a4aced563f819d1b7858f05"
+  size   = 63849744
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Audacious-AppImage/releases/download/4.6.2-1%402026-12-02_1796197471/Audacious-4.6.2-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "b8be9fa8ecfd7184f8726d281b0474932b74c75104d95b2a9e7d5d0e83052efc"
+  sha256 = "8837100259f93ed31900cd86c91dc676a7b29affe04d7232ad85a71daedbd0ad"
+  size   = 62952492
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/audacious-media-player/audacious/refs/heads/master/COPYING"
+}

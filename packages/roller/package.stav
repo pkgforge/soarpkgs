@@ -1,0 +1,17 @@
+name        = "roller"
+description = "Reverse-engineered reimplementation of the 1995 racing game Whiplash/Fatal Racing"
+homepage    = ["https://github.com/FatalDecomp/ROLLER"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ArcadeGame]
+
+update github { repo = "pkgforge-dev/ROLLER-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

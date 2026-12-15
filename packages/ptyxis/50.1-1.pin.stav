@@ -1,0 +1,17 @@
+date = "2026-12-02T07:35:40Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Ptyxis-AppImage/releases/download/50.1-1%402026-12-02_1796196938/Ptyxis-50.1-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "be352a43099591c824ce998edf9172e0db6409992dbd67e51d64aa597be929b7"
+  sha256 = "63fd57c1a57952c3fa15521c6598d4ac55092e70f8344616bac4dab460296e91"
+  size   = 36455694
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Ptyxis-AppImage/releases/download/50.1-1%402026-12-02_1796196938/Ptyxis-50.1-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "587b970cf542c86b62e028031d5d1c4204a50c6ff222a396a0498758338f8a2d"
+  sha256 = "f69a9a93224f398a7c0577cd487cd68533c0e7b2b9651fed900c90f741083aea"
+  size   = 35777579
+}

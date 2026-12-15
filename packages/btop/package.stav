@@ -1,0 +1,23 @@
+name        = "btop"
+description = "Modern and colorful command line resource monitor that shows usage and stats"
+homepage    = ["https://github.com/aristocratos/btop"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Monitor, System]
+repology    = ["btop"]
+
+update github { repo = "aristocratos/btop" }
+
+let arches: List<Arch> = [x86_64, aarch64, riscv64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "btop-#{a}-unknown-linux-musl.tar.gz"
+    root  = "btop"
+    install {
+      LICENSE    = "LICENSE"
+      "bin/btop" = "bin/btop"
+    }
+  }
+}

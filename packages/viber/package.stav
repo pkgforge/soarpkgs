@@ -1,0 +1,18 @@
+name        = "viber"
+description = "Free calls and messages"
+homepage    = ["https://www.viber.com", "https://github.com/pkgforge-dev/Viber-AppImage-Enhanced"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [fiftydinar]
+category    = [InstantMessaging, Network]
+repology    = ["viber"]
+
+update github { repo = "pkgforge-dev/Viber-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

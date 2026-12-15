@@ -1,0 +1,17 @@
+date = "2026-10-24T08:12:13Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Exult-AppImage/releases/download/14f4b8bb9%402026-10-24_1792829532/Exult-14f4b8bb9-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "beee86df8f90f6e19c075c0948cd8ea5991a785efb8a6730bd0ef1ec992351b9"
+  sha256 = "9a7beec6155d90a3a7ae9744f231b5f43b5adb6481fd89780a90ed54297bb7d7"
+  size   = 31501200
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Exult-AppImage/releases/download/14f4b8bb9%402026-10-24_1792829532/Exult-14f4b8bb9-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "29fc38398a0b1bd1a905ee7fd8b77187396ee23243d47e2c50c4acbc0d954604"
+  sha256 = "cab07196278425abf655374da7811fb0a4eb28d744034ce88bd0b4bda9a657c8"
+  size   = 30449504
+}

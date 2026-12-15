@@ -1,0 +1,20 @@
+name        = "devilutionx"
+description = "Diablo build for modern operating systems"
+homepage    = ["https://github.com/diasurgical/DevilutionX"]
+license     = "LicenseRef-Custom"
+maintainer  = [qaidvoid]
+category    = [Game, RolePlaying, ActionGame]
+repology    = ["devilutionx"]
+
+update github { repo = "pkgforge-dev/DevilutionX-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/diasurgical/DevilutionX", path = "LICENSE.md" }

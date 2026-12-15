@@ -1,0 +1,23 @@
+name        = "nnn"
+description = "n³ The unorthodox terminal file manager"
+homepage    = ["https://github.com/jarun/nnn"]
+license     = "BSD-2-Clause"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, FileManager, Utility]
+repology    = ["nnn"]
+
+update github { repo = "jarun/nnn" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/jarun/nnn/releases/download/v#{self.version}/nnn-musl-static-#{self.version}.#{a}.tar.gz"
+    install {
+      "nnn-musl-static" = "bin/nnn"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/jarun/nnn", path = "LICENSE" }

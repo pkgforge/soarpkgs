@@ -1,0 +1,18 @@
+name        = "discord"
+description = "All-in-one voice and text chat for gamers"
+homepage    = ["https://discord.com"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [samueru_sama]
+category    = [Chat, InstantMessaging, Network]
+repology    = ["discord"]
+
+update github { repo = "pkgforge-dev/Discord-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

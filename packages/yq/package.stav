@@ -1,0 +1,21 @@
+name        = "yq"
+description = "Portable command-line YAML, JSON, XML, CSV, TOML and properties processor"
+homepage    = ["https://mikefarah.gitbook.io/yq"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, TextTools, Utility]
+repology    = ["yq-mikefarah"]
+
+update github { repo = "mikefarah/yq" }
+
+let arches: List<Arch> = [x86_64, aarch64, riscv64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    url        = "https://github.com/mikefarah/yq/releases/download/v#{self.version}/yq_linux_#{goarch(a)}"
+    install_as = "bin/yq"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/mikefarah/yq", path = "LICENSE" }

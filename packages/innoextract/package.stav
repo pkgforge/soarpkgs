@@ -1,0 +1,20 @@
+name        = "innoextract"
+description = "A tool to unpack installers created by Inno Setup"
+homepage    = ["https://constexpr.org/innoextract", "https://github.com/dscharrer/innoextract"]
+license     = "Zlib"
+maintainer  = [qaidvoid]
+category    = [Utility, Archiving]
+repology    = ["innoextract"]
+
+update github { repo = "pkgforge-dev/innoextract-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/dscharrer/innoextract", path = "LICENSE" }

@@ -1,0 +1,21 @@
+date = "2026-10-22T16:58:42Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Varia-AppImage/releases/download/2026.8.5-1%402026-10-22_1792688320/Varia-2026.8.5-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "a4c650e65cf495c76f68bf61dd0e48f4611f8baf50fc8c87e4ab1f19b9fcd21c"
+  sha256 = "e416107fddfcaca6c49ad20f205c83805470736a7ec9057aedf151e83c73acaa"
+  size   = 75842178
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Varia-AppImage/releases/download/2026.8.5-1%402026-10-22_1792688320/Varia-2026.8.5-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "241ca9be90fd1482da54963e866ba8023a46335705e98b78d4dac0a3eae2578c"
+  sha256 = "80e062d7193818ef8ea81f6855c1acefab4be8f84c1f82a1f7379af75e0ec05a"
+  size   = 72375918
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/giantpinkrobots/varia/refs/heads/main/LICENSE"
+}

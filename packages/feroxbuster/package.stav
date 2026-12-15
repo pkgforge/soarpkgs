@@ -1,0 +1,25 @@
+name        = "feroxbuster"
+description = "Fast, simple, recursive content discovery tool written in Rust"
+homepage    = ["https://github.com/epi052/feroxbuster"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Network, Security]
+repology    = ["feroxbuster"]
+
+update github { repo = "epi052/feroxbuster" }
+
+let files: Map<Str, Str> = { feroxbuster = "bin/feroxbuster" }
+
+artifact x86_64 {
+  arch    = x86_64
+  url     = "https://github.com/epi052/feroxbuster/releases/download/v#{self.version}/x86_64-linux-feroxbuster.tar.gz"
+  install = files
+}
+
+artifact aarch64 {
+  arch    = aarch64
+  url     = "https://github.com/epi052/feroxbuster/releases/download/v#{self.version}/aarch64-linux-feroxbuster.zip"
+  install = files
+}
+
+extra LICENSE { repo = "https://github.com/epi052/feroxbuster", path = "LICENSE" }

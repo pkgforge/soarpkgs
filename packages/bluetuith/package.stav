@@ -1,0 +1,28 @@
+name        = "bluetuith"
+description = "A TUI bluetooth manager for Linux"
+homepage    = ["https://github.com/darkhz/bluetuith"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, System, Utility]
+repology    = ["bluetuith"]
+
+update github { repo = "bluetuith-org/bluetuith" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86_64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*Linux_#{upstream_arch(a)}.tar.gz"
+    install {
+      LICENSE   = "LICENSE"
+      bluetuith = "bin/bluetuith"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+date = "2026-10-25T04:28:06Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Hatari-AppImage/releases/download/2.6.1-1%402026-10-25_1792902484/Hatari-2.6.1-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "c622147ff73dfbe0f156ab2140df37edb2b88794edf1e9297494583e62208bf8"
+  sha256 = "76ed93af02af8a5e78eef90ea0e7fe97afe06b8f1d101d3c98dc6ad3e3755325"
+  size   = 24240009
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Hatari-AppImage/releases/download/2.6.1-1%402026-10-25_1792902484/Hatari-2.6.1-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "aa306be7198e3db5f5952d431978480d8dab5e50081af44ee08f15ebfe97af0f"
+  sha256 = "1f61f67cfa0219f1403496a30d520591033b89df3acd7eb38426491be7cd58df"
+  size   = 21669515
+}

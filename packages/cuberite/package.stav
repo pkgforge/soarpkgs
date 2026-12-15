@@ -1,0 +1,20 @@
+name        = "cuberite"
+description = "A lightweight, fast and extensible game server for Minecraft"
+homepage    = ["https://cuberite.org", "https://github.com/cuberite/cuberite"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [Game, Network]
+repology    = ["cuberite"]
+
+update github { repo = "pkgforge-dev/Cuberite-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/cuberite/cuberite", path = "LICENSE" }

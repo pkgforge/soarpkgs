@@ -1,0 +1,31 @@
+name        = "miniserve"
+description = "CLI tool to serve files and dirs over HTTP"
+homepage    = ["https://github.com/svenstaro/miniserve"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Network, Utility]
+repology    = ["miniserve"]
+source      = "https://github.com/svenstaro/miniserve"
+
+update github { repo = "pkgforge/builds", tag = r"miniserve-v?(\d.*)" }
+
+artifact x86_64 {
+  arch = x86_64
+  url  = "https://github.com/svenstaro/miniserve/releases/download/v#{self.version}/miniserve-#{self.version}-x86_64-unknown-linux-musl"
+}
+
+artifact aarch64 {
+  arch = aarch64
+  url  = "https://github.com/svenstaro/miniserve/releases/download/v#{self.version}/miniserve-#{self.version}-aarch64-unknown-linux-musl"
+}
+
+artifact riscv64 {
+  arch = riscv64
+  url  = "https://github.com/pkgforge/builds/releases/download/miniserve-#{self.version}/miniserve-#{self.version}-riscv64-linux.tar.gz"
+  install {
+    miniserve = "bin/miniserve"
+    LICENSE   = "LICENSE"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/svenstaro/miniserve", path = "LICENSE" }

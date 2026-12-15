@@ -1,0 +1,20 @@
+name        = "xenia-canary"
+description = "Xbox 360 emulator (canary build)"
+homepage    = ["https://xenia.jp", "https://github.com/xenia-canary/xenia-canary"]
+license     = "BSD-3-Clause"
+maintainer  = [samueru_sama]
+category    = [Emulator, Game]
+repology    = ["xenia-canary"]
+
+update github { repo = "pkgforge-dev/xenia-canary-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/xenia-canary/xenia-canary", path = "LICENSE" }

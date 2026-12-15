@@ -1,0 +1,20 @@
+name        = "ghostship"
+description = "A native PC port of Super Mario 64 from Harbour Masters"
+homepage    = ["https://github.com/HarbourMasters/Ghostship"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Game]
+repology    = ["ghostship"]
+
+update github { repo = "pkgforge-dev/Ghostship-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/HarbourMasters/Ghostship", path = "LICENSE.md" }

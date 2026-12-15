@@ -1,0 +1,21 @@
+date = "2026-12-02T07:37:19Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Streamlink-AppImage/releases/download/8.6.3-1%402026-12-02_1796197038/streamlink-8.6.3-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "08206bec8d75656f551c8d3bc661547e1d4bd4df6aaff62a8905352d90b8cc3b"
+  sha256 = "67a53764b9901830158d1b427dc981ca1c6e18b69fbba139fbf880ee5e1ecfbc"
+  size   = 26755678
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Streamlink-AppImage/releases/download/8.6.3-1%402026-12-02_1796197038/streamlink-8.6.3-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "9bd66327a365f23bed651acd76c13351b0377ce353f76c08e32c9b4dd8bb258f"
+  sha256 = "164da0e72b5a6fcad3bd1dd7a3b5edd231996319dd6451578e6adf9a8ff2eb06"
+  size   = 24759476
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/streamlink/streamlink/master/LICENSE"
+}

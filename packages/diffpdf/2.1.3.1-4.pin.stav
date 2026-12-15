@@ -1,0 +1,17 @@
+date = "2026-10-24T03:22:15Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/DiffPDF-AppImage/releases/download/2.1.3.1-4%402026-10-24_1792812134/DiffPDF-2.1.3.1-5-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "ef222b192995c94eb4a2a6053077c9b17541a965c1c9b25f4873edec0da50759"
+  sha256 = "e7039279834db0c0ad6b24912e98469a9104ed3315cfbe3b065aebf3731c56be"
+  size   = 36610106
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/DiffPDF-AppImage/releases/download/2.1.3.1-4%402026-10-24_1792812134/DiffPDF-2.1.3.1-4-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "db2a4f130b7a00420cc57ccb38a966bfa90e9356b1899b11148c4debba1b3011"
+  sha256 = "557e5343508c01773a3c3c63e35f0cd364863d51245b5552e3a9a7bd9c2259c4"
+  size   = 36316864
+}

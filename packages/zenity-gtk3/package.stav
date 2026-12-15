@@ -1,0 +1,19 @@
+name        = "zenity-gtk3"
+description = "Display graphical dialog boxes from shell scripts (GTK3 version)"
+homepage    = ["https://gitlab.gnome.org/GNOME/zenity"]
+license     = "LGPL-2.1-only"
+maintainer  = [samueru_sama]
+category    = [Development, Utility]
+repology    = ["zenity"]
+
+update github { repo = "pkgforge-dev/Zenity-GTK3-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    asset      = "*#{a}*.appimage"
+    install_as = "bin/zenity"
+  }
+}

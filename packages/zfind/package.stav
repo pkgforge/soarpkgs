@@ -1,0 +1,23 @@
+name        = "zfind"
+description = "Search for files using a SQL-WHERE filter, even inside archives"
+homepage    = ["https://github.com/laktak/zfind"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, FileTools, Utility]
+repology    = ["zfind"]
+
+update github { repo = "laktak/zfind" }
+
+let arches: List<Arch> = [x86_64, aarch64, riscv64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/laktak/zfind/releases/download/v#{self.version}/zfind-linux-#{goarch(a)}.tar.gz"
+    install {
+      zfind = "bin/zfind"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/laktak/zfind", path = "LICENSE" }

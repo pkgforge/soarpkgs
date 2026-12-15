@@ -1,0 +1,31 @@
+name        = "dummyhttp"
+description = "Super simple HTTP server that replies a fixed body with a fixed response code"
+homepage    = ["https://github.com/svenstaro/dummyhttp"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Network, Utility]
+repology    = ["dummyhttp"]
+source      = "https://github.com/svenstaro/dummyhttp"
+
+update github { repo = "pkgforge/builds", tag = r"dummyhttp-v?(\d.*)" }
+
+artifact x86_64 {
+  arch = x86_64
+  url  = "https://github.com/svenstaro/dummyhttp/releases/download/v#{self.version}/dummyhttp-#{self.version}-x86_64-unknown-linux-musl"
+}
+
+artifact aarch64 {
+  arch = aarch64
+  url  = "https://github.com/svenstaro/dummyhttp/releases/download/v#{self.version}/dummyhttp-#{self.version}-aarch64-unknown-linux-musl"
+}
+
+artifact riscv64 {
+  arch = riscv64
+  url  = "https://github.com/pkgforge/builds/releases/download/dummyhttp-#{self.version}/dummyhttp-#{self.version}-riscv64-linux.tar.gz"
+  install {
+    dummyhttp = "bin/dummyhttp"
+    LICENSE   = "LICENSE"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/svenstaro/dummyhttp", path = "LICENSE" }

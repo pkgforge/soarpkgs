@@ -1,0 +1,23 @@
+name        = "opentesarena"
+description = "Open-source re-implementation of The Elder Scrolls: Arena"
+homepage    = [
+  "https://github.com/afritz1/OpenTESArena",
+  "https://github.com/pkgforge-dev/OpenTESArena-AppImage",
+]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Game, RolePlaying]
+note        = ["Needs the original The Elder Scrolls: Arena game data, which is not shipped"]
+
+update github { repo = "pkgforge-dev/OpenTESArena-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/afritz1/OpenTESArena", path = "LICENSE.txt" }

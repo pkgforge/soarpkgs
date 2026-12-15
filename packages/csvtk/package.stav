@@ -1,0 +1,23 @@
+name        = "csvtk"
+description = "A cross-platform, efficient and practical CSV/TSV toolkit"
+homepage    = ["https://bioinf.shenwei.me/csvtk"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["csvtk"]
+
+update github { repo = "shenwei356/csvtk" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/shenwei356/csvtk/releases/download/v#{self.version}/csvtk_linux_#{goarch(a)}.tar.gz"
+    install {
+      csvtk = "bin/csvtk"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/shenwei356/csvtk", path = "LICENSE" }

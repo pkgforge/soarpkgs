@@ -1,0 +1,13 @@
+date = "2026-12-02T05:55:02Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/android-tools-AppImage/releases/download/37.0.3%402026-12-02_1796190900/Android_Tools-37.0.3-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "3ddd579ec04f216037a9e07dc9e7eb70b7971bde5561c8494dd3a99dfe8b3271"
+  sha256 = "13c5b36ed56f03c479b1dcabe358ad208dfd2654d72fec2ea5aab0f270f0a81a"
+  size   = 10123967
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/nmeum/android-tools/refs/heads/master/LICENSE"
+}

@@ -1,0 +1,18 @@
+name        = "gwenview"
+description = "Image viewer by KDE"
+homepage    = ["https://apps.kde.org/gwenview", "https://invent.kde.org/graphics/gwenview"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Graphics, Viewer, Photography]
+repology    = ["gwenview"]
+
+update github { repo = "pkgforge-dev/Gwenview-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

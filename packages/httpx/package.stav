@@ -1,0 +1,22 @@
+name        = "httpx"
+description = "Fast and multi-purpose HTTP toolkit"
+homepage    = ["https://github.com/projectdiscovery/httpx"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Network, Security]
+repology    = ["httpx"]
+
+update github { repo = "projectdiscovery/httpx" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/projectdiscovery/httpx/releases/download/v#{self.version}/httpx_#{self.version}_linux_#{goarch(a)}.zip"
+    install {
+      "LICENSE.md" = "LICENSE.md"
+      httpx        = "bin/httpx"
+    }
+  }
+}

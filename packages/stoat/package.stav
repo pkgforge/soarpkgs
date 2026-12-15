@@ -1,0 +1,18 @@
+name        = "stoat"
+description = "Desktop client for Stoat, an open-source user-first chat platform"
+homepage    = ["https://stoat.chat", "https://github.com/stoatchat/for-desktop"]
+license     = "AGPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Network, InstantMessaging, Chat]
+repology    = ["stoat-desktop"]
+
+update github { repo = "stoatchat/for-desktop" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

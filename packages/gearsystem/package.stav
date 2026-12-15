@@ -1,0 +1,18 @@
+name        = "gearsystem"
+description = "Sega Master System, Game Gear and SG-1000 emulator with debugger"
+homepage    = ["https://github.com/drhelius/Gearsystem"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+repology    = ["gearsystem"]
+
+update github { repo = "pkgforge-dev/Gearsystem-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,17 @@
+date = "2026-12-02T07:43:35Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/download/0.3.2-1%402026-12-02_1796197413/quickshell-0.3.2-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "1337c21126c0fb8783aa5ffd3de3d8eaeecbe3f4d519e3f888e28330ee999671"
+  sha256 = "e96ca9b90d0ed11c436aaf1a98670d5cd23cd7814c4624f4cbdfb4ed10ce6e99"
+  size   = 51947605
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/download/0.3.2-1%402026-12-02_1796197413/quickshell-0.3.2-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "dc42a47584c286953539cf7a6bb5001ee722e9b6e3ff5de4ac82b2458b1e4d90"
+  sha256 = "fd34248ba2fd4f3fe7e27efbc043e494b5536e1b0029e2833dba69528212a046"
+  size   = 52195900
+}

@@ -1,0 +1,17 @@
+date = "2026-12-02T07:40:26Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Authenticator-AppImage/releases/download/4.6.2-3%402026-12-02_1796197225/Authenticator-4.6.2-3-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "70cebcebc516e7c6c874888dde367522d142902fd510f9c32a1e7aff17d59e63"
+  sha256 = "bec111ef68f2824474efb405a95720371469da05ce28aa0458342e29264771b2"
+  size   = 57216856
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Authenticator-AppImage/releases/download/4.6.2-3%402026-12-02_1796197225/Authenticator-4.6.2-3-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "db5a25e00e599bbae88d620fac5552d2642ec606b56edca37fcd6f5593ea3645"
+  sha256 = "e514d81f899d2df4ce6263a4f2937e51f768ad6a82a1fbe563ae7f7152126136"
+  size   = 56247653
+}

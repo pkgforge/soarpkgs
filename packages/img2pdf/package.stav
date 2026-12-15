@@ -1,0 +1,18 @@
+name        = "img2pdf"
+description = "Lossless conversion of raster images to PDF"
+homepage    = ["https://gitlab.mister-muffin.de/josch/img2pdf"]
+license     = "LGPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Graphics, Office]
+repology    = ["img2pdf"]
+
+update github { repo = "pkgforge-dev/img2pdf-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

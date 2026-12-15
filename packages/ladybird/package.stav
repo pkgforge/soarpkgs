@@ -1,0 +1,20 @@
+name        = "ladybird"
+description = "Truly independent web browser"
+homepage    = ["https://ladybird.dev", "https://github.com/pkgforge-dev/ladybird-appimage"]
+license     = "BSD-2-Clause"
+maintainer  = [psadi]
+category    = [Network, WebBrowser]
+repology    = ["ladybird"]
+
+update github { repo = "pkgforge-dev/ladybird-appimage", tag = r"(.+)" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/LadybirdBrowser/ladybird", path = "LICENSE" }

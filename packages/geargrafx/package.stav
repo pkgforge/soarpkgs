@@ -1,0 +1,18 @@
+name        = "geargrafx"
+description = "PC Engine / TurboGrafx-16 / SuperGrafx emulator and debugger"
+homepage    = ["https://github.com/drhelius/Geargrafx"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+repology    = ["geargrafx"]
+
+update github { repo = "pkgforge-dev/Geargrafx-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

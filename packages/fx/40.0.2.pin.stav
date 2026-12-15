@@ -1,0 +1,21 @@
+date = "2026-11-20T15:15:06Z"
+
+artifact x86_64 {
+  url    = "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_linux_amd64"
+  format = binary
+  blake3 = "56ea5f05178418c8e1d3098641527309e14ca066482a2cc181a9effc54982439"
+  sha256 = "1bafc3685d531a2440cdf14d756d7aa396b1ed401eb51dda90148685e4eba9a8"
+  size   = 22334088
+}
+
+artifact aarch64 {
+  url    = "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_linux_arm64"
+  format = binary
+  blake3 = "aad5b3bff2bb6ce7297014fb12b7dfbaab7253fc3c00a4d00df412672bbd4804"
+  sha256 = "fea049506ea3cbe64384d45e53df2ca11b433af05c1b72aa1f846fa4bed4ed0c"
+  size   = 21026733
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/antonmedv/fx/master/LICENSE"
+}

@@ -1,0 +1,18 @@
+name        = "zapzap"
+description = "WhatsApp desktop application written in PyQt6 + PyQt6-WebEngine"
+homepage    = ["https://github.com/rafatosta/zapzap"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Network, InstantMessaging, Chat]
+repology    = ["zapzap"]
+
+update github { repo = "rafatosta/zapzap" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

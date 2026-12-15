@@ -1,0 +1,21 @@
+date = "2025-09-08T20:51:28Z"
+
+artifact x86_64 {
+  url    = "https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_linux_x86_64.tar.gz"
+  format = binary
+  blake3 = "37b3a98876a8de1da64210227f3247a1cc7a653149b7df6a36828d3d5f5502fa"
+  sha256 = "5add851e7062c5e56939abb664705e4d14fa2d06289490aff31d51f153832de7"
+  size   = 1285584
+}
+
+artifact aarch64 {
+  url    = "https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_linux_arm64.tar.gz"
+  format = binary
+  blake3 = "b132c6889e2c0be133a081f2050167b60a040e473c7970f57c09b2a2025630b6"
+  sha256 = "22ea0ad29f6610bf443aa351e600de97e47a9b380ef58316606a84bb8f595216"
+  size   = 1189297
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/muesli/duf/master/LICENSE"
+}

@@ -1,0 +1,19 @@
+name        = "redriver2"
+description = "Reverse-engineered port of the PSX game Driver 2"
+homepage    = ["https://github.com/OpenDriver2/REDRIVER2"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame, ArcadeGame]
+
+update github { repo = "pkgforge-dev/REDRIVER2-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/OpenDriver2/REDRIVER2", path = "LICENSE" }

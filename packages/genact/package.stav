@@ -1,0 +1,20 @@
+name        = "genact"
+description = "A nonsense activity generator"
+homepage    = ["https://github.com/svenstaro/genact"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Amusement]
+repology    = ["genact"]
+
+update github { repo = "svenstaro/genact" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/svenstaro/genact/releases/download/v#{self.version}/genact-#{self.version}-#{a}-unknown-linux-musl"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/svenstaro/genact", path = "LICENSE" }

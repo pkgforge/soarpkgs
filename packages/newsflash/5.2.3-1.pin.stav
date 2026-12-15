@@ -1,0 +1,17 @@
+date = "2026-10-22T17:08:45Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/download/5.2.3-1%402026-10-22_1792688923/Newsflash-5.2.5-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "9b916f0acaf3baf7ce023f4c0a4755171f388cc0e73ca89c373c8f33d8396c41"
+  sha256 = "cc2df8ca3b0be8e3f2252b57e529560633b577b393161420abc19e5e0189c41a"
+  size   = 108918066
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/download/5.2.3-1%402026-10-22_1792688923/Newsflash-5.2.3-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "84a9d8f30a75d82d0cfb0a7c179682ccb4cead4e39ba4550abc8cf6e21bc00eb"
+  sha256 = "2a4b0b8c639ed48eae303a502202d972863d864ef0a1647606475f7ec89a3627"
+  size   = 101024286
+}

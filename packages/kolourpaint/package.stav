@@ -1,0 +1,23 @@
+name        = "kolourpaint"
+description = "Easy-to-use paint program for KDE"
+homepage    = ["https://apps.kde.org/kolourpaint", "https://invent.kde.org/graphics/kolourpaint"]
+license     = "BSD-2-Clause AND LGPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Graphics, RasterGraphics, "2DGraphics"]
+repology    = ["kolourpaint"]
+
+update github { repo = "pkgforge-dev/KolourPaint-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE {
+  repo = "https://invent.kde.org/graphics/kolourpaint"
+  path = "LICENSES/BSD-2-Clause.txt"
+}

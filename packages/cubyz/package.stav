@@ -1,0 +1,18 @@
+name        = "cubyz"
+description = "Voxel sandbox game with large render distance and procedurally generated content"
+homepage    = ["https://github.com/PixelGuys/Cubyz"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, AdventureGame, "3DGraphics"]
+repology    = ["cubyz"]
+
+update github { repo = "pkgforge-dev/Cubyz-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

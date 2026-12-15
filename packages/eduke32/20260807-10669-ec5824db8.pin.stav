@@ -1,0 +1,17 @@
+date = "2026-10-22T17:13:34Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/EDuke32-AppImage/releases/download/20260807-10669-ec5824db8%402026-10-22_1792689211/EDuke32-20260807-10669-ec5824db8-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "64b3d4f964747b13319c65d9541a39a0f7a631181b10ebd80a87f639121a0fb3"
+  sha256 = "6edc724a5d4ee7bdb9290afb81e60b41bb0f12f65058c1e1c5ce39bd9a72f4d6"
+  size   = 31504648
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/EDuke32-AppImage/releases/download/20260807-10669-ec5824db8%402026-10-22_1792689211/EDuke32-20260807-10669-ec5824db8-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "8d03c2720914972da2e1758bbba78b50ead0a191e0966ccfeab33b1d6ce6b389"
+  sha256 = "6831ebc70191153de9cd749975d1d46666463146d507ad446e42d8aa99a82026"
+  size   = 30098662
+}

@@ -1,0 +1,19 @@
+name        = "gpu-t"
+description = "GPU-Z inspired diagnostic tool showing GPU specs, sensors and diagnostics"
+homepage    = ["https://github.com/lseurttyuu/GPU-T"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [System, Monitor]
+
+update github { repo = "lseurttyuu/GPU-T" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*-#{a}.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/lseurttyuu/GPU-T", path = "LICENSE" }

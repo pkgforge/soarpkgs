@@ -1,0 +1,20 @@
+name        = "zen-browser"
+description = "A Firefox-based browser focused on privacy and a calm browsing experience"
+homepage    = ["https://github.com/zen-browser/desktop", "https://zen-browser.app"]
+license     = "MPL-2.0"
+maintainer  = [qaidvoid]
+category    = [Network, WebBrowser]
+repology    = ["zen-browser"]
+
+update github { repo = "pkgforge-dev/Zen-Browser-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/zen-browser/desktop", path = "LICENSE" }

@@ -1,0 +1,23 @@
+name        = "procs"
+description = "A modern replacement for ps written in Rust"
+homepage    = ["https://github.com/dalance/procs"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Monitor, System]
+repology    = ["procs"]
+
+update github { repo = "dalance/procs" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/dalance/procs/releases/download/v#{self.version}/procs-v#{self.version}-#{a}-linux.zip"
+    install {
+      procs = "bin/procs"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/dalance/procs", path = "LICENSE" }

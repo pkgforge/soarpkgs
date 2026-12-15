@@ -1,0 +1,17 @@
+name        = "appmanager"
+description = "macOS-style AppImage installer and management application"
+homepage    = ["https://github.com/kem-a/AppManager"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [System, PackageManager]
+
+update github { repo = "kem-a/AppManager" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*anylinux-#{a}.appimage"
+  }
+}

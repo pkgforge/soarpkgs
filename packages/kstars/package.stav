@@ -1,0 +1,18 @@
+name        = "kstars"
+description = "Desktop planetarium and astronomy suite for KDE"
+homepage    = ["https://apps.kde.org/kstars", "https://invent.kde.org/education/kstars"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Science, Education]
+repology    = ["kstars"]
+
+update github { repo = "pkgforge-dev/KStars-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,18 @@
+name        = "neochat"
+description = "A client for Matrix, the decentralized communication protocol"
+homepage    = ["https://apps.kde.org/neochat", "https://invent.kde.org/network/neochat"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Network, InstantMessaging, Chat]
+repology    = ["neochat"]
+
+update github { repo = "pkgforge-dev/NeoChat-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

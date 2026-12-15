@@ -1,0 +1,20 @@
+name        = "parabolic"
+description = "Download web video and audio"
+homepage    = ["https://github.com/NickvisionApps/Parabolic"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Network, AudioVideo, Video]
+repology    = ["parabolic"]
+
+update github { repo = "pkgforge-dev/Parabolic-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/NickvisionApps/Parabolic", path = "LICENSE" }

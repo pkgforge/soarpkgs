@@ -1,0 +1,20 @@
+name        = "ares-emu"
+description = "Multi-system emulator focused on accuracy and preservation"
+homepage    = ["https://ares-emu.net"]
+license     = "ISC"
+maintainer  = [bmsuseluda, samueru_sama]
+category    = [Emulator, Game]
+repology    = ["ares-emu"]
+
+update github { repo = "pkgforge-dev/ares-emu-appimage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/ares-emulator/ares", path = "LICENSE" }

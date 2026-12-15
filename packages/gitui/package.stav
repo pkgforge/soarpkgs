@@ -1,0 +1,23 @@
+name        = "gitui"
+description = "Blazing fast terminal-ui for git written in Rust"
+homepage    = ["https://github.com/extrawurst/gitui"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, RevisionControl, Development]
+repology    = ["gitui"]
+
+update github { repo = "gitui-org/gitui" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/gitui-org/gitui/releases/download/v#{self.version}/gitui-linux-#{a}.tar.gz"
+    install {
+      gitui = "bin/gitui"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/extrawurst/gitui", path = "LICENSE.md" }

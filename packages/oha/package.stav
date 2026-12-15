@@ -1,0 +1,21 @@
+name        = "oha"
+description = "HTTP load generator, inspired by rakyll/hey with TUI animation"
+homepage    = ["https://github.com/hatoo/oha"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Network, Utility]
+repology    = ["oha"]
+
+update github { repo = "hatoo/oha" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    url        = "https://github.com/hatoo/oha/releases/download/v#{self.version}/oha-linux-#{goarch(a)}"
+    install_as = "bin/oha"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/hatoo/oha", path = "LICENSE" }

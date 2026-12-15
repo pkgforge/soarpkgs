@@ -1,0 +1,35 @@
+name        = "distrobox"
+description = "Use any Linux distribution inside your terminal"
+homepage    = ["https://github.com/89luca89/distrobox"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, System, Utility]
+repology    = ["distrobox"]
+source      = "https://github.com/89luca89/distrobox"
+note        = ["Requires Podman or Docker to run containers"]
+
+update github { repo = "onelf-pkgs/distrobox" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    url        = "https://github.com/onelf-pkgs/distrobox/releases/download/v#{self.version}/distrobox-#{a}.onelf"
+    install_as = "bin/distrobox"
+    links {
+      "bin/distrobox-assemble" = "distrobox"
+      "bin/distrobox-create" = "distrobox"
+      "bin/distrobox-enter" = "distrobox"
+      "bin/distrobox-ephemeral" = "distrobox"
+      "bin/distrobox-export" = "distrobox"
+      "bin/distrobox-generate-entry" = "distrobox"
+      "bin/distrobox-host-exec" = "distrobox"
+      "bin/distrobox-init" = "distrobox"
+      "bin/distrobox-list" = "distrobox"
+      "bin/distrobox-rm" = "distrobox"
+      "bin/distrobox-stop" = "distrobox"
+      "bin/distrobox-upgrade" = "distrobox"
+    }
+  }
+}

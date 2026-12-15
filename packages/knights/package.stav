@@ -1,0 +1,18 @@
+name        = "knights"
+description = "KDE chess board interface with support for the XBoard chess engine protocol"
+homepage    = ["https://apps.kde.org/knights", "https://invent.kde.org/games/knights"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Game]
+repology    = ["knights"]
+
+update github { repo = "pkgforge-dev/Knights-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,17 @@
+date = "2026-12-02T07:38:53Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/gImageReader-AppImage/releases/download/3.4.5-3%402026-12-02_1796197132/gImageReader-3.4.5-3-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "343bde155f2cfd791c1c8ed8fafa71595768f57df8f6fb4b4678f25f3a8fa824"
+  sha256 = "8a75e985d1ad3d95cdeda9dc54b3f61c953d07535cc39805c0bd72b6302b7a7a"
+  size   = 74675633
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/gImageReader-AppImage/releases/download/3.4.5-3%402026-12-02_1796197132/gImageReader-3.4.5-3-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "368a162b53fa40368fb591143d46b21116523361754b9612d0b0debc496304e5"
+  sha256 = "cb6918c4415ef7ce205538703c2dfffdafa11260d89773e3de040bf70f9dbfb8"
+  size   = 74289941
+}

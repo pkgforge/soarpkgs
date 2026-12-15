@@ -1,0 +1,18 @@
+name        = "melonds"
+description = "Nintendo DS emulator focused on accuracy, features and portability"
+homepage    = ["https://melonds.kuribo64.net", "https://github.com/melonDS-emu/melonDS"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+repology    = ["melonds"]
+
+update github { repo = "pkgforge-dev/melonDS-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

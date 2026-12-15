@@ -1,0 +1,18 @@
+name        = "speedcrunch"
+description = "Fast and precise calculator"
+homepage    = ["https://speedcrunch.org"]
+license     = "GPL-2.0-only"
+maintainer  = [samueru_sama]
+category    = [Calculator, Utility]
+repology    = ["speedcrunch"]
+
+update github { repo = "pkgforge-dev/SpeedCrunch-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,21 @@
+date = "2026-10-24T21:12:15Z"
+
+artifact x86_64 {
+  url    = "https://github.com/tealdeer-rs/tealdeer/releases/download/v1.9.1/tealdeer-linux-x86_64-musl"
+  format = binary
+  blake3 = "54bbf0ebd0db3a579d01edf917ec9bf4f2d4eeee5fc831c55ed2b3f995a9c52c"
+  sha256 = "5a9c3f0691b9cf375ee5c99de802885f3d50498cf686a539e2ddda028eb6b4f6"
+  size   = 3658688
+}
+
+artifact aarch64 {
+  url    = "https://github.com/tealdeer-rs/tealdeer/releases/download/v1.9.1/tealdeer-linux-aarch64-musl"
+  format = binary
+  blake3 = "d828a9edce7fb60b952456ad5a48ece3a6656433a01705910a94e8b8c1c092a9"
+  sha256 = "247746dd2d18f0135da79b849bb6b49e45262e2fe4318adfc3082dc6ce3ee968"
+  size   = 3019104
+}
+
+extra LICENSE {
+  url = "https://github.com/dbrgn/tealdeer/releases/download/v1.9.1/LICENSE-APACHE.txt"
+}

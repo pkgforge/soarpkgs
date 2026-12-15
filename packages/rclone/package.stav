@@ -1,0 +1,25 @@
+name        = "rclone"
+description = "Rsync for cloud storage - sync files to and from various cloud providers"
+homepage    = ["https://rclone.org"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, FileTransfer, Network]
+repology    = ["rclone"]
+
+update github { repo = "rclone/rclone" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/rclone/rclone/releases/download/v#{self.version}/rclone-v#{self.version}-linux-#{goarch(a)}.zip"
+    root = "rclone-v#{self.version}-linux-#{goarch(a)}"
+    install {
+      rclone     = "bin/rclone"
+      "rclone.1" = "share/man/man1/rclone.1"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/rclone/rclone", path = "COPYING" }

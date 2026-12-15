@@ -1,0 +1,30 @@
+name        = "duf"
+description = "Disk Usage/Free Utility - a better 'df' alternative"
+homepage    = ["https://github.com/muesli/duf"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Filesystem, Utility]
+repology    = ["duf"]
+
+update github { repo = "muesli/duf" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86_64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/muesli/duf/releases/download/v#{self.version}/duf_#{self.version}_linux_#{upstream_arch(a)}.tar.gz"
+    install {
+      duf     = "bin/duf"
+      "duf.1" = "share/man/man1/duf.1"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/muesli/duf", path = "LICENSE" }

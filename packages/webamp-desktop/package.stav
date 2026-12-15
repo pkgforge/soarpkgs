@@ -1,0 +1,19 @@
+name        = "webamp-desktop"
+description = "Desktop build of the Winamp 2.9 reimplementation Webamp"
+homepage    = ["https://github.com/durasj/webamp-desktop"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Audio, Player, AudioVideo]
+
+update github { repo = "pkgforge-dev/Webamp-Desktop-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/durasj/webamp-desktop", path = "LICENSE" }

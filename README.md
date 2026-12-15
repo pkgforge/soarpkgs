@@ -30,8 +30,8 @@
 
 This repository hosts declarative package definitions for [Soar](https://github.com/pkgforge/soar).
 
-Every package pins its upstream artifact together with that artifact's hash, in
-git. Nothing here is executed: a client resolves a package by parsing alone, so
+Every package is a typed [stav](https://github.com/laft-linux/stav) recipe that
+pins its upstream artifacts together with their hashes, in git. Nothing here is executed: a client resolves a package by parsing alone, so
 the download can be verified against a hash that was reviewed in a commit
 rather than measured after the fact.
 
@@ -40,10 +40,11 @@ rationale.
 
 ```bash
 .
+├── maintainers.stav               --> who looks after packages
 └── packages
     └── <name>
-        ├── pkg.toml              --> identity, metadata, update policy
-        └── <name>-<version>.toml --> pinned URL, hash and size per host
+        ├── package.stav           --> identity, metadata, update policy
+        └── <version>.pin.stav     --> pinned URLs, hashes and measurements
 ```
 
 > [!NOTE]

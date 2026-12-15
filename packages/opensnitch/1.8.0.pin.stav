@@ -1,0 +1,17 @@
+date = "2026-12-02T06:21:47Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/download/1.8.0%402026-12-02_1796192506/OpenSnitch-1.8.0-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "b0f7e91df1b9d9bfd6a645570e15d0616b7c7b3faa7b35654bd69eb0f3c61ba3"
+  sha256 = "4f9c90b797023364eac1b4f5869b77a380e0a7a7371637756ee9fa6e7fa11407"
+  size   = 54064680
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/download/1.8.0%402026-12-02_1796192506/OpenSnitch-1.8.0-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "42efcc2e4d6d7c9352353b7e1c169cccb4b0cf0510d39c6ef7b90cc767ffeca4"
+  sha256 = "3d44351f5d8ddc6f6943c6bb723b6e1d8cdf685d501a726d195d78dc1ef1bc82"
+  size   = 53881190
+}

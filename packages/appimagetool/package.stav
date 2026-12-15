@@ -1,0 +1,19 @@
+name        = "appimagetool"
+description = "Rust implementation of appimagetool for the Anylinux-AppImages project"
+homepage    = ["https://github.com/pkgforge-dev/appimagetool"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+
+update github { repo = "pkgforge-dev/appimagetool" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/pkgforge-dev/appimagetool/releases/download/#{self.version}/appimagetool-#{a}-linux"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/pkgforge-dev/appimagetool", path = "LICENSE" }

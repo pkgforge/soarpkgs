@@ -1,0 +1,17 @@
+date = "2026-10-22T18:25:32Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Abaddon-AppImage/releases/download/0.2.4%402026-10-22_1792693530/abaddon-0.2.4-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "0337eb190540b6b6c38caeb6ae42b1f242f745ca8ece0ae37c328a7d264e95ab"
+  sha256 = "a9ba342ad97e4905f3f062361995c803a2a23cdae6f95d1b136956662d44b3c7"
+  size   = 42443414
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Abaddon-AppImage/releases/download/0.2.4%402026-10-22_1792693530/abaddon-0.2.4-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "2bbfda7213593e98986e90b1f0959b25c179944b9df6bf36f407e21319eb686c"
+  sha256 = "b4aef07c1d77739da580132a8b97572435e8e309655a2f3fd9688d6f4e54cdf9"
+  size   = 41711226
+}

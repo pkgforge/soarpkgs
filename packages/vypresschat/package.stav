@@ -1,0 +1,20 @@
+name        = "vypresschat"
+description = "LAN instant messenger for office and home networks"
+homepage    = [
+  "https://www.vypress.com/chat",
+  "https://github.com/pkgforge-dev/VypressChat-AppImage",
+]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Network, Chat, InstantMessaging]
+
+update github { repo = "pkgforge-dev/VypressChat-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

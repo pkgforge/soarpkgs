@@ -1,0 +1,21 @@
+name        = "gnome-system-monitor"
+description = "View current processes and monitor system state"
+homepage    = [
+  "https://wiki.gnome.org/Apps/SystemMonitor",
+  "https://github.com/pkgforge-dev/Gnome-System-Monitor-AppImage",
+]
+license     = "GPL-2.0-only"
+maintainer  = [samueru_sama]
+category    = [Monitor, System]
+repology    = ["gnome-system-monitor"]
+
+update github { repo = "pkgforge-dev/Gnome-System-Monitor-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

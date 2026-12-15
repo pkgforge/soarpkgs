@@ -1,0 +1,18 @@
+name        = "blender"
+description = "A fully integrated 3D graphics creation suite"
+homepage    = ["https://blender.org", "https://github.com/blender/blender"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = ["3DGraphics", Graphics]
+repology    = ["blender"]
+
+update github { repo = "pkgforge-dev/blender-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

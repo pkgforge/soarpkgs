@@ -1,0 +1,17 @@
+date = "2026-12-02T05:06:21Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/img2pdf-AppImage/releases/download/0.6.3-1%402026-12-02_1796187980/img2pdf-0.6.3-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "e93a4ccf12895764b547764fafaedd94e55d49b8818e07af883430d8124f4351"
+  sha256 = "e51a500e4823bd99ec575e78fa14d9966e33a1e37d2e482b8997333b7b78d746"
+  size   = 40649759
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/img2pdf-AppImage/releases/download/0.6.3-1%402026-12-02_1796187980/img2pdf-0.6.3-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "3ea51fc51685495f1d3641e7ff7d1dcdbe82ddbade86d43ed9093394ef6c2678"
+  sha256 = "2fc52a9ec4d8a4c1391e8553373d35daebba44ee6a967c9918403f101887f02e"
+  size   = 37105787
+}

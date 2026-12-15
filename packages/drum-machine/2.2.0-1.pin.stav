@@ -1,0 +1,17 @@
+date = "2026-12-02T07:36:42Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Drum-Machine-AppImage/releases/download/2.2.0-1%402026-12-02_1796197000/Drum_Machine-2.2.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "575ff90f250a844d949bfb0061b75d205687d3910ceafae2f6a961c36e44ca18"
+  sha256 = "ef75a68f67cff7d55b18b26b6a2939115a400ecaf5dd58b6540f6ed70be67508"
+  size   = 98957766
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Drum-Machine-AppImage/releases/download/2.2.0-1%402026-12-02_1796197000/Drum_Machine-2.2.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "037110bffe4fa0c222bea345f8122e055dad00dd9e7d67e554707794a19bbb70"
+  sha256 = "a2bf1fcdf49a891b39f031e86cfeb7456eb9d62dff7a6d97a006e27dbd03d4c5"
+  size   = 90345983
+}

@@ -1,0 +1,18 @@
+name        = "epsxe"
+description = "PlayStation emulator"
+homepage    = ["https://www.epsxe.com", "https://github.com/pkgforge-dev/ePSXe-AppImage"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [samueru_sama]
+category    = [Emulator, Game]
+repology    = ["epsxe"]
+
+update github { repo = "pkgforge-dev/ePSXe-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

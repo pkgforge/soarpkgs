@@ -1,0 +1,18 @@
+name        = "nblood"
+description = "Source port of Blood based on the EDuke32/Build engine"
+homepage    = ["https://github.com/nukeykt/NBlood"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame]
+repology    = ["nblood"]
+
+update github { repo = "pkgforge-dev/NBlood-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

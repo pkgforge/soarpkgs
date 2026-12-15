@@ -1,0 +1,17 @@
+name        = "irpf2026"
+description = "Brazilian Receita Federal IRPF 2026 personal income tax declaration program"
+homepage    = ["https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/download/pgd/dirpf"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Finance, Office, Utility]
+
+update github { repo = "pkgforge-dev/IRPF2026-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

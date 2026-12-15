@@ -1,0 +1,20 @@
+name        = "perfect-dark"
+description = "Work in progress port of the N64 game Perfect Dark to modern platforms"
+homepage    = ["https://github.com/fgsfdsfgs/perfect_dark"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame, Shooter]
+repology    = ["perfect-dark"]
+
+update github { repo = "pkgforge-dev/Perfect-Dark-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { url = "https://raw.githubusercontent.com/fgsfdsfgs/perfect_dark/port/LICENSE" }

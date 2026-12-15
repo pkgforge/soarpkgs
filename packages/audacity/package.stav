@@ -1,0 +1,18 @@
+name        = "audacity"
+description = "Easy-to-use, multi-track audio editor and recorder"
+homepage    = ["https://www.audacityteam.org", "https://github.com/audacity/audacity"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Audio, AudioVideoEditing, Recorder]
+repology    = ["audacity"]
+
+update github { repo = "pkgforge-dev/Audacity-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

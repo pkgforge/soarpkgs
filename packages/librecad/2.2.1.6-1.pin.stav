@@ -1,0 +1,17 @@
+date = "2026-12-02T07:36:51Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/LibreCAD-AppImage/releases/download/2.2.1.6-1%402026-12-02_1796197010/LibreCAD-2.2.1.6-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "0daf0eabdf084cb7a9b43f78102e98657d2ef9735a60e0303be1264f40a0f3c8"
+  sha256 = "f7fd6dcd186e646c150fa1d8019ebfce28c74470638b47dff360bf4d76a3c622"
+  size   = 83705970
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/LibreCAD-AppImage/releases/download/2.2.1.6-1%402026-12-02_1796197010/LibreCAD-2.2.1.6-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "8c225a0a8aa9357c94f1355ecfbdbad65149a25ac6beb36b4492f6729f89a706"
+  sha256 = "d22c34f1641a2045c95b9ed5afeb80265167dbfbc917b093f85f1dd0341fcd4f"
+  size   = 79560137
+}

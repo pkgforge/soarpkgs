@@ -1,0 +1,21 @@
+date = "2026-11-01T18:28:07Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/contour-AppImage/releases/download/0.7.0.8982-1%402026-11-01_1793557686/Contour-0.7.0.8982-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "7b06fca0941f7f0a375f7ca8cda619287ea0b02a28bf692bad702bd611ad77f8"
+  sha256 = "2e5674d15b8e5447862e01329f40d32e664898da8244dd680ec27e510bd1614c"
+  size   = 50153829
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/contour-AppImage/releases/download/0.7.0.8982-1%402026-11-01_1793557686/Contour-0.7.0.8982-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "f279b0dcaf36a714091cef6f5edc8edd55373ca9efc95c0f6a3712629da91236"
+  sha256 = "7b2d04b31317c830e96d388ca545c2d175a9977f86bea97e17ba09741e5cf823"
+  size   = 50508803
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/contour-terminal/contour/master/LICENSE.txt"
+}

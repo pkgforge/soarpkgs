@@ -1,0 +1,17 @@
+name        = "raptor"
+description = "Source port of the classic vertical shooter Raptor: Call of the Shadows"
+homepage    = ["https://github.com/skynettx/raptor"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ArcadeGame, ActionGame]
+
+update github { repo = "pkgforge-dev/Raptor-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

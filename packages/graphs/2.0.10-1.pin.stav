@@ -1,0 +1,17 @@
+date = "2026-12-02T07:45:25Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Graphs-AppImage/releases/download/2.0.10-1%402026-12-02_1796197523/Graphs-2.0.10-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "d324ca8b51f1ababd52b471f7645d98953fc74f84baf1f252f36b283e2d1a2ec"
+  sha256 = "15dfbce76bbc61197dc43124488a8bbcf5e80390ce94ae43ceb2832ae7eeca30"
+  size   = 86998290
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Graphs-AppImage/releases/download/2.0.10-1%402026-12-02_1796197523/Graphs-2.0.10-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "40079de80e659311977e43815e9529ce8e7ee6cf554e053cac42bae30008e273"
+  sha256 = "8f12048d04d30ad51b57dc248c9565b6ac3be74cff23871bb0944261d15a8185"
+  size   = 82346130
+}

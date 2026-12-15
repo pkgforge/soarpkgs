@@ -1,0 +1,18 @@
+name        = "gnome-web"
+description = "GNOME web browser based on the WebKit rendering engine"
+homepage    = ["https://apps.gnome.org/Epiphany"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Network, WebBrowser]
+repology    = ["epiphany-browser"]
+
+update github { repo = "pkgforge-dev/Gnome-Web-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

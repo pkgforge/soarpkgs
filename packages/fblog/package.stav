@@ -1,0 +1,20 @@
+name        = "fblog"
+description = "Small command-line JSON log viewer"
+homepage    = ["https://github.com/brocode/fblog"]
+license     = "WTFPL"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Utility]
+repology    = ["fblog"]
+
+update github { repo = "brocode/fblog" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/brocode/fblog/releases/download/v#{self.version}/fblog"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/brocode/fblog", path = "LICENSE" }

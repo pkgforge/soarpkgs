@@ -1,0 +1,28 @@
+name        = "starship"
+description = "The minimal, blazing-fast, and infinitely customizable prompt for any shell"
+homepage    = ["https://github.com/starship/starship"]
+license     = "ISC"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Shell]
+repology    = ["starship"]
+
+update github { repo = "starship/starship" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  riscv64 => "riscv64gc"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64, riscv64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/starship/starship/releases/download/v#{self.version}/starship-#{upstream_arch(a)}-unknown-linux-musl.tar.gz"
+    install {
+      starship = "bin/starship"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/starship/starship", path = "LICENSE" }

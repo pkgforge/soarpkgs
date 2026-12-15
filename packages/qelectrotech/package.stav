@@ -1,0 +1,18 @@
+name        = "qelectrotech"
+description = "Electric diagram editor"
+homepage    = ["https://qelectrotech.org", "https://github.com/pkgforge-dev/QElectroTech-AppImage"]
+license     = "GPL-2.0-only"
+maintainer  = [samueru_sama]
+category    = [Electronics, Science]
+repology    = ["qelectrotech"]
+
+update github { repo = "pkgforge-dev/QElectroTech-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,21 @@
+date = "2026-11-07T14:01:30Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/2ship2harkinian-AppImage-Enhanced/releases/download/5.0.1%402026-11-07_1794060089/2SHIP-5.0.1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "dc8dd5eba3a7a2774291d427e65874fd35108390636f14ebc98c4848424c8495"
+  sha256 = "bd6333f5195dbb9eb8c1292700d36301b2e3b62592f5c7ddb7c03e437c4356b7"
+  size   = 33266083
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/2ship2harkinian-AppImage-Enhanced/releases/download/5.0.1%402026-11-07_1794060089/2SHIP-5.0.1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "b1ab593374993e0e619fab133532e7a32b46d84b8596672e9cafabd3895dc389"
+  sha256 = "91a8d46adc40d731e2207987f97b91ed4afec019e972cc8d6185c83e08a250f6"
+  size   = 31772325
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/HarbourMasters/2ship2harkinian/develop/LICENSE"
+}

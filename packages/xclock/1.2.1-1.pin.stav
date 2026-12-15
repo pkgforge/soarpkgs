@@ -1,0 +1,21 @@
+date = "2026-12-02T05:56:33Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/xclock-AppImage/releases/download/1.2.1-1%402026-12-02_1796190992/xclock-1.2.1-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "f033c6351a4a42cb325fa9d3a68ac75ef6238439feeb7d63320fe6482055fded"
+  sha256 = "751283e92520eb0b3406dc3c885778d1bf37261fb7d232b301f8ea8f3383f263"
+  size   = 7586851
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/xclock-AppImage/releases/download/1.2.1-1%402026-12-02_1796190992/xclock-1.2.1-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "f14b2461795f1e88a895d87f33e3b6e85274e4560b8a59ed7c58bfffff1832f3"
+  sha256 = "579c6d098dc84eb2bc854a8f2ec56bb1bf00d0303224e688e31647ad565dc6e9"
+  size   = 7046014
+}
+
+extra LICENSE {
+  url = "https://gitlab.freedesktop.org/xorg/app/xclock/-/raw/master/COPYING"
+}

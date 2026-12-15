@@ -1,0 +1,21 @@
+date = "2026-10-25T05:47:05Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/innoextract-AppImage/releases/download/1.9-17%402026-10-25_1792907224/innoextract-1.9-17-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "5c5ab30c15f4d206328fbf7cd357e2ad40c69aca87776f00da622e12219098d3"
+  sha256 = "1aa07939eef301e43f16863e82c64be0fd41a17cf9cdb5087e3a151035fd6b16"
+  size   = 5743130
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/innoextract-AppImage/releases/download/1.9-17%402026-10-25_1792907224/innoextract-1.9-17-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "41f311d24b8db30489a67fdf9f83738dce0ea7589cd7030e8db11f18058b7ffa"
+  sha256 = "f9e028c58dd3e58faf3f92559ac10ce68886325affbd6dd37fc40657493a513f"
+  size   = 5281834
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/dscharrer/innoextract/master/LICENSE"
+}

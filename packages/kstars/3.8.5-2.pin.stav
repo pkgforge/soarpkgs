@@ -1,0 +1,17 @@
+date = "2026-11-22T18:52:03Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/KStars-AppImage/releases/download/3.8.5-2%402026-11-22_1795373521/KStars-3.8.5-2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "5575566021775a106f3d0df7c9deb6619872a57f2e506e904f7b0143de8b1f33"
+  sha256 = "8bac114fcc6c1ce992ec9e5a8b1b9b5239dc35520cc9e048159fd0f46eede82b"
+  size   = 121369631
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/KStars-AppImage/releases/download/3.8.5-2%402026-11-22_1795373521/KStars-3.8.5-2-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "e65104fb78ee4d6cc3429c7e970646ae5f659c1d22e6f6b4e526bf7abb6fbc89"
+  sha256 = "f41011f23170bd4efd33f63989a3c7e8fd68d92d57a0cf28df28507489619622"
+  size   = 106311424
+}

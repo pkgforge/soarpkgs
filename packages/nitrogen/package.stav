@@ -1,0 +1,18 @@
+name        = "nitrogen"
+description = "Background browser and setter for X11 windows"
+homepage    = ["https://projects.l3ib.org/nitrogen/", "https://github.com/l3ib/nitrogen"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Utility, System]
+repology    = ["nitrogen"]
+
+update github { repo = "pkgforge-dev/Nitrogen-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

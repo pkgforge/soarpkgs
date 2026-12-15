@@ -1,0 +1,23 @@
+name        = "grex"
+description = "Command-line tool for generating regular expressions from test cases"
+homepage    = ["https://github.com/pemistahl/grex"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["grex"]
+
+update github { repo = "pemistahl/grex" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/pemistahl/grex/releases/download/v#{self.version}/grex-v#{self.version}-#{a}-unknown-linux-musl.tar.gz"
+    install {
+      grex = "bin/grex"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/pemistahl/grex", path = "LICENSE" }

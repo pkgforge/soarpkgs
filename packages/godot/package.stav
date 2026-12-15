@@ -1,0 +1,20 @@
+name        = "godot"
+description = "Advanced cross-platform 2D and 3D game engine"
+homepage    = ["https://godotengine.org", "https://github.com/godotengine/godot"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Development, Game]
+repology    = ["godot"]
+
+update github { repo = "pkgforge-dev/Godot-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/godotengine/godot", path = "LICENSE.txt" }

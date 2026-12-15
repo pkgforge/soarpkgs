@@ -1,0 +1,20 @@
+name        = "sound-space-plus"
+description = "Rhythm game"
+homepage    = ["https://github.com/David20122/sound-space-plus"]
+license     = "MIT"
+maintainer  = [samueru_sama]
+category    = [Game, Music]
+repology    = ["sound-space-plus"]
+
+update github { repo = "pkgforge-dev/sound-space-plus-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/David20122/sound-space-plus", path = "LICENSE.txt" }

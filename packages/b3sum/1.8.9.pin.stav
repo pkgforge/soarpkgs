@@ -1,0 +1,17 @@
+date = "2026-12-02T13:09:18Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge/builds/releases/download/b3sum-1.8.9/b3sum-1.8.9-x86_64-linux.tar.gz"
+  format = binary
+  blake3 = "7606845e5772d672951cb5f64342f46ab9ca60e8570c96bcfb23ba943bd625c6"
+  sha256 = "6c56c16827b421bca7bb09a87333b76cb33b286d47bfd785fe88b0a9abaccc6e"
+  size   = 632117
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge/builds/releases/download/b3sum-1.8.9/b3sum-1.8.9-aarch64-linux.tar.gz"
+  format = binary
+  blake3 = "a01a27c8193f76d1744b7594cd6635d1b2b5f43fe0a235d5222a7fd9cc923cf5"
+  sha256 = "b9bfcaf8f06c2bc6cb665ae98688c8f96178c33ca10f907f38f797533d04f72e"
+  size   = 609309
+}

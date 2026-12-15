@@ -1,0 +1,21 @@
+date = "2025-11-14T12:22:19Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pemistahl/grex/releases/download/v1.4.6/grex-v1.4.6-x86_64-unknown-linux-musl.tar.gz"
+  format = binary
+  blake3 = "26153acfbdff31e63f385391a36c78fc0c9f102a369eba2518383825f935c513"
+  sha256 = "8f02f4ebe72d9e3098c646b77f7bc53ec8a8c1fb51ed042db06b739d08e56af8"
+  size   = 1382876
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pemistahl/grex/releases/download/v1.4.6/grex-v1.4.6-aarch64-unknown-linux-musl.tar.gz"
+  format = binary
+  blake3 = "3c4a39b7e03643de00b2a06d95020550a683b0b732be52728dc8ee17040282e2"
+  sha256 = "65ac2010ffc4a02690b091819f2971c0b26081b2ce7cb717a0de3f10409010b9"
+  size   = 1273972
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/pemistahl/grex/main/LICENSE"
+}

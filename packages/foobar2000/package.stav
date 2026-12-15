@@ -1,0 +1,18 @@
+name        = "foobar2000"
+description = "Advanced freeware audio player"
+homepage    = ["https://www.foobar2000.org"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [AudioVideo, Audio, Player]
+repology    = ["foobar2000"]
+
+update github { repo = "pkgforge-dev/foobar2000-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

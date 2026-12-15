@@ -1,0 +1,17 @@
+date = "2026-10-22T17:11:12Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Akhenaten-AppImage/releases/download/ra2606%402026-10-22_1792689070/Akhenaten-ra2606-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "1738c0a8b705163cb7f26bbd854a290dfa435321485ac09cea53eebc0b8a95d6"
+  sha256 = "62e577347b06fcd697ed382d18abee6637fb6295e09fae6783b7da02870ed245"
+  size   = 36077714
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Akhenaten-AppImage/releases/download/ra2606%402026-10-22_1792689070/Akhenaten-ra2606-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "f39ea4336a024470606e5d3bb580d7bc5ad85fdad7ed42571ca7ea92894ead6d"
+  sha256 = "64d53c7023eb7827c6c1034d6e1f3cc0582a9fe90b04aec4e63ea62c49bec1ea"
+  size   = 36632666
+}

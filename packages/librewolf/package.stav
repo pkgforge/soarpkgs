@@ -1,0 +1,21 @@
+name        = "librewolf"
+description = "A custom version of Firefox, focused on privacy, security and freedom"
+homepage    = ["https://librewolf.net", "https://codeberg.org/librewolf"]
+license     = "MPL-2.0"
+maintainer  = [qaidvoid]
+category    = [WebBrowser, Network]
+repology    = ["librewolf"]
+source      = "https://codeberg.org/librewolf/source"
+
+update github { repo = "pkgforge-dev/LibreWolf-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://gitlab.com/librewolf-community/browser/source", path = "LICENSE" }

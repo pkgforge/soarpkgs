@@ -1,0 +1,20 @@
+name        = "localsend"
+description = "Share files to nearby devices"
+homepage    = ["https://localsend.org", "https://github.com/pkgforge-dev/localsend-AppImage"]
+license     = "Apache-2.0"
+maintainer  = [samueru_sama]
+category    = [FileTransfer, Network]
+repology    = ["localsend"]
+
+update github { repo = "pkgforge-dev/localsend-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/localsend/localsend", path = "LICENSE" }

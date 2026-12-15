@@ -1,0 +1,18 @@
+name        = "srb2"
+description = "A 3D Sonic the Hedgehog fan game based off of the Doom Legacy engine"
+homepage    = ["https://www.srb2.org", "https://github.com/STJr/SRB2"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ArcadeGame, ActionGame]
+repology    = ["srb2"]
+
+update github { repo = "pkgforge-dev/SRB2-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

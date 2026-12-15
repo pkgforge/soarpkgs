@@ -1,0 +1,24 @@
+name        = "cpufetch"
+description = "Simple yet fancy CPU architecture fetching tool"
+homepage    = ["https://github.com/Dr-Noob/cpufetch"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [System, Utility]
+repology    = ["cpufetch"]
+
+update github { repo = "Dr-Noob/cpufetch" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86-64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/Dr-Noob/cpufetch/releases/download/v#{self.version}/cpufetch_#{upstream_arch(a)}_linux"
+  }
+}

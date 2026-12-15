@@ -1,0 +1,36 @@
+name        = "clipcat"
+description = "A clipboard manager in Rust"
+homepage    = ["https://github.com/xrelkd/clipcat"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [System, Utility]
+repology    = ["clipcat"]
+
+update github { repo = "xrelkd/clipcat" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}-unknown-linux-musl.tar.gz"
+    install {
+      "bin/clipcat-menu" = "bin/clipcat-menu"
+      "bin/clipcat-notify" = "bin/clipcat-notify"
+      "bin/clipcatctl" = "bin/clipcatctl"
+      "bin/clipcatd" = "bin/clipcatd"
+      "share/bash-completion/completions/clipcat-menu.bash" = "share/bash-completion/completions/clipcat-menu"
+      "share/bash-completion/completions/clipcat-notify.bash" = "share/bash-completion/completions/clipcat-notify"
+      "share/bash-completion/completions/clipcatctl.bash" = "share/bash-completion/completions/clipcatctl"
+      "share/bash-completion/completions/clipcatd.bash" = "share/bash-completion/completions/clipcatd"
+      "share/fish/vendor_completions.d/clipcat-menu.fish" = "share/fish/vendor_completions.d/clipcat-menu.fish"
+      "share/fish/vendor_completions.d/clipcat-notify.fish" = "share/fish/vendor_completions.d/clipcat-notify.fish"
+      "share/fish/vendor_completions.d/clipcatctl.fish" = "share/fish/vendor_completions.d/clipcatctl.fish"
+      "share/fish/vendor_completions.d/clipcatd.fish" = "share/fish/vendor_completions.d/clipcatd.fish"
+      "share/zsh/site-functions/_clipcat-menu" = "share/zsh/site-functions/_clipcat-menu"
+      "share/zsh/site-functions/_clipcat-notify" = "share/zsh/site-functions/_clipcat-notify"
+      "share/zsh/site-functions/_clipcatctl" = "share/zsh/site-functions/_clipcatctl"
+      "share/zsh/site-functions/_clipcatd" = "share/zsh/site-functions/_clipcatd"
+    }
+  }
+}

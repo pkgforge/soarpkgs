@@ -1,0 +1,21 @@
+date = "2026-11-21T09:17:24Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/appimagetool/releases/download/0.7.1/appimagetool-x86_64-linux"
+  format = binary
+  blake3 = "8d2cc7591bfd095e370b837d497a5b5862b491939714d4c5e5d3a6bf5fe55c26"
+  sha256 = "7eccc3c0371ae1b5493c05d551c559b5c8678517bed79e571dd471960a12d941"
+  size   = 5363368
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/appimagetool/releases/download/0.7.1/appimagetool-aarch64-linux"
+  format = binary
+  blake3 = "7a2b0462344ced3a0867dc96df6abebc054d72ad1f35a9c97661ed68ce841a82"
+  sha256 = "a086fc96c142773100bd334ee6b5797b4378b93301855c296f1a806945f435ca"
+  size   = 5012424
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/pkgforge-dev/appimagetool/main/LICENSE"
+}

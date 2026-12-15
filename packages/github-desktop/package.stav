@@ -1,0 +1,20 @@
+name        = "github-desktop"
+description = "Fork of GitHub Desktop with support for various Linux distributions"
+homepage    = ["https://desktop.github.com", "https://github.com/shiftkey/desktop"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Development, Utility]
+repology    = ["github-desktop"]
+
+update github { repo = "pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { url = "https://raw.githubusercontent.com/shiftkey/desktop/linux/LICENSE" }

@@ -1,0 +1,18 @@
+name        = "unleashedrecomp"
+description = "An unofficial PC port of the Xbox 360 version of Sonic Unleashed"
+homepage    = ["https://github.com/hedge-dev/UnleashedRecomp"]
+license     = "GPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [ActionGame, Game]
+repology    = ["unleashedrecomp"]
+
+update github { repo = "pkgforge-dev/UnleashedRecomp-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

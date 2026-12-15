@@ -1,0 +1,23 @@
+name        = "tailspin"
+description = "A log file highlighter"
+homepage    = ["https://github.com/bensadeh/tailspin"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Utility]
+repology    = ["tailspin"]
+
+update github { repo = "bensadeh/tailspin" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/bensadeh/tailspin/releases/download/#{self.version}/tailspin-#{a}-unknown-linux-musl.tar.gz"
+    install {
+      tspin = "bin/tspin"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/bensadeh/tailspin", path = "LICENCE" }

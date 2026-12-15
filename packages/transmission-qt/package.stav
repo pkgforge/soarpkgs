@@ -1,0 +1,18 @@
+name        = "transmission-qt"
+description = "Fast, easy, and free BitTorrent client (Qt interface)"
+homepage    = ["https://transmissionbt.com", "https://github.com/transmission/transmission"]
+license     = "GPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [FileTransfer, Network, P2P]
+repology    = ["transmission"]
+
+update github { repo = "pkgforge-dev/transmission-qt-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

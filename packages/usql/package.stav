@@ -1,0 +1,22 @@
+name        = "usql"
+description = "Universal command-line interface for SQL databases"
+homepage    = ["https://github.com/xo/usql"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Database, Utility]
+repology    = ["usql-cli"]
+
+update github { repo = "xo/usql" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/xo/usql/releases/download/v#{self.version}/usql_static-#{self.version}-linux-#{goarch(a)}.tar.bz2"
+    install {
+      LICENSE     = "LICENSE"
+      usql_static = "bin/usql"
+    }
+  }
+}

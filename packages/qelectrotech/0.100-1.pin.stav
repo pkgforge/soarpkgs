@@ -1,0 +1,17 @@
+date = "2026-12-02T07:38:10Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/QElectroTech-AppImage/releases/download/0.100-1%402026-12-02_1796197089/QElectroTech-0.100-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "322ff7a7f4c10dc10e0069e82cae0fd2428e57c9f736ec74e6f496988d19f25c"
+  sha256 = "99581c53c0a21495221fff830fca43f152e5c2fc35898dea3d5b4a93c57a1879"
+  size   = 56832710
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/QElectroTech-AppImage/releases/download/0.100-1%402026-12-02_1796197089/QElectroTech-0.100-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "da1f48ff610e52f74186ebc9d403d5945e661422f9bd909e20664132fc86a222"
+  sha256 = "c51358e616ed109b871dc62baad5a3895fe44b3934744105eaa984c157158aa0"
+  size   = 57067400
+}

@@ -1,0 +1,18 @@
+name        = "dhewm3"
+description = "Doom 3 GPL source port based on id Tech 4 engine"
+homepage    = ["https://dhewm3.org", "https://github.com/dhewm/dhewm3"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame]
+repology    = ["dhewm3"]
+
+update github { repo = "pkgforge-dev/dhewm3-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,25 @@
+name        = "upx"
+description = "Ultimate packer for executables"
+homepage    = ["https://upx.github.io"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["upx"]
+
+update github { repo = "upx/upx" }
+
+let arches: List<Arch> = [x86_64, aarch64, riscv64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/upx/upx/releases/download/v#{self.version}/upx-#{self.version}-#{goarch(a)}_linux.tar.xz"
+    root = "upx-#{self.version}-#{goarch(a)}_linux"
+    install {
+      COPYING = "COPYING"
+      LICENSE = "LICENSE"
+      upx     = "bin/upx"
+      "upx.1" = "share/man/man1/upx.1"
+    }
+  }
+}

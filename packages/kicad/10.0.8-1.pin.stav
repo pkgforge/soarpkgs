@@ -1,0 +1,17 @@
+date = "2026-12-02T07:46:36Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/KiCad-AppImage/releases/download/10.0.8-1%402026-12-02_1796197594/KiCad-10.0.8-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "0faadc0a44bc057bb2bf64993d008ce98066f060f797b1eb956a901d3c2f09a4"
+  sha256 = "3a478f89c089300d3c93e5549ee5b3ff10f0ff25ea14e537c02243e2b9b583d4"
+  size   = 464812927
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/KiCad-AppImage/releases/download/10.0.8-1%402026-12-02_1796197594/KiCad-10.0.8-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "40c4797fc51aa84e5a9ed490474ccf74aea1b58d02975d522c807c4fdb3a6891"
+  sha256 = "2e0f81573bfa10441af4c2f5d1bab33fa106b8af079c808862b795ee2289a584"
+  size   = 470023338
+}

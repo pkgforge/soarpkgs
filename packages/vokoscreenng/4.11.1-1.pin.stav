@@ -1,0 +1,17 @@
+date = "2026-12-02T07:40:35Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/vokoscreenNG-AppImage/releases/download/4.11.1-1%402026-12-02_1796197233/vokoscreenNG-4.11.1-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "b983956e55ff45f4fc85d92fc130539a164d2fe4bfed987996e201c72fc52e42"
+  sha256 = "d2ae3c0530fef3bb882cf62b7dfa60fa2a592e42a3cd41e8731a3e3a05da544a"
+  size   = 205123998
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/vokoscreenNG-AppImage/releases/download/4.11.1-1%402026-12-02_1796197233/vokoscreenNG-4.11.1-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "1007b74b9e25515c94d72c054c4ccc7d7919adf014539a096f24d853dbd38718"
+  sha256 = "29827d93ce9eebd0b1613ce293cfc88e4d177ab15f602699118bb799192c9039"
+  size   = 196978821
+}

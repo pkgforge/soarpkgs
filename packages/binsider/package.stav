@@ -1,0 +1,24 @@
+name        = "binsider"
+description = "A toolkit to perform analysis on binaries"
+homepage    = ["https://binsider.dev"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["binsider"]
+
+update github { repo = "orhun/binsider" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}-unknown-linux-musl.tar.gz"
+    root  = "binsider-#{self.version}"
+    install {
+      "LICENSE-MIT"    = "LICENSE-MIT"
+      "LICENSE-APACHE" = "LICENSE-APACHE"
+      binsider         = "bin/binsider"
+    }
+  }
+}

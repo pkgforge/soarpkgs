@@ -1,0 +1,17 @@
+date = "2026-12-02T07:41:06Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Flashrom-AppImage/releases/download/1.8.0-2%402026-12-02_1796197265/flashrom-1.8.0-2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "82948fa157219fb729508d7ad109b8cd72ec37567063ec4d3e1e54f734492516"
+  sha256 = "7c49b9c6c1256f0d4b457a033aa768d7f386a67c9256cd9148cb3ad583686460"
+  size   = 6783137
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Flashrom-AppImage/releases/download/1.8.0-2%402026-12-02_1796197265/flashrom-1.8.0-2-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "950d5a81e0ef4097580277441b764b44307093af25bfbe52d60779c338e5a21f"
+  sha256 = "71b200c41d3cf8dfaa057edd0649f7b2d2db251a9cdbdd0006197d272bef5897"
+  size   = 6790988
+}

@@ -1,0 +1,22 @@
+name        = "caddy"
+description = "A powerful, enterprise-ready, and extensible HTTP/2 + HTTP/3 web server with automatic HTTPS"
+homepage    = ["https://caddyserver.com"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [Network, WebDevelopment]
+repology    = ["caddy"]
+
+update github { repo = "caddyserver/caddy" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*linux_#{goarch(a)}.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      caddy   = "bin/caddy"
+    }
+  }
+}

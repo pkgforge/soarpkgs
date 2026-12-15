@@ -1,0 +1,23 @@
+name        = "soar"
+description = "Fast, modern, bloat-free distro-independent package manager"
+homepage    = ["https://soar.qaidvoid.dev"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [PackageManager, System]
+repology    = ["soar"]
+
+update github { repo = "pkgforge/soar" }
+
+let arches: List<Arch> = [x86_64, aarch64, riscv64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/pkgforge/soar/releases/download/v#{self.version}/soar-#{a}-linux.tar.gz"
+    root = "release"
+    install {
+      LICENSE = "LICENSE"
+      soar    = "bin/soar"
+    }
+  }
+}

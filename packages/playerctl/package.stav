@@ -1,0 +1,18 @@
+name        = "playerctl"
+description = "Command-line utility for controlling media players"
+homepage    = ["https://github.com/altdesktop/playerctl"]
+license     = "LGPL-3.0-only"
+maintainer  = [samueru_sama]
+category    = [Audio, Utility]
+repology    = ["playerctl"]
+
+update github { repo = "pkgforge-dev/playerctl-AppImage", tag = r"v?(\d.*)" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

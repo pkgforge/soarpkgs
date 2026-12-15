@@ -1,0 +1,17 @@
+date = "2026-12-02T06:23:08Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/SongRec-AppImage/releases/download/0.8.3-1%402026-12-02_1796192587/SongRec-0.8.3-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "d1e9e4643bd81045c573c13b35b56aec630cb4fe6ee27be76b69f7fb54b54d78"
+  sha256 = "0d52a858c507c38517843a2134f244a22c63fae0a4837b99804febebcda41fa8"
+  size   = 38058091
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/SongRec-AppImage/releases/download/0.8.3-1%402026-12-02_1796192587/SongRec-0.8.3-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "a287e5f6c0eb156b803da7626b873368932dcd4390edc465a99153537bf49e2c"
+  sha256 = "caf53933e486da19511311a548414187d4af22fc340b43dec69c1ed19c544760"
+  size   = 37483792
+}

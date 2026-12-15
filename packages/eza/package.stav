@@ -1,0 +1,22 @@
+name        = "eza"
+description = "A modern replacement for ls"
+homepage    = ["https://eza.rocks"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, FileTools, Utility]
+repology    = ["eza"]
+
+update github { repo = "pkgforge/builds", tag = r"eza-v?(\d.*)" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "eza-#{self.version}-#{a}-linux.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      eza     = "bin/eza"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+name        = "arx-libertatis"
+description = "Cross-platform port of Arx Fatalis, a first-person role-playing game"
+homepage    = ["https://arx-libertatis.org/", "https://github.com/arx/ArxLibertatis"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, RolePlaying]
+repology    = ["arx-libertatis"]
+
+update github { repo = "pkgforge-dev/Arx-Libertatis-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

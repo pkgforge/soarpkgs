@@ -1,0 +1,19 @@
+name        = "phantom-satellite"
+description = "Pale Moon fork supporting older and niche platforms without dropping modern ones"
+homepage    = ["https://github.com/DCFUKSURMOM/Phantom-Satellite"]
+license     = "LicenseRef-Custom"
+maintainer  = [qaidvoid]
+category    = [Network, WebBrowser]
+
+update github { repo = "pkgforge-dev/Phantom-Satellite-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/DCFUKSURMOM/Phantom-Satellite", path = "LICENSE" }

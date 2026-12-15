@@ -1,0 +1,18 @@
+name        = "eyedropper"
+description = "Pick and format colors"
+homepage    = ["https://github.com/FineFindus/eyedropper"]
+license     = "GPL-3.0-only"
+maintainer  = [fiftydinar]
+category    = [Graphics, Utility]
+repology    = ["eyedropper"]
+
+update github { repo = "pkgforge-dev/Eyedropper-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

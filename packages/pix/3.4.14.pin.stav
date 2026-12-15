@@ -1,0 +1,17 @@
+date = "2026-12-02T07:41:31Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Pix-AppImage/releases/download/3.4.14%402026-12-02_1796197290/Pix-3.4.14-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "ab75d63a673cd847e7966bb13ec418737687ddb34c4703eb52028945f7402694"
+  sha256 = "d9ec3450d33b4ca3a9dd61129135d0cba4c0c32b3a7a583188c8458f4a2bc84c"
+  size   = 82525387
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Pix-AppImage/releases/download/3.4.14%402026-12-02_1796197290/Pix-3.4.14-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "ff876920652d3618797f6a79948d9b06d8b795e7debe1123cdce88d5f65eed7e"
+  sha256 = "e89168df66d0f5f412f00248141becfa8d09a6a4f98bbc89bc89e4cd27d5df12"
+  size   = 77926987
+}

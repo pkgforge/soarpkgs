@@ -1,0 +1,18 @@
+name        = "warpinator"
+description = "Share files across the LAN"
+homepage    = ["https://xapp-project.org", "https://github.com/linuxmint/warpinator"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Network, Utility]
+repology    = ["warpinator"]
+
+update github { repo = "pkgforge-dev/Warpinator-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

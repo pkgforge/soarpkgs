@@ -1,0 +1,29 @@
+name        = "sequin"
+description = "Human-readable ANSI sequences"
+homepage    = ["https://github.com/charmbracelet/sequin"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["sequin"]
+
+update github { repo = "charmbracelet/sequin" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86_64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/charmbracelet/sequin/releases/download/v#{self.version}/sequin_#{self.version}_Linux_#{upstream_arch(a)}.tar.gz"
+    root = "sequin_#{self.version}_Linux_#{upstream_arch(a)}"
+    install {
+      LICENSE = "LICENSE"
+      sequin  = "bin/sequin"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+date = "2026-11-01T16:25:12Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/download/4.0%402026-11-01_1793550310/DREAMM-4.0-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "5bbc91f21ccfbe110cae6f0c9e2c92e5fa8206aa60e83fbd288836b1272bc9c7"
+  sha256 = "80256e0d5083444bf0e643780a1a5d3de1f3da2b5a29b9d3e91cead22f818577"
+  size   = 46197539
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/download/4.0%402026-11-01_1793550310/DREAMM-4.0-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "3cd251d028e016d385e97c944810cef580783614f641e2aa058abde2a86c759b"
+  sha256 = "1717882b0c0de57d8781fd1710eb49978951e808b8a43129a8c56bca36e7253a"
+  size   = 45086222
+}

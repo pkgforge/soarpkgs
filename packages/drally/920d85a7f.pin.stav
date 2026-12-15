@@ -1,0 +1,21 @@
+date = "2026-10-24T06:35:43Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/dRally-AppImage/releases/download/920d85a7f%402026-10-24_1792823741/dRally-920d85a7f-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "2a71bb5411d485bf44744e7c211006b9fb5fdec36284af62392b7434f394287a"
+  sha256 = "fbf9b6450a172384605302bae281ef0eeb318365d67b510758acf8ba2066a7b2"
+  size   = 19100505
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/dRally-AppImage/releases/download/920d85a7f%402026-10-24_1792823741/dRally-920d85a7f-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "c480888278c1f39870fc39a9db31c8870d22aca13d175e21fa3db48c088ae60a"
+  sha256 = "31ff862fbb8bd269393dd55a1b77849bc3677677037af23974094fcc269aaafd"
+  size   = 18178690
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/urxp/dRally/master/LICENSE"
+}

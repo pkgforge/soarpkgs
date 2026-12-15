@@ -1,0 +1,23 @@
+name        = "zellij"
+description = "A terminal workspace with batteries included"
+homepage    = ["https://zellij.dev"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, TerminalEmulator, System]
+repology    = ["zellij"]
+
+update github { repo = "zellij-org/zellij" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/zellij-org/zellij/releases/download/v#{self.version}/zellij-#{a}-unknown-linux-musl.tar.gz"
+    install {
+      zellij = "bin/zellij"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/zellij-org/zellij", path = "LICENSE.md" }

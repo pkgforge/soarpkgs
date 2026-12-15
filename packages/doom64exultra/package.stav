@@ -1,0 +1,17 @@
+name        = "doom64exultra"
+description = "Fork of Doom64EX+ source port of Doom 64 with new features and fixes"
+homepage    = ["https://github.com/StevenSYS/DOOM64EXUltra"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame]
+
+update github { repo = "pkgforge-dev/DOOM64EXUltra-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

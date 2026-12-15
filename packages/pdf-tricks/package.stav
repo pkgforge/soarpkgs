@@ -1,0 +1,17 @@
+name        = "pdf-tricks"
+description = "Simple app for small manipulations in PDF files (split, merge, compress)"
+homepage    = ["https://github.com/muriloventuroso/pdftricks"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Office, Utility]
+
+update github { repo = "pkgforge-dev/PDF-Tricks-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

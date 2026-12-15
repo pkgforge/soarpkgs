@@ -1,0 +1,17 @@
+date = "2024-06-20T19:40:02Z"
+
+artifact x86_64 {
+  url    = "https://github.com/orhun/halp/releases/download/v0.2.0/halp-0.2.0-x86_64-unknown-linux-musl.tar.gz"
+  format = binary
+  blake3 = "50e6d364d149246dc7584ec9be9a3962a2d6da76c6ffcb76004a3a5c91b2969f"
+  sha256 = "b252400f8c94204cc2de7180a0f984bd2fcfdbdd2889f62a663d81fc0c1bd8b0"
+  size   = 2176942
+}
+
+artifact aarch64 {
+  url    = "https://github.com/orhun/halp/releases/download/v0.2.0/halp-0.2.0-aarch64-unknown-linux-musl.tar.gz"
+  format = binary
+  blake3 = "906ea864f36c32c9cbfbb95607f48db484f866656211d35f137f402f3a0f57cd"
+  sha256 = "c15b4671a394030ea2939e39bd82c053e0863d8ed93c90f5c06238835be46938"
+  size   = 2045339
+}

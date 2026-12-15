@@ -1,0 +1,17 @@
+date = "2026-11-22T18:40:41Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/PrimeHack-AppImage/releases/download/1.0.9%402026-11-22_1795372839/PrimeHack-1.0.9-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "ed6e6a642208a5929c241380cf6d827c3dc542e7db8c08cf572fc91048f73eaf"
+  sha256 = "e14259fe1374f9227afc3bde8e78a09cdc318bc18f71388c83eb9d48704603f6"
+  size   = 67072742
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/PrimeHack-AppImage/releases/download/1.0.9%402026-11-22_1795372839/PrimeHack-1.0.9-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "afd3eefd3dc812219bce29d0bfa4e5f7512d67c88bd8ba5cef0cda2d1bdc83b1"
+  sha256 = "e597be3d28f823ab09249190d77ed2f30c259721936f9eab9c86dd961a3f1406"
+  size   = 65828980
+}

@@ -1,0 +1,21 @@
+name        = "donkeykong64recomp"
+description = "Static recompilation of the Nintendo 64 game Donkey Kong 64"
+homepage    = [
+  "https://github.com/Rainchus/Donkey-Kong-64-Recompiled",
+  "https://github.com/pkgforge-dev/DonkeyKong64Recomp-AppImage",
+]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, AdventureGame]
+note        = ["Needs an original Donkey Kong 64 ROM, which is not shipped"]
+
+update github { repo = "pkgforge-dev/DonkeyKong64Recomp-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

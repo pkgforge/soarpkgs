@@ -1,0 +1,17 @@
+date = "2026-11-01T18:28:19Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Galculator-AppImage/releases/download/v2.1.4%402026-11-01_1793557698/Galculator-v2.1.4-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "1072a455f28ba306f9961a582815e706cc98e83b74cee35e9eb27606665b0a05"
+  sha256 = "0363f8b0aee52156de7c2e1a029940c70f3ea907096a62b8f855435562066c63"
+  size   = 17426033
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Galculator-AppImage/releases/download/v2.1.4%402026-11-01_1793557698/Galculator-v2.1.4-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "b4f3cb791bf5b5b1dfee8f8771efb48310281ddaf6d0364191d9dd03c3d22ea7"
+  sha256 = "ee197efac62dd1f56fcb12b6522bb45c7d76a4dfb055a0765682816bf9d5baa2"
+  size   = 16822055
+}

@@ -1,0 +1,18 @@
+name        = "zod-engine"
+description = "Open source remake of the 1996 strategy game Z"
+homepage    = ["https://github.com/ericlemanissier/zod-engine"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, StrategyGame]
+repology    = ["zod-engine"]
+
+update github { repo = "pkgforge-dev/Zod-Engine-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

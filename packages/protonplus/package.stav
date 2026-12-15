@@ -1,0 +1,21 @@
+name        = "protonplus"
+description = "Manager for Wine, Proton, DXVK and VKD3D compatibility tools"
+homepage    = ["https://protonplus.vysp3r.com", "https://github.com/Vysp3r/ProtonPlus"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Utility, Game]
+repology    = ["protonplus"]
+note        = [
+  "Requires a supported game launcher such as Steam, Lutris, Heroic, Bottles or Faugus",
+]
+
+update github { repo = "Vysp3r/ProtonPlus" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*anylinux-#{a}.appimage"
+  }
+}

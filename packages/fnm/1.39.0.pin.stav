@@ -1,0 +1,17 @@
+date = "2026-03-06T15:23:47Z"
+
+artifact x86_64 {
+  url    = "https://github.com/Schniz/fnm/releases/download/v1.39.0/fnm-linux.zip"
+  format = binary
+  blake3 = "6af1ce1842c386ccb78f8d7ca738f84beb9544e9ddca6b875add55524a7a1107"
+  sha256 = "7807664f39d39fc518da1c35ba0181e4b3267603c4b1dedeb4b5fc6ae440a224"
+  size   = 3360953
+}
+
+artifact aarch64 {
+  url    = "https://github.com/Schniz/fnm/releases/download/v1.39.0/fnm-arm64.zip"
+  format = binary
+  blake3 = "71339ab5205a699f802dc06c8557c66249a362293fdb8992bab595c2ebcf6eb1"
+  sha256 = "4eaff58b2c5bf30d0934027572dd0b5bbb60d2a1af309230b53662d4b1d45599"
+  size   = 3685524
+}

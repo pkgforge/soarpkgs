@@ -1,0 +1,18 @@
+name        = "freedink"
+description = "Free reimplementation of the Dink Smallwood adventure game"
+homepage    = ["https://www.gnu.org/software/freedink"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, AdventureGame, RolePlaying]
+repology    = ["freedink"]
+
+update github { repo = "pkgforge-dev/GNU-FreeDink-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

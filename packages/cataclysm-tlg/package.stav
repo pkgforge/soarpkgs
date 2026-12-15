@@ -1,0 +1,17 @@
+name        = "cataclysm-tlg"
+description = "Post-apocalyptic survival roguelike, fork of Cataclysm: Dark Days Ahead"
+homepage    = ["https://github.com/Cataclysm-TLG/Cataclysm-TLG"]
+license     = "CC-BY-SA-3.0"
+maintainer  = [qaidvoid]
+category    = [Game, RolePlaying]
+
+update github { repo = "pkgforge-dev/Cataclysm-TLG-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,18 @@
+name        = "flycast"
+description = "Multi-platform Sega Dreamcast, Naomi, and Atomiswave emulator"
+homepage    = ["https://github.com/flyinghead/flycast"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+repology    = ["flycast"]
+
+update github { repo = "pkgforge-dev/Flycast-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

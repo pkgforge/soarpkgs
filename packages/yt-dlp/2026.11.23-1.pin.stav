@@ -1,0 +1,21 @@
+date = "2026-12-02T07:38:43Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/download/2026.11.23-1%402026-12-02_1796197122/yt-dlp-2026.11.23-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "a0ae3960c6058db87698fad0bf4b620e4dc7411ac66dfb27a31e807a8870068d"
+  sha256 = "d7e4a8cc9acbd38a40e95382ddd2feea74270c89a29cc98baec75fa010ac4790"
+  size   = 21157787
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/download/2026.11.23-1%402026-12-02_1796197122/yt-dlp-2026.11.23-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "99539696b52c2e0c8e569da9df0122ebbc156ac7ebf1927eb174d3c28b3e72ae"
+  sha256 = "23f6b49756348cebecb6de0c5da6ea5482a54756b4a111d62b2bdb6518324f9b"
+  size   = 20872064
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/yt-dlp/yt-dlp/refs/heads/master/LICENSE"
+}

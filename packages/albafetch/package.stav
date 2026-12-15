@@ -1,0 +1,29 @@
+name        = "albafetch"
+description = "Faster neofetch alternative, written in C"
+homepage    = ["https://github.com/alba4k/albafetch"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, System, Utility]
+repology    = ["albafetch"]
+
+update github { repo = "alba4k/albafetch" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x64"
+  aarch64 => "aarch64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "albafetch-linux-#{upstream_arch(a)}-static.zip"
+    install {
+      albafetch = "bin/albafetch"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/alba4k/albafetch", path = "LICENSE" }

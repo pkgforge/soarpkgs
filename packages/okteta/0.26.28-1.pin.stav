@@ -1,0 +1,17 @@
+date = "2026-12-02T07:41:59Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Okteta-AppImage/releases/download/0.26.28-1%402026-12-02_1796197317/Okteta-0.26.28-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "fc577a0deb64c448d1340b44367ca3b1a247867ecbb2ff864a5b22dd04039bd6"
+  sha256 = "473321a1eefb67c979be9a1c23fe73f7bf60821fd0d0547a9884fdfd3eae63c4"
+  size   = 56279899
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Okteta-AppImage/releases/download/0.26.28-1%402026-12-02_1796197317/Okteta-0.26.28-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "84d3c9b463146cbc7fec79076d7b26ad7d1a4140d4586646a16a0f8a4e5f1af5"
+  sha256 = "53dc48032921674ab210ca6d5ac3112f6eceda9c409105bca3ace70ec5496c2c"
+  size   = 57078008
+}

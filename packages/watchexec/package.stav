@@ -1,0 +1,27 @@
+name        = "watchexec"
+description = "Executes commands in response to file modifications"
+homepage    = ["https://watchexec.github.io"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["watchexec"]
+
+update github { repo = "watchexec/watchexec" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/watchexec/watchexec/releases/download/v#{self.version}/watchexec-#{self.version}-#{a}-unknown-linux-musl.tar.xz"
+    root = "watchexec-#{self.version}-#{a}-unknown-linux-musl"
+    install {
+      LICENSE            = "LICENSE"
+      watchexec          = "bin/watchexec"
+      "completions/bash" = "share/bash-completion/completions/watchexec"
+      "completions/fish" = "share/fish/vendor_completions.d/watchexec.fish"
+      "watchexec.1"      = "share/man/man1/watchexec.1"
+      "completions/zsh"  = "share/zsh/site-functions/_watchexec"
+    }
+  }
+}

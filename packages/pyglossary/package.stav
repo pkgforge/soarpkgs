@@ -1,0 +1,18 @@
+name        = "pyglossary"
+description = "Tool for converting dictionary files and glossaries between various formats"
+homepage    = ["https://github.com/ilius/pyglossary"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Utility, Education, Office]
+repology    = ["pyglossary"]
+
+update github { repo = "pkgforge-dev/PyGlossary-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

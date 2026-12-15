@@ -1,0 +1,18 @@
+name        = "prismlauncher"
+description = "A custom Minecraft launcher to easily manage multiple Minecraft installations"
+homepage    = ["https://prismlauncher.org", "https://github.com/PrismLauncher/PrismLauncher"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, Utility]
+repology    = ["prismlauncher"]
+
+update github { repo = "pkgforge-dev/PrismLauncher-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -65,8 +65,8 @@ jobs:
           | Command | Description |
           |---------|-------------|
           | `/help` | Show this help message |
-          | `/validate` | Validate the package tree |
-          | `/check` | Check upstream versions |
+          | `/validate` | Check the package tree |
+          | `/check` | Pin the current upstream release of the packages this PR touches |
           | `/approve` | Approve and merge (maintainers only) |
 
           <sub>Commands are only available to repository collaborators.</sub>
@@ -92,17 +92,17 @@ jobs:
 
           gh pr comment "$PR_NUM" \
             --repo ${{ github.repository }} \
-            --body "🔍 **Validating package tree...**"
+            --body "🔍 **Checking package tree...**"
 
           gh pr checkout "$PR_NUM"
 
-          curl -fsSL "https://github.com/pkgforge/sbuilder/releases/download/nightly/sbuild-x86_64-linux" \
-            -o /tmp/sbuild && chmod +x /tmp/sbuild
+          curl -fsSL "https://github.com/pkgforge/soar/releases/download/nightly/soar-x86_64-linux" \
+            -o /tmp/soar && chmod +x /tmp/soar
 
-          # The validator checks the whole tree at once; it needs no network
-          # and one package can invalidate another, so there is no subset to
+          # The check covers the whole tree at once; it needs no network and
+          # one package can invalidate another, so there is no subset to
           # usefully check.
-          if /tmp/sbuild validate > /tmp/validate.txt 2>&1; then
+          if /tmp/soar recipe check > /tmp/validate.txt 2>&1; then
             EMOJI="✅"; STATUS="Validation Passed"
           else
             EMOJI="❌"; STATUS="Validation Failed"
@@ -139,46 +139,40 @@ jobs:
           # Checkout PR branch
           gh pr checkout "$PR_NUM"
 
-          # Download sbuild
-          curl -fsSL "https://github.com/pkgforge/sbuilder/releases/download/nightly/sbuild-x86_64-linux" \
-            -o /tmp/sbuild && chmod +x /tmp/sbuild || {
+          curl -fsSL "https://github.com/pkgforge/soar/releases/download/nightly/soar-x86_64-linux" \
+            -o /tmp/soar && chmod +x /tmp/soar || {
             gh pr comment "$PR_NUM" \
               --repo ${{ github.repository }} \
-              --body "⚠️ Failed to download sbuild"
+              --body "⚠️ Failed to download soar"
             exit 1
           }
 
-          # Run version check
-          /tmp/sbuild resolve . \
-            --recipes ./binaries ./packages \
-            --output /tmp/updates.json \
-            --parallel 5 \
-            --timeout 30 || true
-
-          if [ ! -f /tmp/updates.json ] || [ "$(jq 'length' /tmp/updates.json)" = "0" ]; then
+          pkgs=$(gh api "repos/${{ github.repository }}/pulls/${PR_NUM}/files" \
+                   --paginate --jq '.[] | select(.status != "removed") | .filename' \
+                 | { grep '^packages/' || true; } \
+                 | cut -d/ -f2 | sort -u \
+                 | while read -r pkg; do
+                     [ -f "packages/$pkg/package.stav" ] && echo "$pkg"
+                   done | tr '\n' ' ')
+          if [ -z "$pkgs" ]; then
             gh pr comment "$PR_NUM" \
               --repo ${{ github.repository }} \
-              --body "✅ **Version check complete** - All packages are up to date!"
+              --body "✅ **Version check complete**: this PR touches no package."
             exit 0
           fi
 
-          # Format results
-          RESULTS="| Package | Current | Upstream |
-          |---------|---------|----------|"
-
-          while read -r line; do
-            pkg=$(echo "$line" | jq -r '.pkg')
-            current=$(echo "$line" | jq -r '.current_version')
-            upstream=$(echo "$line" | jq -r '.upstream_version')
-            RESULTS="${RESULTS}
-          | \`${pkg}\` | ${current} | **${upstream}** |"
-          done < <(jq -c '.[]' /tmp/updates.json)
+          # Pins only in the runner's checkout, to show what an update
+          # would bring; nothing is pushed.
+          GITHUB_TOKEN="${GH_TOKEN}" /tmp/soar recipe resolve --jobs 4 $pkgs > /tmp/resolve.txt 2>&1 || true
+          OUTPUT=$(head -40 /tmp/resolve.txt)
 
           gh pr comment "$PR_NUM" \
             --repo ${{ github.repository }} \
             --body "## 📦 Version Check Results
 
-          ${RESULTS}
+          \`\`\`
+          ${OUTPUT}
+          \`\`\`
 
           <sub>Triggered by @${{ github.event.comment.user.login }}</sub>"
 
@@ -214,8 +208,7 @@ jobs:
       - name: Handle unknown command
         if: |
           steps.parse.outputs.command != 'help' &&
-          steps.parse.outputs.command != 'build' &&
-          steps.parse.outputs.command != 'lint' &&
+          steps.parse.outputs.command != 'validate' &&
           steps.parse.outputs.command != 'check' &&
           steps.parse.outputs.command != 'approve'
         env:

@@ -1,0 +1,18 @@
+name        = "rigs-of-rods"
+description = "Open-source soft-body physics vehicle simulator"
+homepage    = ["https://www.rigsofrods.org", "https://github.com/RigsOfRods/rigs-of-rods"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, Simulation]
+repology    = ["rigsofrods"]
+
+update github { repo = "pkgforge-dev/Rigs-of-Rods-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

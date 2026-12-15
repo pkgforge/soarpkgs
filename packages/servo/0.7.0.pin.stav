@@ -1,0 +1,13 @@
+date = "2026-11-01T18:19:58Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/servo-AppImage/releases/download/v0.7.0%402026-11-01_1793557196/Servo-v0.7.0-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "e13127628d1256ed5cc4884256a6a2381e88285dc3b3d43b39d34a498fe9fc12"
+  sha256 = "a87de687a6cfaf572ffe2bc3060e90fe65ff068930836bf55d24924d9e060d75"
+  size   = 102540509
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/servo/servo/refs/heads/main/LICENSE"
+}

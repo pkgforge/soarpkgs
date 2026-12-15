@@ -1,0 +1,22 @@
+name        = "b3sum"
+description = "Command line utility for calculating BLAKE3 hashes"
+homepage    = ["https://github.com/BLAKE3-team/BLAKE3"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Utility]
+repology    = ["blake3"]
+
+update github { repo = "pkgforge/builds", tag = r"b3sum-v?(\d.*)" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "b3sum-#{self.version}-#{a}-linux.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      b3sum   = "bin/b3sum"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+name        = "zelda64recomp"
+description = "Static recompilation of The Legend of Zelda: Majora's Mask to run natively on PC"
+homepage    = ["https://github.com/Zelda64Recomp/Zelda64Recomp"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, AdventureGame, ActionGame]
+repology    = ["zelda64recomp"]
+
+update github { repo = "pkgforge-dev/Zelda64Recomp-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

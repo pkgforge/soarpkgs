@@ -1,0 +1,21 @@
+date = "2026-11-01T18:32:06Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Collision-AppImage/releases/download/3.14.1-1%402026-11-01_1793557925/Collision-3.14.1-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "820cc3dcbe4f9faf9d700aca5f2eb027e46233a8131ac1f96f1eefc4af3138de"
+  sha256 = "5933ff1fb9f0a02594a16190bcc3c239405620f02c0009da1d9875a212365553"
+  size   = 25620815
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Collision-AppImage/releases/download/3.14.1-1%402026-11-01_1793557925/Collision-3.14.1-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "0b0e0b5bb8fff6d11cd041bfa1095d587f8a7a1f07c192d1d5b7f241532a42ce"
+  sha256 = "a2b6fe0d2d7b64022ee2844d94ba8b03ecd0f4c8f54d34b6f53d04ccd294cf9d"
+  size   = 25416652
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/GeopJr/Collision/refs/heads/main/LICENSE"
+}

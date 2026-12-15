@@ -1,0 +1,18 @@
+name        = "cursor"
+description = "The AI-first code editor"
+homepage    = ["https://www.cursor.com", "https://github.com/pkgforge-dev/Cursor-AppImage-enhanced"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [samueru_sama]
+category    = [Development, IDE, TextEditor]
+repology    = ["cursor"]
+
+update github { repo = "pkgforge-dev/Cursor-AppImage-enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,21 @@
+name        = "identity"
+description = "Compare images and videos"
+homepage    = [
+  "https://gitlab.gnome.org/YaLTeR/identity",
+  "https://github.com/pkgforge-dev/Identity-AppImage",
+]
+license     = "GPL-3.0-only"
+maintainer  = [fiftydinar]
+category    = [Graphics, Utility]
+repology    = ["identity"]
+
+update github { repo = "pkgforge-dev/Identity-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

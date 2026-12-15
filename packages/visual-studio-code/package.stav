@@ -1,0 +1,17 @@
+name        = "visual-studio-code"
+description = "Code editor with debugging, Git control and extensions by Microsoft"
+homepage    = ["https://code.visualstudio.com", "https://github.com/microsoft/vscode"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Development, IDE, TextEditor]
+
+update github { repo = "pkgforge-dev/Visual-Studio-Code-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,18 @@
+name        = "supertuxkart"
+description = "Kart racing game featuring Tux and his friends"
+homepage    = ["https://supertuxkart.net", "https://github.com/supertuxkart/stk-code"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, SportsGame]
+repology    = ["supertuxkart"]
+
+update github { repo = "pkgforge-dev/SuperTuxKart-AppImage-Enhanced" }
+
+let arches: List<Arch> = [aarch64, x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}.appimage"
+  }
+}

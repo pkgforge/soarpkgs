@@ -1,0 +1,20 @@
+name        = "openxray"
+description = "Improved version of the X-Ray Engine from the S.T.A.L.K.E.R. game series"
+homepage    = ["https://github.com/OpenXRay/xray-16"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame]
+repology    = ["openxray"]
+
+update github { repo = "pkgforge-dev/OpenXRay-AppImage", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/OpenXRay/xray-16", path = "License.txt" }

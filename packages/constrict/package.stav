@@ -1,0 +1,18 @@
+name        = "constrict"
+description = "Compress videos to target sizes"
+homepage    = ["https://gitlab.gnome.org/World/Constrict"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Video, AudioVideo, Utility]
+repology    = ["constrict"]
+
+update github { repo = "pkgforge-dev/Constrict-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

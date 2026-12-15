@@ -1,0 +1,21 @@
+name        = "commander-genius"
+description = "Modern interpreter for the Commander Keen games"
+homepage    = [
+  "https://clonekeenplus.sourceforge.io/",
+  "https://gitlab.com/Dringgstein/Commander-Genius",
+]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, AdventureGame, ArcadeGame]
+repology    = ["commandergenius"]
+
+update github { repo = "pkgforge-dev/Commander-Genius-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

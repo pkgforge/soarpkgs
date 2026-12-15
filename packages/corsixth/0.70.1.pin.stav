@@ -1,0 +1,21 @@
+date = "2026-11-01T18:26:18Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/CorsixTH-AppImage-Enhanced/releases/download/v0.70.1%402026-11-01_1793557577/CorsixTH-v0.70.1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "e26ce5502430bf91b6977788fe045b883575b07e41a22d8b03fa8bec276e2ea0"
+  sha256 = "8b798fff9504e16bd2d8ae956711e24281a8573eb4c46da50d589b238cad9268"
+  size   = 60129844
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/CorsixTH-AppImage-Enhanced/releases/download/v0.70.1%402026-11-01_1793557577/CorsixTH-v0.70.1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "1b21cd6b4d41c975d013eae8894ecc1fb6a7e6e7e51ecec73d2aaa18c14d4456"
+  sha256 = "37a1d12236478ff3bbed6456ddc1c927d402f8cd9007728a862d084f7ce04682"
+  size   = 58870278
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/CorsixTH/CorsixTH/master/LICENSE.txt"
+}

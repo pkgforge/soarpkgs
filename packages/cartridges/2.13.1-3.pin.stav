@@ -1,0 +1,17 @@
+date = "2026-12-02T07:45:32Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Cartridges-AppImage/releases/download/2.13.1-3%402026-12-02_1796197531/Cartridges-2.13.1-3-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "874937de2289cf63e4ab4589e143cdaa43cc7906f66433628ecb67483113ffab"
+  sha256 = "2b4f5b3d3e2e8fe58d81edc1c64609f2c263ba74fbe8b247c7a210838dc19b7f"
+  size   = 43900028
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Cartridges-AppImage/releases/download/2.13.1-3%402026-12-02_1796197531/Cartridges-2.13.1-3-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "9ca36c16b4e5c795dd4d32d6292b69a072a6bad4d1c103e7bb80979324908a82"
+  sha256 = "495d27150a9790c52357100c72e0060842f0f82fadf8db10e8dbb26d5be63306"
+  size   = 43807929
+}

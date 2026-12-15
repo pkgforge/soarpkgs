@@ -1,0 +1,21 @@
+date = "2026-11-01T18:16:53Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/download/fde04b571%402026-11-01_1793557011/Need_For_Speed_II_SE-fde04b571-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "ff7bedc323f61244ed6249045c17917b8ea8e39241f74149e8c56ca2fc98fcbe"
+  sha256 = "4307452797ea8118fc52a7123affcdc46b6fbe88ab775c0f30e6930fc380a269"
+  size   = 20127210
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/download/fde04b571%402026-11-01_1793557011/Need_For_Speed_II_SE-fde04b571-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "36603b614b007c31beb11561d8ceb63d74a50d1080ab61fe7f4e3267bfd0d004"
+  sha256 = "887c35916c8cb4942cd285709c2dedd5f1d1776f8371673a9e3fda38194e5712"
+  size   = 19336823
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/Link4Electronics/NFSIISE/master/LICENSE"
+}

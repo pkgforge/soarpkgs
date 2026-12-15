@@ -1,0 +1,19 @@
+name        = "xash3d-fwgs"
+description = "Game engine compatible with the Half-Life (GoldSrc) engine"
+homepage    = ["https://github.com/FWGS/xash3d-fwgs"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, Shooter]
+repology    = ["xash3d-fwgs"]
+note        = ["Needs the original Half-Life game data to run"]
+
+update github { repo = "pkgforge-dev/Xash3D-FWGS-AppImage-Enhanced", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

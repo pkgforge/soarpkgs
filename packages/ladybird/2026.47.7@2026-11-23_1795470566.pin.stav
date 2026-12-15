@@ -1,0 +1,13 @@
+date = "2026-11-23T21:49:27Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/ladybird-appimage/releases/download/2026.47.7%402026-11-23_1795470566/Ladybird-2026.47.7-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "8de046741ee71bc711df5674ccc6a09ebf0221155da29ad461fd6517fd1bc026"
+  sha256 = "7cc0d4c52f9f3853fc5469498389b00d7278d705a5e7ca62aab2347e7e67201d"
+  size   = 143585437
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/LadybirdBrowser/ladybird/refs/heads/master/LICENSE"
+}

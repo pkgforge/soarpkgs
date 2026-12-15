@@ -1,0 +1,17 @@
+date = "2026-12-02T07:39:00Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/RVGL-AppImage/releases/download/0.1.23.1030a3%402026-12-02_1796197139/RVGL_Launcher-0.1.23.1030a3-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "1367411bbf2b514b342c025f09d2c388bffacc2b2976f750490c8c9a1d3fd93a"
+  sha256 = "c8d4558c241a5968193516c68a9e418f4270994fbf7c1ed9ed94315504472b9e"
+  size   = 66465459
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/RVGL-AppImage/releases/download/0.1.23.1030a3%402026-12-02_1796197139/RVGL_Launcher-0.1.23.1030a3-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "5309857eef38fcddb60375561700564d0ab9c8f1313aa61dc44db12fb50981a4"
+  sha256 = "f119439967d25da60e30f5add017747326e81c58adbf4015ce929e7c47af77ea"
+  size   = 66018419
+}

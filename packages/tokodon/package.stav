@@ -1,0 +1,18 @@
+name        = "tokodon"
+description = "Mastodon client for Plasma and Plasma Mobile"
+homepage    = ["https://apps.kde.org/tokodon", "https://invent.kde.org/network/tokodon"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Network, Chat]
+repology    = ["tokodon"]
+
+update github { repo = "pkgforge-dev/Tokodon-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,23 @@
+name        = "presenterm"
+description = "Terminal-based markdown slideshow tool"
+homepage    = ["https://github.com/mfontanini/presenterm"]
+license     = "BSD-2-Clause"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Utility]
+repology    = ["presenterm"]
+
+update github { repo = "mfontanini/presenterm" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/mfontanini/presenterm/releases/download/v#{self.version}/presenterm-#{self.version}-#{a}-unknown-linux-musl.tar.gz"
+    root = "presenterm-#{self.version}"
+    install {
+      LICENSE    = "LICENSE"
+      presenterm = "bin/presenterm"
+    }
+  }
+}

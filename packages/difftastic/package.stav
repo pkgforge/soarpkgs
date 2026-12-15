@@ -1,0 +1,23 @@
+name        = "difftastic"
+description = "A structural diff that understands syntax"
+homepage    = ["https://difftastic.wilfred.me.uk"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, Utility]
+repology    = ["difftastic"]
+
+update github { repo = "Wilfred/difftastic" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/Wilfred/difftastic/releases/download/#{self.version}/difft-#{self.version}-#{a}-unknown-linux-musl.tar.gz"
+    install {
+      difft = "bin/difft"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/Wilfred/difftastic", path = "LICENSE" }

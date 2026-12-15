@@ -1,0 +1,17 @@
+date = "2026-12-02T15:02:23Z"
+
+artifact x86_64 {
+  url    = "https://github.com/onelf-pkgs/distrobox/releases/download/v1.8.2.6-1/distrobox-x86_64.onelf"
+  format = onelf
+  blake3 = "09cc340b25dcb2db11cce12cd91a07965a3fc4bb58350862c4d56883b2467428"
+  sha256 = "14ec6a73dd9fe1e30ee98218cbee29dd8403b4df026b2e9297fbb87f9147a97f"
+  size   = 11888239
+}
+
+artifact aarch64 {
+  url    = "https://github.com/onelf-pkgs/distrobox/releases/download/v1.8.2.6-1/distrobox-aarch64.onelf"
+  format = onelf
+  blake3 = "a0b4c874c6c44d1e563e4bc9ded4deef8e1c9a886d0809e5d33e4bdaee50cbe5"
+  sha256 = "e9a85b566f0bcbf59a0d6a419465451d5881681092557ddfe0dc48f3a9f62782"
+  size   = 11449944
+}

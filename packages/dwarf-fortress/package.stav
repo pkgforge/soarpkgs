@@ -1,0 +1,18 @@
+name        = "dwarf-fortress"
+description = "Single-player fantasy construction and management roguelike by Bay 12 Games"
+homepage    = ["https://www.bay12games.com/dwarves/"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Game, StrategyGame, RolePlaying]
+repology    = ["dwarf-fortress"]
+
+update github { repo = "pkgforge-dev/Dwarf-Fortress-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

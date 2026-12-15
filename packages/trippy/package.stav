@@ -1,0 +1,24 @@
+name        = "trippy"
+description = "A network diagnostic tool"
+homepage    = ["https://trippy.cli.rs"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Network, Utility]
+repology    = ["trippy"]
+
+update github { repo = "fujiapple852/trippy" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/fujiapple852/trippy/releases/download/#{self.version}/trippy-#{self.version}-#{a}-unknown-linux-musl.tar.gz"
+    root = "trippy-#{self.version}-#{a}-unknown-linux-musl"
+    install {
+      trip = "bin/trip"
+    }
+  }
+}
+
+extra LICENSE { repo = "https://github.com/fujiapple852/trippy", path = "LICENSE" }

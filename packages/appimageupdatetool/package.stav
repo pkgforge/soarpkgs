@@ -1,0 +1,23 @@
+name        = "appimageupdatetool"
+description = "Tool to update AppImages"
+homepage    = ["https://github.com/pkgforge-dev/AppImageUpdate-Enhanced-Edition"]
+license     = "MIT"
+maintainer  = [samueru_sama]
+category    = [PackageManager, Utility]
+repology    = ["appimageupdatetool"]
+
+update github { repo = "pkgforge-dev/AppImageUpdate-deprecated", tag = r"([^@]+)(?:@.*)?" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE {
+  repo = "https://github.com/pkgforge-dev/AppImageUpdate-Enhanced-Edition"
+  path = "LICENSE.txt"
+}

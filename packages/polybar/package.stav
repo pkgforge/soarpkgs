@@ -1,0 +1,20 @@
+name        = "polybar"
+description = "Fast and easy-to-use status bar"
+homepage    = ["https://polybar.github.io", "https://github.com/pkgforge-dev/polybar-AppImage"]
+license     = "MIT"
+maintainer  = [samueru_sama]
+category    = [System, Utility]
+repology    = ["polybar"]
+
+update github { repo = "pkgforge-dev/polybar-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/polybar/polybar", path = "LICENSE" }

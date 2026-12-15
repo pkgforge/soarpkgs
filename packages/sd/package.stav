@@ -1,0 +1,27 @@
+name        = "sd"
+description = "Intuitive find & replace CLI (sed alternative)"
+homepage    = ["https://github.com/chmln/sd"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, TextTools, Utility]
+repology    = ["sd-find-replace"]
+
+update github { repo = "chmln/sd" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch = a
+    url  = "https://github.com/chmln/sd/releases/download/v#{self.version}/sd-v#{self.version}-#{a}-unknown-linux-musl.tar.gz"
+    root = "sd-v#{self.version}-#{a}-unknown-linux-musl"
+    install {
+      LICENSE               = "LICENSE"
+      sd                    = "bin/sd"
+      "completions/sd.bash" = "share/bash-completion/completions/sd"
+      "completions/sd.fish" = "share/fish/vendor_completions.d/sd.fish"
+      "sd.1"                = "share/man/man1/sd.1"
+      "completions/_sd"     = "share/zsh/site-functions/_sd"
+    }
+  }
+}

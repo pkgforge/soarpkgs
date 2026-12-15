@@ -1,0 +1,23 @@
+name        = "audacious"
+description = "Lightweight and versatile audio player"
+homepage    = [
+  "https://audacious-media-player.org",
+  "https://github.com/audacious-media-player/audacious",
+]
+license     = "BSD-2-Clause"
+maintainer  = [qaidvoid]
+category    = [Audio, AudioVideo, Player]
+repology    = ["audacious"]
+
+update github { repo = "pkgforge-dev/Audacious-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/audacious-media-player/audacious", path = "COPYING" }

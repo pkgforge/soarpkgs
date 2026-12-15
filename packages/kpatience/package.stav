@@ -1,0 +1,18 @@
+name        = "kpatience"
+description = "KPatience offers a selection of solitaire card games"
+homepage    = ["https://apps.kde.org/kpat", "https://invent.kde.org/games/kpat"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Game]
+repology    = ["kpat"]
+
+update github { repo = "pkgforge-dev/KPatience-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

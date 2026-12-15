@@ -1,0 +1,20 @@
+name        = "collaboraoffice"
+description = "LibreOffice-based office suite for documents, spreadsheets and presentations"
+homepage    = ["https://github.com/CollaboraOnline/online"]
+license     = "MPL-2.0"
+maintainer  = [qaidvoid]
+category    = [Office, Utility]
+repology    = ["collabora-office"]
+
+update github { repo = "pkgforge-dev/CollaboraOffice-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/CollaboraOnline/online", path = "COPYING" }

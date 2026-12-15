@@ -1,0 +1,21 @@
+name        = "gnome-text-editor"
+description = "Simple text editor for GNOME"
+homepage    = [
+  "https://gitlab.gnome.org/GNOME/gnome-text-editor",
+  "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage",
+]
+license     = "GPL-3.0-only"
+maintainer  = [fiftydinar]
+category    = [TextEditor, Utility]
+repology    = ["gnome-text-editor"]
+
+update github { repo = "pkgforge-dev/Gnome-Text-Editor-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

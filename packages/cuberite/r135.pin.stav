@@ -1,0 +1,21 @@
+date = "2026-11-22T18:34:50Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Cuberite-AppImage/releases/download/r135%402026-11-22_1795372488/Cuberite-r445-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "d21ddb37d8b503f5a84215652cd27852cc0f5027c66280db3385617c5d606fe2"
+  sha256 = "9be66763a3b5be90ca1abc4e3106a84f36c2d0b9e644310349a49193b0cd04f9"
+  size   = 11481233
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Cuberite-AppImage/releases/download/r135%402026-11-22_1795372488/Cuberite-r135-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "834c534de17be7b62f7663c71dbca793ea5d2f3954ffcebb6b0c1048706b13fa"
+  sha256 = "d8ea189dcea2afce0aea30f8e0d2b47dcfb70494fb03df6f53cbc58881c6f54e"
+  size   = 11499197
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/cuberite/cuberite/master/LICENSE"
+}

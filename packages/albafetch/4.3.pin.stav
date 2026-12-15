@@ -1,0 +1,21 @@
+date = "2025-10-01T22:47:41Z"
+
+artifact x86_64 {
+  url    = "https://github.com/alba4k/albafetch/releases/download/v4.3/albafetch-linux-x64-static.zip"
+  format = binary
+  blake3 = "2a38dd315ff0338611c2be8cc9f11d1270a8ad0e115caf3e420f40a92f9242f9"
+  sha256 = "b195ca5a1ad308f6c8f7fd624d1515ed8481b6a64cbb60658cc39e268153df22"
+  size   = 1071252
+}
+
+artifact aarch64 {
+  url    = "https://github.com/alba4k/albafetch/releases/download/v4.3/albafetch-linux-aarch64-static.zip"
+  format = binary
+  blake3 = "75f9bfb0f0265ab654e66410a9ab6b440e72d22836d52fe9880e5ed18e6d6008"
+  sha256 = "54e95c35469cd355e2bf5c66678da2fe9dff675b523cde0cee4206ba5dfbc803"
+  size   = 1071155
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/alba4k/albafetch/master/LICENSE"
+}

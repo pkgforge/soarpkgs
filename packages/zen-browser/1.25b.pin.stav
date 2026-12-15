@@ -1,0 +1,21 @@
+date = "2026-12-02T07:38:47Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Zen-Browser-AppImage-Enhanced/releases/download/1.25b%402026-12-02_1796197126/Zen_Browser-1.25b-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "3f84ba4172198099cc94bd6b325b14463c86008d077bfee17f6c29dda31155af"
+  sha256 = "256e7bf7ddac8e89d30a91515de68b8cc45ee32fa5d7e298ada741d96d8b7af4"
+  size   = 229810805
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Zen-Browser-AppImage-Enhanced/releases/download/1.25b%402026-12-02_1796197126/Zen_Browser-1.25b-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "27e70329de5b53d55e32c299df98f711d077e8e54ca78735aaf2e90ad7579bf9"
+  sha256 = "f0b8b8cfe715a87ab73de443fe53a137b6212d3070e9eae9a3b7e910a6da017b"
+  size   = 209158307
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/zen-browser/desktop/dev/LICENSE"
+}

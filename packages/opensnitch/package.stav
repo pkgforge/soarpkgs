@@ -1,0 +1,21 @@
+name        = "opensnitch"
+description = "Interactive application firewall inspired by Little Snitch"
+homepage    = [
+  "https://github.com/evilsocket/opensnitch",
+  "https://github.com/pkgforge-dev/OpenSnitch-AppImage",
+]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Network, Security, System]
+repology    = ["opensnitch"]
+
+update github { repo = "pkgforge-dev/OpenSnitch-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

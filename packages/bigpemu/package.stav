@@ -1,0 +1,18 @@
+name        = "bigpemu"
+description = "Atari Jaguar emulator with high compatibility and enhancement features"
+homepage    = ["https://www.richwhitehouse.com/jaguar/"]
+license     = "LicenseRef-Proprietary"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+repology    = ["bigpemu"]
+
+update github { repo = "pkgforge-dev/BigPEmu-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

@@ -1,0 +1,21 @@
+date = "2025-10-31T11:34:10Z"
+
+artifact x86_64 {
+  url    = "https://github.com/tsenart/vegeta/releases/download/v12.13.0/vegeta_12.13.0_linux_amd64.tar.gz"
+  format = binary
+  blake3 = "b9a8c274d9000e0fa9ba04e572d5affb555a28cab4aede5b570c31e51e1a3231"
+  sha256 = "e8759ce45c14e18374bdccd3ba6068197bc3a9f9b7e484db3837f701b9d12e61"
+  size   = 4309032
+}
+
+artifact aarch64 {
+  url    = "https://github.com/tsenart/vegeta/releases/download/v12.13.0/vegeta_12.13.0_linux_arm64.tar.gz"
+  format = binary
+  blake3 = "a3c131a8e2951923280b61fd1841301edb22e3b5b58232464dacd9f5db5e8ee2"
+  sha256 = "950381173a5575e25e8e086f36fc03bf65d61a2433329b48e41e1cb5e4133bba"
+  size   = 3956348
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/tsenart/vegeta/master/LICENSE"
+}

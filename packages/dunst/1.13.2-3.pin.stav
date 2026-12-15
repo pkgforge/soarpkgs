@@ -1,0 +1,21 @@
+date = "2026-12-02T07:36:36Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/dunst-AppImage/releases/download/1.13.2-3%402026-12-02_1796196995/dunst-1.13.2-3-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "be94db606795743ad91d0fc8dd6b7df842bd7415aa6e3d91109886802665369e"
+  sha256 = "31e19fb3dcebddca149f7a16f47cd4723e716b8bf009c80cb7d6175a9ad08272"
+  size   = 12118473
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/dunst-AppImage/releases/download/1.13.2-3%402026-12-02_1796196995/dunst-1.13.2-3-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "726c843bb9e6d4bc074c89bf5b48c477be04e8be7f5672bc078ba8c878cc474c"
+  sha256 = "b16a5a0c5b48a50d74f16f6c7fb76cc1cb7aab0676dde148b23a9e2a7ea6418b"
+  size   = 11473962
+}
+
+extra LICENSE {
+  url = "https://raw.githubusercontent.com/dunst-project/dunst/refs/heads/master/LICENSE"
+}

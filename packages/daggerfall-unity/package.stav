@@ -1,0 +1,20 @@
+name        = "daggerfall-unity"
+description = "Open source recreation of Daggerfall in the Unity engine"
+homepage    = ["https://www.dfworkshop.net", "https://github.com/Interkarma/daggerfall-unity"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Game, RolePlaying, AdventureGame]
+repology    = ["daggerfall-unity"]
+
+update github { repo = "pkgforge-dev/Daggerfall-Unity-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/Interkarma/daggerfall-unity", path = "LICENSE" }

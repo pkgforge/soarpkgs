@@ -1,0 +1,18 @@
+name        = "mariokart64recomp"
+description = "Static recompilation of Nintendo 64's Mario Kart 64"
+homepage    = ["https://github.com/pkgforge-dev/MarioKart64Recomp-AppImage"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ArcadeGame]
+repology    = ["mariokart64recomp"]
+
+update github { repo = "pkgforge-dev/MarioKart64Recomp-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

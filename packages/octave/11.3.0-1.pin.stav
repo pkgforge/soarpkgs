@@ -1,0 +1,17 @@
+date = "2026-10-25T04:31:30Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/download/11.3.0-1%402026-10-25_1792902689/GNU_Octave-11.3.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "e687e9a297f71b0908d3038e240a7e23d1346a960c9c452da56910c2a80dabdb"
+  sha256 = "41aff10001928e73f60df2dd94ca2c59f3531ac554907de946859198279196ab"
+  size   = 99978015
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/download/11.3.0-1%402026-10-25_1792902689/GNU_Octave-11.3.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "695619de1b73daf847997544f21c8ff949b0346b38295418a885d8e9a0fe50db"
+  sha256 = "9c4826c6a45f9a531530da1f38a2d69617c59e57d1bc1fd48cc1f137fd4a1e26"
+  size   = 90366690
+}

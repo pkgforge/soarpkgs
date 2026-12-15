@@ -1,0 +1,19 @@
+name        = "sanicball"
+description = "Extraordinarily fast Sonic-themed ball racing game made in Unity"
+homepage    = ["https://github.com/BK-TN/Sanicball"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Game, ArcadeGame, SportsGame]
+
+update github { repo = "pkgforge-dev/Sanicball-AppImage" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/BK-TN/Sanicball", path = "LICENSE" }

@@ -1,0 +1,18 @@
+name        = "qmmp"
+description = "Qt-based multimedia audio player with a Winamp/XMMS-style skinnable interface"
+homepage    = ["https://qmmp.ylsoftware.com", "https://github.com/Greedysky/qmmp"]
+license     = "GPL-2.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Audio, Music, Player]
+repology    = ["qmmp"]
+
+update github { repo = "pkgforge-dev/Qmmp-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

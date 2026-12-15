@@ -1,0 +1,18 @@
+name        = "gpodder"
+description = "The gPodder podcast client and feed aggregator"
+homepage    = ["https://gpodder.github.io", "https://github.com/gpodder/gpodder"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Audio, Player, Feed]
+repology    = ["gpodder"]
+
+update github { repo = "pkgforge-dev/gPodder-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

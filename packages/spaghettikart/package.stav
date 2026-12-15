@@ -1,0 +1,19 @@
+name        = "spaghettikart"
+description = "Native PC port of Mario Kart 64"
+homepage    = ["https://github.com/HarbourMasters/SpaghettiKart"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Game, ArcadeGame]
+repology    = ["spaghettikart"]
+note        = ["Needs an original Mario Kart 64 ROM, which is not shipped"]
+
+update github { repo = "pkgforge-dev/SpaghettiKart-AppImage-Enhanced" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

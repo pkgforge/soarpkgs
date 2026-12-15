@@ -1,0 +1,31 @@
+name        = "mise"
+description = "The front-end to your dev env"
+homepage    = ["https://mise.jdx.dev"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+category    = [Development, Utility]
+repology    = ["mise"]
+
+update github { repo = "jdx/mise" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*linux-#{upstream_arch(a)}-musl.tar.xz"
+    root  = "mise"
+    install {
+      LICENSE = "LICENSE"
+      "bin/mise" = "bin/mise"
+      "share/fish/vendor_conf.d/mise-activate.fish" = "share/fish/vendor_completions.d/mise-activate.fish"
+      "man/man1/mise.1" = "share/man/man1/mise.1"
+    }
+  }
+}

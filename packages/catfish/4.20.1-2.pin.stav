@@ -1,0 +1,17 @@
+date = "2026-12-02T07:37:20Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Catfish-AppImage/releases/download/4.20.1-2%402026-12-02_1796197038/Catfish_File_Search-4.20.1-2-anylinux-x86_64.AppImage"
+  format = appimage
+  blake3 = "26add3d3dae253f716a342a26ffc091e66eb0fb9479d9707374c06dae4fdc422"
+  sha256 = "cb885825728cfa73b32f9d865b59a2e7d27d0168d9bc96fadce7a3ec35e32547"
+  size   = 30883443
+}
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Catfish-AppImage/releases/download/4.20.1-2%402026-12-02_1796197038/Catfish_File_Search-4.20.1-2-anylinux-aarch64.AppImage"
+  format = appimage
+  blake3 = "cc79aa6085fbd8875477bb12343662fb800472398af185cca22635ccc2474447"
+  sha256 = "cf9fb250d77f0391829e0f1e452e553ca88cde181b10afd9521bd16d2922f12b"
+  size   = 30711534
+}

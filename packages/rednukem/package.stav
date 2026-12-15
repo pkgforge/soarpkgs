@@ -1,0 +1,17 @@
+name        = "rednukem"
+description = "Source port for Duke Nukem 3D, Redneck Rampage and NAM (Build engine)"
+homepage    = ["https://github.com/NBlood/NBlood"]
+license     = "GPL-2.0-only"
+maintainer  = [qaidvoid]
+category    = [Game, ActionGame]
+
+update github { repo = "pkgforge-dev/Rednukem-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
