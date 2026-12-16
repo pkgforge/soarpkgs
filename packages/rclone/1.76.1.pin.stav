@@ -1,0 +1,25 @@
+date = "2026-12-09T20:24:19Z"
+
+artifact aarch64 {
+  url    = "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm64.zip"
+  format = binary
+  abi    = static
+  blake3 = "d7e941e96d2000bc096921ade897c07ae7571f8af4b88b1a32be44f4fa14101c"
+  sha256 = "3eef4b7ed3f71f9d8c37ab63939caafb35f61441819bb91c53b4ce5c1181c698"
+  size   = 28776577
+}
+
+artifact x86_64 {
+  url    = "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.zip"
+  format = binary
+  abi    = static
+  blake3 = "d8baeb910ca249f9dd3494f1bce499811f07ed1e2600ad45d871b92ddd16b344"
+  sha256 = "76e009a1d5d9325eeec3f9e0f6140c48f7b06a8cc66cec4d8ce8f1024ffa6c31"
+  size   = 31742532
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/rclone/rclone/ef60470c51e7256375de14f0cf7276f2b32e230a/COPYING"
+  blake3 = "206371f7473da069357d2ebfaa1dad7f59a7021a0cd2f514d7e1de435ed44305"
+  sha256 = "8cd2e9e750b90a04b7d82dbbca3930c696ae0309d7c10464f90a44f45754cd04"
+}

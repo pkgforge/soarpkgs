@@ -1,0 +1,19 @@
+date = "2026-12-06T17:24:13Z"
+
+artifact aarch64 {
+  url    = "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_arm64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "c9c431f126514a1fbbd3ef0f939432dfef113e561826dae43c8a2209a27e62a9"
+  sha256 = "02f77292730706f30448a7ed30024558505b889a8d04d0a33fbb89ee9a1d3acc"
+  size   = 40023931
+}
+
+artifact x86_64 {
+  url    = "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_amd64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "320e852ad8e72deb648d51ff0a017bc0f6dca9ca25ee3202a154ebd652462fb8"
+  sha256 = "5a85507b091a02d5891c90c2265d94f3ceb87b37bd9104f463fb919e7d71c53d"
+  size   = 44268568
+}

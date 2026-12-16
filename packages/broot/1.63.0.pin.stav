@@ -1,0 +1,25 @@
+date = "2026-12-12T15:30:46Z"
+
+artifact aarch64 {
+  url    = "https://github.com/Canop/broot/releases/download/v1.63.0/broot_1.63.0.zip"
+  format = binary
+  abi    = static
+  blake3 = "8861b7ec0d9ec61231b9702c47b06b7c9cc2a257db40267adea10944ace087ae"
+  sha256 = "f13dfbfbeb4069afda24ca336b8869b87266bc3ff439361d02da45d3c5be5d2e"
+  size   = 69202354
+}
+
+artifact x86_64 {
+  url    = "https://github.com/Canop/broot/releases/download/v1.63.0/broot_1.63.0.zip"
+  format = binary
+  abi    = static
+  blake3 = "8861b7ec0d9ec61231b9702c47b06b7c9cc2a257db40267adea10944ace087ae"
+  sha256 = "f13dfbfbeb4069afda24ca336b8869b87266bc3ff439361d02da45d3c5be5d2e"
+  size   = 69202354
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/Canop/broot/2a832f9a76d803cdfcc5170deec367599ee3e3a6/LICENSE"
+  blake3 = "6c3688d9a2e6d3807c3fadc2c28c605b620f0bc5f66e9d353696b96037df4cf4"
+  sha256 = "89461664ce2aee7d80ea8fba7118fe7abd490d76ba435cf1d81d3128e060711f"
+}

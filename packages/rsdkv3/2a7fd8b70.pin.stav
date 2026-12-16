@@ -1,0 +1,25 @@
+date = "2026-12-07T20:32:11Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/RSDKv3-AppImage/releases/download/2a7fd8b70%402026-12-07_1796675529/RSDKv3-2a7fd8b70-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "4ce06c643559b296faf2b567329046caa5e15819ec8c042479c8e2079053bc3f"
+  sha256 = "c148a1a0974597031ce1f0301e490ef1bf7292039e02ad9b090c4d24f89d3c2c"
+  size   = 18007676
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/RSDKv3-AppImage/releases/download/2a7fd8b70%402026-12-07_1796675529/RSDKv3-2a7fd8b70-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "d549cbe33720e0d464aa7c74c6f93c8de94745e98977b52d7c81817ae64680f3"
+  sha256 = "e250aeb5b227491b5731f3ec0634dc0bac255c30d26099449f4b9ee177ae40a4"
+  size   = 18567127
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/RSDKModding/RSDKv3-Decompilation/2a7fd8b70f1b33553e0d6c67491d07e8290b80c1/LICENSE.md"
+  blake3 = "eb56fc4b1fb27e89220863970543ee410147cb1d468e91efff897ab2f4f25e99"
+  sha256 = "246bd73e423fb53a1cbaed527b6677656d6f4ff3d4db53d23004d33712853eae"
+}

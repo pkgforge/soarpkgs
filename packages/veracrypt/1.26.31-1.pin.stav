@@ -1,0 +1,16 @@
+date = "2026-12-07T20:45:14Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/VeraCrypt-AppImage/releases/download/1.26.31-1%402026-12-07_1796676313/VeraCrypt-1.26.31-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "72e34cc47d8d542e7524ece28f0076cda8895b8db7e783b49e94899c035362c9"
+  sha256 = "0d543106e7d412c08108dd9140bd4941edbbe4f0fe17ba4622c6319f9c9948a5"
+  size   = 32205216
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/veracrypt/VeraCrypt/39a1287b0f8f98f488602f1daed03920d876bbb4/License.txt"
+  blake3 = "79d31103fcb64ff31a346d2a30fe394fbbbb60c9887ff9a482e814df3ef82e63"
+  sha256 = "a57c81748a85c12a26bafd3d7e397374ea0f5ea39de1bfcb942d39398416aa5f"
+}

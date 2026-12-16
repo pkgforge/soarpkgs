@@ -1,0 +1,19 @@
+date = "2026-12-14T05:23:56Z"
+
+artifact aarch64 {
+  url    = "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-linux-aarch64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "d6df15715628e98e278d3fcd1d73d5c12ae0ddb81ac203b5a1631ada51426325"
+  sha256 = "d89c906ae017c1eb43da800883c366334ab84c360244cbb76d2d2b3483324891"
+  size   = 5594069
+}
+
+artifact x86_64 {
+  url    = "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-linux-x86_64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "f0ca1c0044432f6825f8a168251b0fc2ce22c4c75157613574864e4e0e7e3d24"
+  sha256 = "61e05402b9f00b7e9a655f2c2f78b82a9c5d1465c0080e38998110dc75b07614"
+  size   = 6218077
+}

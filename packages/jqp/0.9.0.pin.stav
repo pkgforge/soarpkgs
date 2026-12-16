@@ -1,0 +1,19 @@
+date = "2026-12-12T04:07:50Z"
+
+artifact aarch64 {
+  url    = "https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Linux_arm64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "948648dd4e83920e69988c3ca90ade03ddd696cfdfc2bee0eab84429410179a2"
+  sha256 = "521e38e32f367dec297907e710cab501c5743cb867a4a7565c75345a99266cb6"
+  size   = 4561091
+}
+
+artifact x86_64 {
+  url    = "https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Linux_x86_64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "8173c31f35d104f1b270c50501438534523e303153c2ee5a06e64fd97dc0fcf3"
+  sha256 = "6ce0b02ed9e885b418c153bb53a2ca7c080872374f31100f71198d1d8caa0e2c"
+  size   = 5007996
+}

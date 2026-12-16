@@ -1,0 +1,19 @@
+date = "2026-12-07T20:42:51Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Planify-AppImage/releases/download/v4.21.2%402026-12-07_1796676169/Planify-v4.21.2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "bf4f8b09074bcad9c71882c4078329658c8bf486415d8583958dbef5453b3979"
+  sha256 = "fd9f5a691ad19950812ba6f1078a1120b3770509d449a2155ee51f1c781d9afd"
+  size   = 39308085
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Planify-AppImage/releases/download/v4.21.2%402026-12-07_1796676169/Planify-v4.21.2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "96924d4799e316c3630bcc81399bebcec451f7bdc91e8cc9348a94031d0381d0"
+  sha256 = "6afd5959cdc4386516daa7b67139067ca801dd00ebc55dc2d9f0fdab60df4099"
+  size   = 39922706
+}

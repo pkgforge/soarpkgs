@@ -1,0 +1,25 @@
+date = "2026-12-07T20:38:00Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/ImageMagick-AppImage/releases/download/7.1.2.37-1%402026-12-07_1796675878/ImageMagick-7.1.2.37-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "ac33d531af58ed6488b88338460dc6730a3a9b13c5ee4ad278ea785a122d2a8b"
+  sha256 = "537c7634016ee13fe00a4adfe0aa1e162b7d913257770c22c4edae7ce107fcbd"
+  size   = 31384389
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/ImageMagick-AppImage/releases/download/7.1.2.37-1%402026-12-07_1796675878/ImageMagick-7.1.2.37-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "87fc96cb12129bd49fc1deeca39dfb1007467f38af5c2102915b4661d3c06b72"
+  sha256 = "476d52c6f18223c74c5f9be2a2f3bbd94922a6fb4db22c22697f9f70cfca1264"
+  size   = 33157954
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/ImageMagick/ImageMagick/9dcf8f2e0afe02b6595f7d387d1eaac0179ebc1c/LICENSE"
+  blake3 = "e13b09bcf055ffc379a504fad478abc11b180be32bea46fc84cbfc795abc1423"
+  sha256 = "131447ad0099069beaa32acf1700716eea294a5bdf936d8211d7026b1849e5d4"
+}

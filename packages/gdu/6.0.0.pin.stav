@@ -1,0 +1,25 @@
+date = "2026-12-07T21:50:22Z"
+
+artifact aarch64 {
+  url    = "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_linux_arm64.tgz"
+  format = binary
+  abi    = static
+  blake3 = "2f2bcb401cb6b0465368f194d93088bfb436b7cfaf269673bfbcd0dc8d2e541b"
+  sha256 = "27c15cf3a7c6d85076e948f02db914501302a91f41e57ea54a7627479900d217"
+  size   = 7322295
+}
+
+artifact x86_64 {
+  url    = "https://github.com/dundee/gdu/releases/download/v6.0.0/gdu_linux_amd64_static.tgz"
+  format = binary
+  abi    = static
+  blake3 = "cdec6dd8d845d45228fa35360db6589cda0a2f1bd90c5bf505473135fab8e522"
+  sha256 = "c0de68a7f58f69216804d46c3bc24c22a630e770e33081c833cb3a13a6e29d93"
+  size   = 8070066
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/dundee/gdu/26d1e79eedc8d57b46ad3982c6ee0db3dd96cb82/LICENSE.md"
+  blake3 = "1fb0cab20fad96c67685ee7f7518829ba946876ea61e66d83780638598e86441"
+  sha256 = "613e9144d1403bba9553d64daf6a5e28d4c6bd9fabed81da80efaf91eb573dad"
+}

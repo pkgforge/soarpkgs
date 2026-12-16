@@ -1,0 +1,25 @@
+date = "2026-12-12T22:53:59Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/download/162.0-1%402026-12-12_1797116037/LibreWolf-162.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "2a723f069e2c1ff4ca07ab8ae62863d9e24859d61c4f81213f77091a5856c9cb"
+  sha256 = "d9df0a37e027459fb2a29c91884862bcc66ddc4c3c1c219e6ef054148e5ecc41"
+  size   = 206330237
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/download/162.0-1%402026-12-12_1797116037/LibreWolf-162.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "4e1c5d0d17d803478ec4606daf6cdd80ed2d883af4f7e2b84acf6a3ddafaeb04"
+  sha256 = "4a8b078c2ce69fe4187ed02d6148f2cf8ef56705c8751e499d63baee72e686bf"
+  size   = 220166486
+}
+
+extra LICENSE {
+  url    = "https://gitlab.com/librewolf-community/browser/source/-/raw/135b0253636a8db712e9a1aa8d09a8c3d8806213/LICENSE"
+  blake3 = "926c4fd4d1e3f2b2191be91717f8766e03cc9b62ea266f7000c57e10856e81e9"
+  sha256 = "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+}

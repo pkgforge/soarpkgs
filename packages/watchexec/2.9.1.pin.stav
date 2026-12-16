@@ -1,0 +1,19 @@
+date = "2026-12-12T07:35:29Z"
+
+artifact aarch64 {
+  url    = "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz"
+  format = binary
+  abi    = static
+  blake3 = "97b76dea18ff5ae56c38bd6ebaf0092c36b531cb4bc6843838cf7c4eeb499388"
+  sha256 = "c03f68f2e810ffb5fe775779d3fd9f984955872c72cee983b5fe4c8ab2015420"
+  size   = 2705940
+}
+
+artifact x86_64 {
+  url    = "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz"
+  format = binary
+  abi    = static
+  blake3 = "87343fd9172172c5f209b9a9129eb7d972d651a7cb598b04701338459bc746df"
+  sha256 = "6f453d071770f175eae3114a43003b7d339831a72c14cfc35c05a149f07655c3"
+  size   = 3185772
+}
