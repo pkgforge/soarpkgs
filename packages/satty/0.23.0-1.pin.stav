@@ -1,0 +1,25 @@
+date = "2026-12-03T13:17:20Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Satty-AppImage/releases/download/0.23.0-1%402026-12-03_1796303839/Satty-0.23.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "804ffd4321f969344ab3bf05b21f5db0eeabd0267abb5709202a6abb202e3e08"
+  sha256 = "16be9761b075cd0e3659068c17259352abecf3b2211d25e75fed6b1812f2fd33"
+  size   = 23778826
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Satty-AppImage/releases/download/0.23.0-1%402026-12-03_1796303839/Satty-0.23.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "1d6b5871e34b278bdf1f20f1e87dc6e6a70541eb9bb7662b3c5ad177db3fa753"
+  sha256 = "a835289309d291d41af76706ff275684351239a5cb645795b0957a32cf5eb48b"
+  size   = 24344329
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/Satty-org/Satty/6a110fda4ba2bbf3a54e7a1d78dd20c8023e2fac/LICENSE"
+  blake3 = "926c4fd4d1e3f2b2191be91717f8766e03cc9b62ea266f7000c57e10856e81e9"
+  sha256 = "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+}

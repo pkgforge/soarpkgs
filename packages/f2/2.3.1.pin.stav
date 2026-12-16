@@ -1,0 +1,19 @@
+date = "2026-12-13T07:28:35Z"
+
+artifact aarch64 {
+  url    = "https://github.com/ayoisaiah/f2/releases/download/v2.3.1/f2_2.3.1_linux_arm64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "9ffa63ef51666ccf64ef7896272870f2724e0c5e44b9038db016642410567f61"
+  sha256 = "ccd1b99843bee1b1b05243b935343db20d696a6b18d2301e9c07bd3427f445da"
+  size   = 5780076
+}
+
+artifact x86_64 {
+  url    = "https://github.com/ayoisaiah/f2/releases/download/v2.3.1/f2_2.3.1_linux_amd64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "31bafe04eb0388f86862937ed2d501f630f152cbd83f595a9710cf05f685b105"
+  sha256 = "e4bbbf4c29aa539d011e7fe2757cbccfbe495078649f66d69668d99005a0a358"
+  size   = 6308930
+}

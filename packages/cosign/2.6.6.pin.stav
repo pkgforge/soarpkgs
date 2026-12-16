@@ -1,0 +1,25 @@
+date = "2026-12-03T15:13:43Z"
+
+artifact aarch64 {
+  url    = "https://github.com/sigstore/cosign/releases/download/v2.6.6/cosign-linux-arm64"
+  format = binary
+  abi    = static
+  blake3 = "de2b0a9f9c5ef315838c7b75f74b96c7114d31b41d983fbc843fe5089bd64d28"
+  sha256 = "542d347f063b024a68bdf6f84927f5093b9684c843021a04b0ecdf2fef9e39d7"
+  size   = 128013628
+}
+
+artifact x86_64 {
+  url    = "https://github.com/sigstore/cosign/releases/download/v2.6.6/cosign-linux-amd64"
+  format = binary
+  abi    = static
+  blake3 = "45b9ed80f02b45bae81258f3d69f1571c262aeb34943828ffc615d94a7caa45a"
+  sha256 = "5fa3aa8eb78b8bdb29f129ee080a7581b411fa2240e270174f8b0ce18ef78905"
+  size   = 136565882
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/sigstore/cosign/f2d5b2a4542c3616eb37e655868583aab9c79030/LICENSE"
+  blake3 = "3833fc3c91a379ff509b431db1f7fd40dea69a6614249f420ec62398957087b1"
+  sha256 = "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+}

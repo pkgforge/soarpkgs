@@ -1,0 +1,25 @@
+date = "2026-12-07T20:36:41Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/MESA-AppImage/releases/download/26.3.1-3%402026-12-07_1796675799/MESA-26.3.1-3-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "168b4104e95f78cd619b4a84f5394cd6301959d2576c3042dfed568ecd514aa1"
+  sha256 = "0ce41dfa68b04b40ab027b725b3ecf1020792c4fdb50fd0ba5ff90550754c93e"
+  size   = 24628236
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/MESA-AppImage/releases/download/26.3.1-3%402026-12-07_1796675799/MESA-26.3.1-3-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "d2fe1ace8f2048c677bbf74e161a8af1e6da0e20acd83c91d98ca2e7404f0966"
+  sha256 = "dbcb41dd2575e67efa88e7111bc6d0d678a385c2bcbea4ab267b212d193b4d4b"
+  size   = 25222246
+}
+
+extra LICENSE {
+  url    = "https://gitlab.freedesktop.org/mesa/mesa/-/raw/bb5d40a785fe25761e8f559d68281e1b18565a20/docs/license.rst"
+  blake3 = "1c5eb8ccb2409b6c4dc4b0282a61b91a1aa889eee6c8f91bae485381ffb427a5"
+  sha256 = "0d1a0472ecc81830e75c20d59b0ea02841e3db21255e0ebad97ab682c54d6615"
+}

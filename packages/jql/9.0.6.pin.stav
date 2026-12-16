@@ -1,0 +1,25 @@
+date = "2026-12-07T20:47:52Z"
+
+artifact aarch64 {
+  url    = "https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-aarch64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "7c7f33354225ad893a29e3f5b07e3d9fb3f000381e80980c6ed1544f687bb819"
+  sha256 = "879a659300f549aa6c7f5c1a82970b4ac0ac0e133dc44dbc07108c968eb4a89a"
+  size   = 648886
+}
+
+artifact x86_64 {
+  url    = "https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-x86_64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "52838cf5a6a04e55c6b0f894959f8fe1f9b2fd49e97f999b2b376b4d8add5f3d"
+  sha256 = "1db7b9411afaade0a3233f13779ad547e2336639913af9092a84a2c67691beb1"
+  size   = 681718
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/yamafaktory/jql/fe5dc8063a385e0e90d187c600b66fe0e60accfa/LICENSE-MIT"
+  blake3 = "420bee0d13989ed28dff87493edea3270f72ee0eca8218aac11cf9dbe4388d7a"
+  sha256 = "2282729282450a05a4908270ed7685dfc6aa0c3e86f2352cf4daa252c4cf6bf8"
+}

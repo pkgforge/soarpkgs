@@ -1,0 +1,25 @@
+date = "2026-12-07T02:26:00Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Varia-AppImage/releases/download/2026.11.16-1%402026-12-07_1796610358/Varia-2026.11.16-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "c35bfb2b79e35d5c7b883716a63a2f6a0721bfbb6c6eb08877ad03017f3f54e1"
+  sha256 = "7569249eec7e03834d2575735daae07cf7e293c57d717334b0625609b6623fcf"
+  size   = 82738645
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Varia-AppImage/releases/download/2026.11.16-1%402026-12-07_1796610358/Varia-2026.11.16-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "674f57886191cb1e029a0b15bd4529c8320f95b3234c75e648414c5f85562c8a"
+  sha256 = "c0fd9390573c304f2c0be500667305eae5081742ddf91425f08073debc2b0721"
+  size   = 85580726
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/giantpinkrobots/varia/ab1f0808e8379526dc7cb48cfc21a2c0ab607249/LICENSE"
+  blake3 = "926c4fd4d1e3f2b2191be91717f8766e03cc9b62ea266f7000c57e10856e81e9"
+  sha256 = "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+}

@@ -1,0 +1,19 @@
+date = "2026-12-12T01:30:03Z"
+
+artifact aarch64 {
+  url    = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "6615d25868f6c06838d85421a7296a2898a7ef16b7db89618627b8260a6958b0"
+  sha256 = "8848770807b2a9916d644ab84353f6f897b00ed5f9607d9c06b00d24d48621ba"
+  size   = 28369580
+}
+
+artifact x86_64 {
+  url    = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "8197bf8c50978f1d4f9c848ed1bf00bd014b6852ac848089fc49c6707d75d213"
+  sha256 = "f497f5c9af88c45f2015683330d292939ede572283f86b11bf97102d221e0119"
+  size   = 30181931
+}

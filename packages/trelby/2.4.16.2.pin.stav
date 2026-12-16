@@ -1,0 +1,19 @@
+date = "2026-12-15T08:07:59Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Trelby-AppImage/releases/download/2.4.16.2%402026-12-15_1797322077/Trelby-2.4.16.2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "be00347d92cb360af385659bce14c33a190d3d822b3c685b0b7a0286ef2bb881"
+  sha256 = "e9d3c6715e532651a5d250af2f2cfa75f5a2fa17ce0ed7dff55e6b42230eb8f6"
+  size   = 52403379
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Trelby-AppImage/releases/download/2.4.16.2%402026-12-15_1797322077/Trelby-2.4.16.2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "c52f00b0f4d536e44df26207ccfbf87ca73a9516938adf92c0752aba01c9c731"
+  sha256 = "3df703eff8f0ff454e59c812d9fd0b69b6ba77171f9fa07a21ee702dba387935"
+  size   = 53396495
+}

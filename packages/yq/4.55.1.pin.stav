@@ -1,0 +1,34 @@
+date = "2026-12-13T04:23:40Z"
+
+artifact aarch64 {
+  url    = "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_arm64"
+  format = binary
+  abi    = static
+  blake3 = "e6e790ce19277ea5f829ab4910965b1c79d2fff89ae73ded2ee225bf0b5f22b9"
+  sha256 = "69d0349df0e6b6bcedc7261d4672c09169505fbbbce277e4a20dcec8ee7580e9"
+  size   = 14352544
+}
+
+artifact riscv64 {
+  url    = "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_riscv64"
+  format = binary
+  abi    = static
+  blake3 = "18b1206ffa7672b486c1d98a1e2063160c1ab588abb5304291500449c4f2c00c"
+  sha256 = "9d5bce52672bbe2c95592f4daa10cba7c09a215e8fdb21ee8bbfffa9d2b85d74"
+  size   = 13762720
+}
+
+artifact x86_64 {
+  url    = "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_amd64"
+  format = binary
+  abi    = static
+  blake3 = "adb108903bb8bbf1abb2e4ff540da797001d4d866dbb04dbcc1110a16b95f96a"
+  sha256 = "6e92be74575f4a03255b0aff9f7fcba37071a26c955387d4f62ca21ed4e190e9"
+  size   = 15515808
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/mikefarah/yq/439064596bab0d4438dd228ca58b94407165b37a/LICENSE"
+  blake3 = "e8c3398dda0bb0249465d0fa97f33051a81686a990c06d96f7b05f288f139a36"
+  sha256 = "697db34dabb21562fe84487a2ccd031fbd45382b89c2cbdec8ef31682c486040"
+}

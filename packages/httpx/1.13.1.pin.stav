@@ -1,0 +1,19 @@
+date = "2026-12-07T10:48:33Z"
+
+artifact aarch64 {
+  url    = "https://github.com/projectdiscovery/httpx/releases/download/v1.13.1/httpx_1.13.1_linux_arm64.zip"
+  format = binary
+  abi    = static
+  blake3 = "60f137a6b2eafcf2107f36760c50631723795c858a727b52be9aecff9ec855bb"
+  sha256 = "b31b6dab655705187cd739423125726f569286dbe11f320483e3352fa1a54e91"
+  size   = 16853233
+}
+
+artifact x86_64 {
+  url    = "https://github.com/projectdiscovery/httpx/releases/download/v1.13.1/httpx_1.13.1_linux_amd64.zip"
+  format = binary
+  abi    = static
+  blake3 = "95061c4e287188077de2adfe843adbee45500c71547297cc9ca3712ba79bae8e"
+  sha256 = "04c90929d8b20afec1ba859036beb86277cefa91e48adeff770137c9b37a9866"
+  size   = 18224257
+}

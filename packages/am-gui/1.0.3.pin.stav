@@ -1,0 +1,19 @@
+date = "2026-12-13T09:57:39Z"
+
+artifact aarch64 {
+  url    = "https://github.com/Shikakiben/AM-GUI/releases/download/1.0.3%402026-12-13_1797155857/AM-GUI-1.0.3-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "8c0aed20ad41a15a6ec00838a12845509486d43258b94275893143abd4e48d3a"
+  sha256 = "2226fc64d8415622b3667fa81a7e468951467ddc1bf0182deae02345e84ca1cb"
+  size   = 126185790
+}
+
+artifact x86_64 {
+  url    = "https://github.com/Shikakiben/AM-GUI/releases/download/1.0.3%402026-12-13_1797155857/AM-GUI-1.0.3-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "2cd4b8f0839007ae34fae7ab123a27c228c6dc6d79b97985d812b2b304a70bee"
+  sha256 = "53b885a0e003231e1bd7c28576eda6c4b3d0c9b4ba694d87c386690be18a06c2"
+  size   = 127069933
+}
