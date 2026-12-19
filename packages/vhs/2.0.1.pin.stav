@@ -1,0 +1,19 @@
+date = "2026-12-16T07:46:48Z"
+
+artifact aarch64 {
+  url    = "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_arm64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "b73e89bde1bafb4d31e082f6f5ad87b9855ad3f770f6c4a1793f3d62775fbc88"
+  sha256 = "40dd3f91461e95c20193bbec9b76089d1c164638a883e1cc9c83b588036f77a0"
+  size   = 6414692
+}
+
+artifact x86_64 {
+  url    = "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_x86_64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "7fcd5c0c0ad5b169a2969fdebebdf75746497556787bbd59f63d10cd89eea7f5"
+  sha256 = "3924d3e9fc9ae84704171475c4bc3d139a22b292025ed9d1c26dca1bd73ae9f2"
+  size   = 7049161
+}

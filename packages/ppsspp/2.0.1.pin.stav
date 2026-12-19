@@ -1,0 +1,19 @@
+date = "2026-12-16T20:55:29Z"
+
+artifact aarch64 {
+  url    = "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-v2.0.1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "9537cbad6614c418333b942dc061b6bd8c05c5ecc0ff2e8adf896b99586f7034"
+  sha256 = "8f054d3c4980435a08f313392c89ef344a936ae8685f11f187156a744391e688"
+  size   = 60957586
+}
+
+artifact x86_64 {
+  url    = "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-v2.0.1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "1b4c74fde9a7819114f5cad0adb6655d7c0aa23f9b4f029744c99a7fc9e90617"
+  sha256 = "410bb04b598ff084a469d9cd77885c1c03f190510e9b6875e6a4d9fecc534a78"
+  size   = 61146883
+}
