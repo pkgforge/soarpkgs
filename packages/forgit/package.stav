@@ -1,0 +1,27 @@
+name        = "forgit"
+description = "Unified CLI for GitHub, GitLab, Gitea, Forgejo, Bitbucket and SourceHut"
+homepage    = ["https://pratyay360.github.io/guides/forgit/"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, RevisionControl]
+
+update github { repo = "Pratyay360/forgit" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86_64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "forgit_Linux_#{upstream_arch(a)}.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      forgit  = "bin/forgit"
+    }
+  }
+}
