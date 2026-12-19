@@ -1,0 +1,19 @@
+date = "2026-12-17T20:07:35Z"
+
+artifact aarch64 {
+  url    = "https://github.com/Pratyay360/ensor/releases/download/0.5.0/ensor_Linux_arm64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "76afbdce558dcbefa227976245fedaa16ea31e294acf843c6d2335fd24f49f87"
+  sha256 = "e195faa3e99b1ce5b850de0dbacc1e0c95fc59cd04e1f3063a3ef65ce5d56fbd"
+  size   = 7992003
+}
+
+artifact x86_64 {
+  url    = "https://github.com/Pratyay360/ensor/releases/download/0.5.0/ensor_Linux_x86_64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "3d22a4db6960a0a12aae77a296e5a064444b263142f5736e19f5ee0f8d71f470"
+  sha256 = "92dc24fec61cf8021704590cd2a8db96eea714c210f4b5d5fc6ede8a31653fba"
+  size   = 8749531
+}

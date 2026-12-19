@@ -1,0 +1,28 @@
+name        = "ensor"
+description = "A fast, interactive CLI for finding and redacting secrets in your codebase"
+homepage    = ["https://github.com/Pratyay360/ensor"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Security, Development]
+repology    = ["ensor"]
+
+update github { repo = "Pratyay360/ensor" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86_64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "ensor_Linux_#{upstream_arch(a)}.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      ensor   = "bin/ensor"
+    }
+  }
+}
