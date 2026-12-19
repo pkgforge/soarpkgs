@@ -1,0 +1,16 @@
+date = "2026-12-18T00:45:24Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/download/v2.6.3%402026-12-18_1797554722/OpenCode-v2.6.3-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "59c9c84f1dc54d4f17f019c03b20f36ff4a4cdc11010d0c961d03858524843ed"
+  sha256 = "c87627014485ee3562f58b91a7ef235c049ee9fa77c1176c3145f072f9e3d2fa"
+  size   = 189529921
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/anomalyco/opencode/22691cd79e610249e5c3a2f1a971ea765c134dec/LICENSE"
+  blake3 = "b9b5cf1a3ecb2747d4ba8dfe1a57811f41a00d4ea0e8c88b8649782b85a70a20"
+  sha256 = "625f0f619133f89bbbb2abe37369613dfa1885eba1e50d02170deb62bb42cb6b"
+}

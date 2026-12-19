@@ -1,0 +1,19 @@
+date = "2026-12-16T21:45:37Z"
+
+artifact aarch64 {
+  url    = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_arm64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "ef8be8fef180b3e30e9c27fb03cfb552a2ac5c8d0ca6fd761f87aac6c829f911"
+  sha256 = "46bb1b078dc84ce817b6a14dc1eeb3e1d7c7e6c16f61a84b73ed8a2f4466df02"
+  size   = 13866349
+}
+
+artifact x86_64 {
+  url    = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_amd64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "c9440a58a583aa8c6b5e29673a6ecaf1545c6257250e504259b53da7a9a6e1de"
+  sha256 = "09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e"
+  size   = 15257291
+}

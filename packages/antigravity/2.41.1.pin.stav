@@ -1,0 +1,19 @@
+date = "2026-12-16T02:53:00Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Antigravity-AppImage/releases/download/2.41.1%402026-12-16_1797389578/Antigravity-2.41.1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "b98ded70c2b80fbef1aaa2f2328e602d3d3cd08f4ce7d10b5f7a38b4277ccfd5"
+  sha256 = "b97dc7a201d9a4b0fe4406aafa0d40570181cd380d7440cb1d0d3fae127929d2"
+  size   = 221544364
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Antigravity-AppImage/releases/download/2.41.1%402026-12-16_1797389578/Antigravity-2.41.1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "1468745cb9d126844f1e3683ea20bf98e94b6b89dcb7dcd7e4f2ef279baa18fe"
+  sha256 = "a5f811e22268a70109993bd0c963c21472e527bdb4d639346d25a7161b8edc2d"
+  size   = 230356956
+}
