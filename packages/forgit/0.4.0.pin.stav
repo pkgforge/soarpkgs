@@ -1,0 +1,19 @@
+date = "2026-12-17T07:57:42Z"
+
+artifact aarch64 {
+  url    = "https://github.com/Pratyay360/forgit/releases/download/0.4.0/forgit_Linux_arm64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "cd07e3cb4a42de700471f3556727ec3c18f286789f219918b888c41104fade16"
+  sha256 = "527be02dde60a0f63f9c310b1bcb9b5b9debeb4f15e043dd49b6376bc1c900c1"
+  size   = 4575289
+}
+
+artifact x86_64 {
+  url    = "https://github.com/Pratyay360/forgit/releases/download/0.4.0/forgit_Linux_x86_64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "130ad3bbffa6b2aa206510db15f4264687e8c0d4b05b1647b325196029ca47bf"
+  sha256 = "d2ff6dfe08817ab2f310405eac2bc28bd522133189281a9b6bf0fa37fe5eaeef"
+  size   = 5025550
+}
