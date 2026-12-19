@@ -1,0 +1,27 @@
+name        = "md2smd"
+description = "Markdown and SuperMarkdown converter for Zine"
+homepage    = ["https://github.com/light-cms/md2smd"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, TextTools, Utility]
+
+update github { repo = "light-cms/md2smd" }
+
+fn upstream_arch(a: Arch) -> Str = match a {
+  x86_64  => "x86_64"
+  aarch64 => "arm64"
+  _       => "#{a}"
+}
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "md2smd_Linux_#{upstream_arch(a)}.tar.gz"
+    install {
+      LICENSE = "LICENSE"
+      md2smd  = "bin/md2smd"
+    }
+  }
+}
