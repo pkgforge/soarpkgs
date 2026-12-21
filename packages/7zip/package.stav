@@ -22,7 +22,7 @@ for a in arches {
     asset = "*linux-#{upstream_arch(a)}*.tar.xz"
     install {
       "License.txt" = "License.txt"
-      "7zz"         = "bin/7zz"
+      "7zzs"        = "bin/7zz"
     }
     links {
       "bin/7z"  = "7zz"
