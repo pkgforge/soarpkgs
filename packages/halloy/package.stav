@@ -1,0 +1,12 @@
+name        = "halloy"
+description = "Unofficial AppImage of halloy that can work on any linux system [Maintainer=@nubesurrealista]"
+homepage    = ["https://github.com/pkgforge-dev/halloy-AppImage"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+
+update github { repo = "pkgforge-dev/halloy-AppImage" }
+
+artifact x86_64 {
+  arch  = x86_64
+  asset = "Halloy-#{self.version}-anylinux-x86_64.AppImage"
+}
