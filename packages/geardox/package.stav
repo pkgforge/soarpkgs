@@ -1,0 +1,17 @@
+name        = "geardox"
+description = "Unofficial AppImage of Geardox [Maintainer=@Link4Electronics]"
+homepage    = ["https://github.com/pkgforge-dev/Geardox-AppImage"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+
+update github { repo = "pkgforge-dev/Geardox-AppImage" }
+
+artifact x86_64 {
+  arch  = x86_64
+  asset = "Geardox-#{self.version}-anylinux-x86_64.AppImage"
+}
+
+artifact aarch64 {
+  arch  = aarch64
+  asset = "Geardox-#{self.version}-anylinux-aarch64.AppImage"
+}
