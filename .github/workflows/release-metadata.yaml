@@ -2,11 +2,11 @@ name: Release Metadata
 
 on:
   schedule:
-    - cron: '0 5 * * 1/3' # At 5:00am on Monday and Thursday
+    - cron: '17 */3 * * *' # Every three hours, away from the top of the hour
   workflow_dispatch:
     inputs:
       force:
-        description: 'Force regeneration of all metadata'
+        description: 'Publish even if the metadata inputs have not changed'
         type: boolean
         default: false
 
@@ -15,7 +15,50 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  changes:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      publish: ${{ steps.check.outputs.publish }}
+    steps:
+      - name: Compare package inputs with the last metadata release
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          set -euo pipefail
+          if [[ "$FORCE" == true ]]; then
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          tag=$(gh release list --repo "$GITHUB_REPOSITORY" --exclude-drafts --exclude-pre-releases \
+            --json tagName --jq 'map(.tagName | select(test("^[0-9]{8}[.][0-9]{6}$"))) | first // empty')
+
+          # Each directory's tree ID covers all its files, including additions
+          # and deletions. Two root trees suffice even for large package updates.
+          metadata_inputs() {
+            gh api "repos/$GITHUB_REPOSITORY/git/trees/$1" --jq '
+              .tree[] | select(.path == "packages" or .path == "maintainers.stav" or .path == "licenses")
+              | [.path, .sha] | @tsv'
+          }
+
+          if [[ -n "$tag" ]]; then
+            previous=$(metadata_inputs "$tag")
+            current=$(metadata_inputs "$GITHUB_SHA")
+            if [[ "$current" == "$previous" ]]; then
+              echo "No metadata inputs have changed since $tag. Skipping release."
+              echo "publish=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          echo "publish=true" >> "$GITHUB_OUTPUT"
+
   generate:
+    needs: changes
+    if: needs.changes.outputs.publish == 'true'
     strategy:
       fail-fast: false
       matrix:
@@ -74,7 +117,7 @@ jobs:
 
           for f in /tmp/output/*.json; do
             if [ -f "$f" ]; then
-              echo "=== $(basename $f) ==="
+              echo "=== ${f##*/} ==="
               jq '.packages[0:2]' "$f" 2>/dev/null || cat "$f"
             fi
           done
@@ -96,7 +139,7 @@ jobs:
           done
 
           echo "=== SDB files generated ==="
-          ls -lah *.sdb 2>/dev/null || echo "No SDB files"
+          ls -lah -- *.sdb 2>/dev/null || echo "No SDB files"
 
       - name: Compress outputs
         run: |
@@ -173,7 +216,7 @@ jobs:
           fi
 
           echo "=== Signatures ==="
-          ls -lah *.sig
+          ls -lah -- *.sig
 
       - name: Create release
         env:
@@ -201,8 +244,8 @@ jobs:
 
           for f in /tmp/artifacts/*; do
             if [ -f "$f" ]; then
-              size=$(ls -lh "$f" | awk '{print $5}')
-              echo "| $(basename $f) | $size |" >> /tmp/release_notes.md
+              size=$(du -h --apparent-size -- "$f" | cut -f1)
+              echo "| ${f##*/} | $size |" >> /tmp/release_notes.md
             fi
           done
 
@@ -212,8 +255,9 @@ jobs:
           *This release was generated automatically.*
           EOF
 
-          # Create the release
+          # Tag the exact revision indexed, even if main advanced during the build.
           gh release create "$VERSION" \
+            --target "$GITHUB_SHA" \
             --title "Metadata $VERSION" \
             --notes-file /tmp/release_notes.md \
             --repo "${{ github.repository }}" \
