@@ -1,0 +1,22 @@
+name        = "stav"
+description = "A statically typed, eager and total configuration language"
+homepage    = ["https://stav.qaidvoid.dev"]
+license     = "MIT OR Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development]
+
+update github { repo = "laft-linux/stav" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "stav-#{a}-linux.tar.xz"
+    install {
+      "LICENSE-APACHE" = "LICENSE-APACHE"
+      "LICENSE-MIT"    = "LICENSE-MIT"
+      stav             = "bin/stav"
+    }
+  }
+}

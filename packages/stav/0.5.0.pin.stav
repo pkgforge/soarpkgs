@@ -1,0 +1,19 @@
+date = "2026-12-21T14:25:31Z"
+
+artifact aarch64 {
+  url    = "https://github.com/laft-linux/stav/releases/download/v0.5.0/stav-aarch64-linux.tar.xz"
+  format = binary
+  abi    = static
+  blake3 = "afe6d568ce2a347ef6e7b15ae8402b7494ff6110f1442f885a44734d80b848cf"
+  sha256 = "e82c053e8f40c5d77509a2153a7fd8a368141f812df2975c9fc12b19fa302828"
+  size   = 2699604
+}
+
+artifact x86_64 {
+  url    = "https://github.com/laft-linux/stav/releases/download/v0.5.0/stav-x86_64-linux.tar.xz"
+  format = binary
+  abi    = static
+  blake3 = "64d55d703280ed5588488a5d302c914806778cbe9adcba807879ef05fb8c2c47"
+  sha256 = "53f22fdf6714e9f8043c3fcab88b5f2e79e8d1d820520931863fcbe9724c773f"
+  size   = 3141204
+}
