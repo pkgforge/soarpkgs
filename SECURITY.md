@@ -1,12 +1,12 @@
 ### Security Policy
-We at PkgForge take [security very seriously](https://docs.pkgforge.dev/repositories/soarpkgs/security).<br>
-If you have found a valid vulnerability in our code, workflows or the SBUILDs, please report it at your earliest convenience.
+We at PkgForge take [security very seriously](https://pkgforge.qaidvoid.dev/repositories/security).<br>
+If you have found a valid vulnerability in our code, workflows or package recipes, please report it at your earliest convenience.
 
 ### Reporting a Vulnerability
 Please use one of the following channels to report it to us:
 - [Create an Issue](https://github.com/pkgforge/soarpkgs/issues/new) (Use this option only if public reporting will NOT compromise our current security posture)
-- [Contact Us](https://docs.pkgforge.dev/contact/chat) (Select this method if public disclosure could negatively impact our security posture)
-- [Reach out to the Team Members](https://docs.pkgforge.dev/orgs/readme/people) (Opt for this if you require the most private and confidential communication channel)
+- [Report Privately](https://github.com/pkgforge/soarpkgs/security/advisories/new) (Select this method if public disclosure could negatively impact our security posture. Only maintainers can see the report)
+- [Contact Us](https://pkgforge.qaidvoid.dev/about#contact) (If you have questions or cannot use GitHub)
 
 ### Expectations
 - We assess vulnerabilities using the [CVSS framework](https://www.first.org/cvss/calculator/4.0).
