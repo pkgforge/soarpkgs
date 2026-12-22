@@ -1,0 +1,19 @@
+date = "2026-12-21T16:43:00Z"
+
+artifact aarch64 {
+  url    = "https://github.com/rafatosta/zapzap/releases/download/7.5.3/ZapZap-7.5.3-linux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "c765f62062865306fa813ec7cd4e06e6a5808b09f337fcf71e58ad450ae819d9"
+  sha256 = "2d9d13b3cefdef2ddb0c871258003a58a1ab0c3c223b2880039eb82e604bbf03"
+  size   = 201565336
+}
+
+artifact x86_64 {
+  url    = "https://github.com/rafatosta/zapzap/releases/download/7.5.3/ZapZap-7.5.3-linux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "8abb7fef5e26265a914c6a039c2e0b6f974a418f29ee32ab2d454d9627b0eedb"
+  sha256 = "8c9496f4c61d0a28485c09ceafbd7ad74d6aefd87f85f69dbdb953fca2ebdbc8"
+  size   = 211195599
+}

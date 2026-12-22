@@ -1,0 +1,28 @@
+date = "2026-12-21T18:40:56Z"
+
+artifact aarch64 {
+  url    = "https://github.com/schollz/croc/releases/download/v11.7.5/croc_v11.7.5_Linux-ARM64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "e173627f9f60bffd7be3958c7c8dbd265803f355d2a420edfd7a0cab0df653bd"
+  sha256 = "13d0615e70d641f985453e5f376590f2a72737e2ed90b10e5e6b93cea3b1cea0"
+  size   = 11825190
+}
+
+artifact riscv64 {
+  url    = "https://github.com/schollz/croc/releases/download/v11.7.5/croc_v11.7.5_Linux-RISCV64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "8f0e6dca3fa0602fe4a5c56c5287dfe7807ab9ce5e9a2f435e5975ad3041fa60"
+  sha256 = "d7cd42b59e90f90a79419e48c4b1a27803c15d49f55961821e071c4d750a441a"
+  size   = 12313002
+}
+
+artifact x86_64 {
+  url    = "https://github.com/schollz/croc/releases/download/v11.7.5/croc_v11.7.5_Linux-64bit.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "e2117d279de09a452c4e6217c258ab466c013c63a7e64d3ac7ff1b459715bb2a"
+  sha256 = "ae26116c1d1ab787b976d34bdf1c44e7f13d07552015c1553146ed956e80282d"
+  size   = 13095521
+}

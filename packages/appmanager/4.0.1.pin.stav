@@ -1,0 +1,19 @@
+date = "2026-12-21T21:49:26Z"
+
+artifact aarch64 {
+  url    = "https://github.com/kem-a/AppManager/releases/download/v4.0.1/AppManager-4.0.1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "c8901c417bbd6cfdd5a400a973087e2fa4d2484970038defdd1a0efc75135f8d"
+  sha256 = "222a5c1dd5f0d2ca62a943bea320461b634b22063dd1e6845cadff9fcf77a69f"
+  size   = 37852575
+}
+
+artifact x86_64 {
+  url    = "https://github.com/kem-a/AppManager/releases/download/v4.0.1/AppManager-4.0.1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "c4876dcb5859a0f2b7a6e0c371ae98cd436434e681d3943a1bd42e3046a101ef"
+  sha256 = "2b881693aad21347ebed746dd29382bed94a61e5c0ac8b51adecce574c25464b"
+  size   = 38587095
+}
