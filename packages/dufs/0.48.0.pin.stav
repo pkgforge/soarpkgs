@@ -1,0 +1,25 @@
+date = "2026-12-22T01:07:01Z"
+
+artifact aarch64 {
+  url    = "https://github.com/sigoden/dufs/releases/download/v0.48.0/dufs-v0.48.0-aarch64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "b18ad0d27a4ddbd92fa31465edb7712e8f029f63fbd4f57fc1a7179eae4648e9"
+  sha256 = "582e522d84c0570b4f61b5eeeab6cbc85cedc08929c8209329db0bfc39aa59c8"
+  size   = 2189594
+}
+
+artifact x86_64 {
+  url    = "https://github.com/sigoden/dufs/releases/download/v0.48.0/dufs-v0.48.0-x86_64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "a3079f07266ebfed3d7faeb5c7c693b58648829bf6c7c87a8556102fdc723347"
+  sha256 = "a767f6fe118d61e73cffdf32108d9a9688d4f3286ed215c4e32ed4ceb71b20be"
+  size   = 2347643
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/sigoden/dufs/8ea0cd1a5c5a795273ff71a1d69262bb917dcd1c/LICENSE-MIT"
+  blake3 = "7df2c08e3dbbb7808876e1abcc3ae982c07b49d1e0d6fa8f44137a96f02752da"
+  sha256 = "4623d04ec401ec83c94b935d75d8b4329e860580e91ed777ef03a0aa3b31bb04"
+}

@@ -1,0 +1,19 @@
+date = "2026-12-21T16:58:55Z"
+
+artifact aarch64 {
+  url    = "https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0-linux-aarch64.tar.xz"
+  format = binary
+  abi    = static
+  blake3 = "eec455c459f287580d8f5ced7a577eec77db485e07b13f4fffd1162a8ffe05e3"
+  sha256 = "9565abfb3c873a542728ff9a2f9748971c9067d67362f4280fa86ae62502c5d6"
+  size   = 2962040
+}
+
+artifact x86_64 {
+  url    = "https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0-linux-x86_64.tar.xz"
+  format = binary
+  abi    = static
+  blake3 = "bdabdb103849b6cae38d055589185533f1d148341b8d89b9d9d6041f60b6cd5a"
+  sha256 = "32c1128e4d1c1549b2309bce6aeda0019ecb7edb0bd0218073a6e617e094e58f"
+  size   = 3263384
+}

@@ -1,0 +1,19 @@
+date = "2026-12-21T16:53:39Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/QOwnNotes-AppImage/releases/download/26.12.10-1/QOwnNotes-26.12.10-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "049e7ac31d09673558e35db819058bcebccc76a1cbc9f47995cc4b3476628c2c"
+  sha256 = "459af76c763b43a0356a4935a94f8312d4ac8b0e7584ca287a7e8ece089654bd"
+  size   = 58064344
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/QOwnNotes-AppImage/releases/download/26.12.10-1/QOwnNotes-26.12.10-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "a01c32f96c1bbab6e74027846be49989824d2187c5738d388c669ccf760e28dd"
+  sha256 = "ee0a02037ded75fa285e4eb22ff2f2ba1aa79a2fc4f90b2e16c34151c6fc6fd8"
+  size   = 58185375
+}
