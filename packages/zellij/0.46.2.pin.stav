@@ -1,0 +1,25 @@
+date = "2026-12-23T09:49:36Z"
+
+artifact aarch64 {
+  url    = "https://github.com/zellij-org/zellij/releases/download/v0.46.2/zellij-aarch64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "a63649018170b895d077ce47a82924ed952ab22b05b4fdfdcf05173e28191bfd"
+  sha256 = "41684daf7323b9912507081ad39b25217a255d2e0113e65da6f04c8b33143d76"
+  size   = 35845044
+}
+
+artifact x86_64 {
+  url    = "https://github.com/zellij-org/zellij/releases/download/v0.46.2/zellij-x86_64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "424db7495d03389e2dcb08c0017606d2f67767b301e74a9ba3f43ab3991c59ff"
+  sha256 = "f2b958c18cbb44dd05b6bc470e49fa96e1e20954de2b7c6436f9e8f2afc0e838"
+  size   = 36949097
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/zellij-org/zellij/f9f665b2fd9246c91a6071ac755ba2aca4de28fe/LICENSE.md"
+  blake3 = "abe82cab72f0ccdd07ed65fcfafa914cde35bedc370392d5d39be7a83709f85d"
+  sha256 = "9aa6c363b18a48eeecbffe13ff390c76ede2c90eb37ba17dfbbaffc42892d87d"
+}

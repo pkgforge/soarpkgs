@@ -1,0 +1,19 @@
+date = "2026-12-22T18:47:09Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/opencode-cli-AppImage/releases/download/v2.6.7%402026-12-22_1797965227/opencode-v2.6.7-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "1bf4a315cfd7dc3481af6d8e8be30a46b2620e8f53e617b7b59cf7f595ea520a"
+  sha256 = "0b8211436b14604012b86cebef86ee303ffdc3899634b11f73ec0f415ebe822f"
+  size   = 113130668
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/opencode-cli-AppImage/releases/download/v2.6.7%402026-12-22_1797965227/opencode-v2.6.7-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "2e4aeba2aaedafee5484ef1a96f18658e2d4f6933dd94b0c4c636e8246aa6705"
+  sha256 = "5ccdc8105581f5ba4144f5a3c90d165a5f1106b397ab620cd545646c83f036ef"
+  size   = 116397474
+}

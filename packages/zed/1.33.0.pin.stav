@@ -1,0 +1,19 @@
+date = "2026-12-22T18:40:42Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Zed-AppImage/releases/download/v1.33.0%402026-12-22_1797964840/Zed-v1.33.0-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "27a4913cc1eeb4508111b749c272e4d8812c0a8277bbd669a1ca480e7d0c8eff"
+  sha256 = "a1c11573686f3822a969cfe11b511dbc33416f837895ba059c63b564b2510708"
+  size   = 97933881
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Zed-AppImage/releases/download/v1.33.0%402026-12-22_1797964840/Zed-v1.33.0-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "8f9619822d2f989de207429704fa6dbd9919a5062762dc929f6111df22aa61a3"
+  sha256 = "cad973191a04afb5320dd8393a98d83bf9d138bc073390c7be7208bdc2a49e5e"
+  size   = 100052983
+}

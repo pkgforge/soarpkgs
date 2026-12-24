@@ -1,0 +1,19 @@
+date = "2026-12-22T18:56:05Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced/releases/download/26.12.0-2%402026-12-22_1797965763/Kdenlive-26.12.0-2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "2a3e9b01ff84265c62d738ba7ef6769ff47c1a5e968071f02b297d09e7f5a688"
+  sha256 = "842a42daf3305cf0d76fccefeba1c94a6093795a1ed5829067f4a9d55325f89a"
+  size   = 176349661
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced/releases/download/26.12.0-2%402026-12-22_1797965763/Kdenlive-26.12.0-2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "f79646411a4d71a20f85ba8ac1dcb491b853139662303bb6db04e28aa152973d"
+  sha256 = "1884955b81266a4b1b21ee2b80bf896112f6f4a1d23a58fd4633d55e04f22c42"
+  size   = 200822633
+}

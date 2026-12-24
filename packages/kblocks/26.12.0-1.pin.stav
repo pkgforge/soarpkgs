@@ -1,0 +1,19 @@
+date = "2026-12-22T18:48:08Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/KBlocks-AppImage/releases/download/26.12.0-1%402026-12-22_1797965286/KBlocks-26.12.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "b8ac58d4ad88c51c205fe9fad0495f8da65c976a8fb1bc5a3a9b466ca6deb11a"
+  sha256 = "44caedc21141e173105d623162e1b5c9099019ffa2b3257e977d8e6c0129ea0f"
+  size   = 56875536
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/KBlocks-AppImage/releases/download/26.12.0-1%402026-12-22_1797965286/KBlocks-26.12.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "d4ab43f4e5d115958d747f05cdc2c54149e0f52d2a5fa5d526392310d0c8e73a"
+  sha256 = "b692f5615751e08c98c6a9a1ef92cc66fd521e2b1c5d93c646b1c5aff52002da"
+  size   = 56848612
+}

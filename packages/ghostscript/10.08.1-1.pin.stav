@@ -1,0 +1,19 @@
+date = "2026-12-22T18:54:36Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Ghostscript-AppImage/releases/download/10.08.1-1%402026-12-22_1797965675/gs-10.08.1-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "6c23f43329bcd4d3893fd4534b7b1eee19a7102b1c3ee01d935b64fa1eb5b7f8"
+  sha256 = "bbb6eaf33f3bdb092093d374b3401dfff722066422a32a4ab8fc954ff0cb17ea"
+  size   = 33985081
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Ghostscript-AppImage/releases/download/10.08.1-1%402026-12-22_1797965675/gs-10.08.1-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "d83ba71865139567969fbb6c405573d5d15f27505c7d29fc072e6dcca819ccb6"
+  sha256 = "0a0a1b974f3e33397a8332b58c843f7d7acb7df78f89b1c5614f78f35b6803c2"
+  size   = 34931368
+}

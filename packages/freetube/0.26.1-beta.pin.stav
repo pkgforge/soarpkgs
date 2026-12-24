@@ -1,0 +1,19 @@
+date = "2026-12-22T18:54:40Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/FreeTube-Appimage-Enhanced/releases/download/0.26.1-beta%402026-12-22_1797965679/FreeTube-0.26.1-beta-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "6249ab07d53aebf64834c39512708bf6cc5a1d53433f667fccb9e64765f2250d"
+  sha256 = "3295b0442ea9d4b6b9ddc435641e125529894b160d3f9e4d2946ceab73eebaaa"
+  size   = 135739291
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/FreeTube-Appimage-Enhanced/releases/download/0.26.1-beta%402026-12-22_1797965679/FreeTube-0.26.1-beta-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "6f93e9f14d677d95b873103b71d15a61507b287bdcefcb4221c4d9655fca23d0"
+  sha256 = "63af9ae98459e826fd8c9e3e24cb5895e684f1db3b2344162417d5b528343b3c"
+  size   = 135705652
+}

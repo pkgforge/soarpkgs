@@ -1,0 +1,19 @@
+date = "2026-12-22T18:28:17Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/xemu-AppImage-Enhanced/releases/download/0.8.141%402026-12-22_1797964095/xemu-0.8.141-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "03a480a9c21eba543b28fc5c679934badc58de7b5b777108b150c59ba68be0e0"
+  sha256 = "1f72c09c557e37d227053b3814ead58d1602a2307869c5d125cc65e902487bb8"
+  size   = 39392606
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/xemu-AppImage-Enhanced/releases/download/0.8.141%402026-12-22_1797964095/xemu-0.8.141-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "d2490f726d210488613503f3363e7cc61827f833aee62ecbe4b67f7e4128f9d6"
+  sha256 = "512fefe563d80072c5070a5f95e91ef6eab1e3e296ff57ad5b0712b608712b4e"
+  size   = 38133917
+}

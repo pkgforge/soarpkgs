@@ -1,0 +1,19 @@
+date = "2026-12-22T18:50:10Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Warpinator-AppImage/releases/download/2.0.10-1%402026-12-22_1797965408/Warpinator-2.0.10-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "2149962bc0dc1c0592889a8b1f0bdb351c4bf7761e4807152bb8c4d557695ea1"
+  sha256 = "4cb16f6b89cbaefa7163492455e98fcf2ebe5b28f82056689f68fcc081c1148a"
+  size   = 54055549
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Warpinator-AppImage/releases/download/2.0.10-1%402026-12-22_1797965408/Warpinator-2.0.10-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "8e570e75f4a1a7432c6297c3db969864356a64d4c65f7c63a739e6de9d394d91"
+  sha256 = "87c38b26aabae903c7b0ae3f4c106d62e93d1e5ceffd558b93ab26833ef0283c"
+  size   = 54362908
+}

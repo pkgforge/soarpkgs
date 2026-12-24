@@ -1,0 +1,19 @@
+date = "2026-12-22T18:38:47Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced/releases/download/1.6.13.1%402026-12-22_1797964725/ClownMDEmu-1.6.13.1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "e7b1a42bda30a9c79afff20967aef8f22ff78aa197f23d7a356ecc40d817b51d"
+  sha256 = "17768470b6211e6711550fc7033f16b21e5e57d2ef88f3c6b768a6e7585de958"
+  size   = 21750918
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced/releases/download/1.6.13.1%402026-12-22_1797964725/ClownMDEmu-1.6.13.1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "e78be0809c6aa5a6e966a03997b8045dc6d7a5a701e0be3343e72df49e9f8a9d"
+  sha256 = "580fd1a9b28af814bb9238aaab2933d5545f11d0bf968d0d4be3a8174e1f176c"
+  size   = 22369864
+}

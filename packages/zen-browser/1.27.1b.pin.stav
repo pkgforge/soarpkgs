@@ -1,0 +1,25 @@
+date = "2026-12-23T14:39:03Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Zen-Browser-AppImage-Enhanced/releases/download/1.27.1b%402026-12-23_1798036741/Zen_Browser-1.27.1b-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "be5c16ec3fd2f1d7bc8069f7e088226cc86efc81268cacd58a4af770f6227a2e"
+  sha256 = "865da8bc702eea175b44d9e5423a6f9bca7041506c1617c8f3e1a9a4aa55f90c"
+  size   = 210588542
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Zen-Browser-AppImage-Enhanced/releases/download/1.27.1b%402026-12-23_1798036741/Zen_Browser-1.27.1b-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "05ed5c37c56b257ca299bd65d155daded29c52157a22254dbab54bdce3a2341a"
+  sha256 = "35e90db108b54e4c27cd8a9cb0550f155ea4ab20067637c0552bdddb96e04277"
+  size   = 233133846
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/zen-browser/desktop/77ebce8eda35a5ee6ce422364bdb8511f6cca5fe/LICENSE"
+  blake3 = "ed34dd6906ef62c3aefacd0e9f430bc69b56b203884fba1d33d3f9aec4bca120"
+  sha256 = "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30"
+}

@@ -1,0 +1,34 @@
+date = "2026-12-23T15:36:28Z"
+
+artifact aarch64 {
+  url    = "https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-arm64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "0c8350c304b60502b3499a62bb36e2fedf5caf79e2b54ca3e9f85b891653434d"
+  sha256 = "7810d7067bf5d237872b6023a6da9541d21fc054a4910a478b216bab849c0a43"
+  size   = 11052818
+}
+
+artifact riscv64 {
+  url    = "https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-riscv64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "42d87fe39245d5cd731ad36390f47ae4f6737827e61fcd0321c5e075dbfdbb26"
+  sha256 = "4c7bf9c36a202a33ad5ef1cedcda8f9148f2fc33cb5cb40ccd20e3a7ef35f8c7"
+  size   = 11505335
+}
+
+artifact x86_64 {
+  url    = "https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-amd64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "07b6b379e0d05c5bec28dbd054bee7669fe4941f82ae18b8a02f716315ae7963"
+  sha256 = "95ca9df6e7f87f0ead6408a4394078bc15df10ac3c7dee694ff09fd36a8ea343"
+  size   = 12333112
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/containerd/nerdctl/7eeafa7b35f57b17874c77c7fe84d092987766a0/LICENSE"
+  blake3 = "83cb3a2fcf829b6138e095b083016c34ddcdfa07b68d38782722c14fcf85ace6"
+  sha256 = "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+}

@@ -1,0 +1,19 @@
+date = "2026-12-22T18:40:36Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/download/983210661%402026-12-22_1797964834/SheepShaver-983210661-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "298ddf9e02e45a0bec55d4b588d9e3232be0c6f64edf312a07332b9ebf06945e"
+  sha256 = "a8a348d1e9f95c574eedea904261af51b791368effbd40dd0b2e83307866fac0"
+  size   = 28575001
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/download/983210661%402026-12-22_1797964834/SheepShaver-983210661-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "b6cc1fb88ea7c002051c4a46afab512b9ddf31b134b16a2301c8a84cfcbccc79"
+  sha256 = "b5452a15c0ee936a898ef8ec2ebd5feee1ce6a459f91beaa70de9bb64e5230f9"
+  size   = 29299313
+}

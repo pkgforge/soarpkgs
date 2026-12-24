@@ -1,0 +1,25 @@
+date = "2026-12-22T18:58:57Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/OCRmyPDF-AppImage/releases/download/17.15.1-1%402026-12-22_1797965936/ocrmypdf-17.15.1-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "bae78e87d8fc45f01aa4c093702edf6dead19dda4080f7e80a59eb911a969c44"
+  sha256 = "789b62ca336a3c173c667d16e293773ed01a4295c90e909754893afde30789d8"
+  size   = 82598248
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/OCRmyPDF-AppImage/releases/download/17.15.1-1%402026-12-22_1797965936/ocrmypdf-17.15.1-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "63d7f68264b331275926b845c3846a6e0ee0c821a9fba150c626d5721013a4a9"
+  sha256 = "6ba92806a4085fb755bdca239c7b1700760cde75162f5e073e6af1d84304acdb"
+  size   = 85285025
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/ocrmypdf/OCRmyPDF/bb4ae650199959ad6d833340464a1f33e4c69a1f/LICENSE"
+  blake3 = "926c4fd4d1e3f2b2191be91717f8766e03cc9b62ea266f7000c57e10856e81e9"
+  sha256 = "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+}

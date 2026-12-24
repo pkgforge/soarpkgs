@@ -1,0 +1,19 @@
+date = "2026-12-22T18:52:53Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/anki-AppImage/releases/download/26.11-2%402026-12-22_1797965572/Anki-26.11-2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "318483c0f68c606b16edc9137af2826da614837528aece53a4e649cde1b3d6e6"
+  sha256 = "6bead18c5cf8aaec9c93b7fc22cb9444d43de8575a0cbdb869548b75cf19fe09"
+  size   = 179513605
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/anki-AppImage/releases/download/26.11-2%402026-12-22_1797965572/Anki-26.11-2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "d82d2783f1fa1414c478c2948a1194417ef67482a271e832ff4a6546a5b19ba7"
+  sha256 = "2bd3d8f10474d2e38d1216c3e22de42bf9ec03036bf0b6a15c35c06787a1d1c4"
+  size   = 185352191
+}

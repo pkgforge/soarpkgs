@@ -1,0 +1,25 @@
+date = "2026-12-22T18:53:49Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/WhatSie-AppImage/releases/download/6.3.0%402026-12-22_1797965627/Whatsie-6.3.0-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "30a972e335c20156175e89e9284af48fba77f37c488c08301e61ec39573d7858"
+  sha256 = "5dfede9acbcb1040340771d5fcd395827460eea75164ec51077353e500647137"
+  size   = 168378684
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/WhatSie-AppImage/releases/download/6.3.0%402026-12-22_1797965627/Whatsie-6.3.0-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "2d95a8dc2824a24ce18037dadeb99257fe4382ddea8143c0a966bbcbe467616b"
+  sha256 = "4ee30a4d9ae502fa847b1a82de13e42898b0f7a2dfe42850ce52017d0750f4a4"
+  size   = 178318723
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/keshavbhatt/whatsie/fa2f1dd07693a7688c9d69fe52380fdfe43b4fe2/LICENSE"
+  blake3 = "3693ee9d60f6da566a566f292cfd3db84df5e334180a33d36a9dfb56a3c788f5"
+  sha256 = "ac83aa3a8e087039c597c1c9a485b4bcbaa44c044f3bbfa84ddbd149625a8432"
+}

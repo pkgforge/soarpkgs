@@ -1,0 +1,19 @@
+date = "2026-12-22T18:55:51Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Knights-AppImage/releases/download/26.12.0-1%402026-12-22_1797965749/Knights-26.12.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "3922a99c30721bc269bcbb32c81b1f35212c69847c5f8501002a839780ae26b2"
+  sha256 = "67d28fe7c470d1bbd5b0461935d06b72a3c3410b9d4bd49525d4ea947a03d325"
+  size   = 65050197
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Knights-AppImage/releases/download/26.12.0-1%402026-12-22_1797965749/Knights-26.12.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "67bfdf0672cb23f11b9cfb75e84d57abfc781de327dc3f44847801f845cc22db"
+  sha256 = "c5a2fc212a154445e72f9025946f086870ba601c8bbd33a554cf4df66b456c72"
+  size   = 65067227
+}

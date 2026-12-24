@@ -1,0 +1,19 @@
+date = "2026-12-22T18:45:54Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Cine-AppImage/releases/download/v1.9.4%402026-12-22_1797965152/Cine-v1.9.4-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "5b5ddff93d0789e65d73fe064793424d83245c8e9794d74bff9bc4025342500f"
+  sha256 = "c5ef62683216359885f6aa620a9990fca3852aceadcc6722836d5a238dbb7432"
+  size   = 81412472
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Cine-AppImage/releases/download/v1.9.4%402026-12-22_1797965152/Cine-v1.9.4-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "0da84d63e0d057ab18daf0f0b4fa9ccef0318b036186e616ffb585d751eb400f"
+  sha256 = "1f444babb91875fe740c998ba9c9df06e59d12780845f1fea02ef90698798f0e"
+  size   = 84701012
+}

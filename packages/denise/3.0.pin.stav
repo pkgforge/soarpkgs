@@ -1,0 +1,19 @@
+date = "2026-12-22T18:34:50Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Denise-AppImage/releases/download/3.0%402026-12-22_1797964489/Denise-3.0-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "1711865a3df0c662b35059a4d968465d67b9cbde8db5d4629ade9cc6b74609d2"
+  sha256 = "a6f314599593b7b7e7cfe12219beaafdac027ce521cacb5021538f8aa61987c8"
+  size   = 44938838
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Denise-AppImage/releases/download/3.0%402026-12-22_1797964489/Denise-3.0-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "8c0ae8db8c1c350f1b6e55faebc544c630eddfdcc628567c53bc139454329c3e"
+  sha256 = "4ec56b74bb6b37b706d5b7a6159cd78be9ee8bf5cd9d25baaf2ca08e964256c8"
+  size   = 46039562
+}

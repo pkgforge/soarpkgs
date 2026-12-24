@@ -1,0 +1,19 @@
+date = "2026-12-22T18:48:35Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Webcamoid-AppImage/releases/download/10.0.0-2%402026-12-22_1797965313/Webcamoid-10.0.0-2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "28b5662d5f7e7e4b79fb0ea6a3d765f304efea4dcb281d36d20ae7a754945631"
+  sha256 = "085107e54cee658f5c2ef0e304719d17f030966924225d99fd43af08d5bacede"
+  size   = 108366618
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Webcamoid-AppImage/releases/download/10.0.0-2%402026-12-22_1797965313/Webcamoid-10.0.0-2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "a5d052e427e33e503fd62557740fff8d2a080d37ffe2ed971fc7827367cee3cc"
+  sha256 = "8e3eff998946aa781cd5e61b6f8fb56fdab3d47720a2f2049dd3e7360f711ab9"
+  size   = 111701373
+}

@@ -1,0 +1,19 @@
+date = "2026-12-22T18:51:20Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Audacity-AppImage-Enhanced/releases/download/3.7.9-2%402026-12-22_1797965479/Audacity-3.7.9-2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "b90637a65c59034000efb273d8f15ba4482106c00ba3b6791cf59a7d2f3ac584"
+  sha256 = "1001ce6c61b70642d3a3e35449a1036add426ddfec82f4bd8077fd257f9b72d0"
+  size   = 47801999
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Audacity-AppImage-Enhanced/releases/download/3.7.9-2%402026-12-22_1797965479/Audacity-3.7.9-2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "edeb541fa52dbeb97717bd51d3e01b9fb5420718680857851e0d84cb0f8ed8d6"
+  sha256 = "856fe409b993d028273e22dcd79b7912491067a1408a03fcab9f5f23ba7289e1"
+  size   = 47704542
+}

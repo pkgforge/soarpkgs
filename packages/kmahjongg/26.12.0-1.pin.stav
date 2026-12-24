@@ -1,0 +1,19 @@
+date = "2026-12-22T18:48:23Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/download/26.12.0-1%402026-12-22_1797965301/KMahjongg-26.12.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "6f1e7cc4842d6df95db4f24331bdd767de0bb6446b02a7f4199f5364aa4c7c34"
+  sha256 = "bf95dccb8e6440c46f7d8cd4a9a4a411e7b4d240fb5fdf4375dff7a23feba8ca"
+  size   = 56745508
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/download/26.12.0-1%402026-12-22_1797965301/KMahjongg-26.12.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "532af0a628ec35d320f1cd8f76906e8d0f8392d6492c504657da0a8ca69a29c0"
+  sha256 = "92a5874d7c8995014052006dd0358f09a4a2505a1f7a8d354c2cd08a0abb6077"
+  size   = 56687714
+}

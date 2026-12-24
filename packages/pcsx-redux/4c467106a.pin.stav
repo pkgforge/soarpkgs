@@ -1,0 +1,19 @@
+date = "2026-12-22T18:46:09Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/download/4c467106a%402026-12-22_1797965168/PCSX-Redux-4c467106a-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "bbf1add6adffea5ef2772d4f10d8fae02d3e7b94066c5e0ed446dd668fe98bc1"
+  sha256 = "e3c67304fdb80c00ef7a19a66d03ef73985066b5568e0a21d676898a6cc4114a"
+  size   = 66756853
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/download/4c467106a%402026-12-22_1797965168/PCSX-Redux-4c467106a-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "cb836660fff832d9cee94f68cda75c21aaff7d243114de9665e519acd61dfba2"
+  sha256 = "da0fce570b5ee6efa26c74872cccbe1126fe9afdd660aea16f202dc713923152"
+  size   = 68436230
+}

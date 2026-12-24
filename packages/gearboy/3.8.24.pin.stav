@@ -1,0 +1,19 @@
+date = "2026-12-22T18:48:52Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Gearboy-AppImage/releases/download/3.8.24%402026-12-22_1797965330/Gearboy-3.8.24-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "9dff2f1c2c84ce4a84da7815d782443c1782266a8d6a0a612cb504b8d6be35d7"
+  sha256 = "ca7c11c55a46e1a17c0083add6e3a266371ffbbc48b48cbf1b17a8aede40df44"
+  size   = 18492762
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Gearboy-AppImage/releases/download/3.8.24%402026-12-22_1797965330/Gearboy-3.8.24-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "84f4f5a9c1145f3d908003b77b8625fb7e2ca257efa5e3e6c529ff768d328de2"
+  sha256 = "1c74487c78a4f0da520ce57903ee8ebe2a64379b9d52382c4193796551400056"
+  size   = 19100451
+}

@@ -1,0 +1,19 @@
+date = "2026-12-22T18:35:57Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Tokodon-AppImage/releases/download/26.12.0-1%402026-12-22_1797964555/Tokodon-26.12.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "a4f2cb013f71f4301f4fba853579c554c2d2116e34e81bd116d8d086d00ec93b"
+  sha256 = "220511916a7bc805f0b19a1aee0a98a68f85740ab5deae76d33f0fdbb443f316"
+  size   = 175647795
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Tokodon-AppImage/releases/download/26.12.0-1%402026-12-22_1797964555/Tokodon-26.12.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "0fd1753c655f504a6522cf8bc723dae6a129199e7b7a8a0f34993c6e23ccf56e"
+  sha256 = "a2fa8a0e37350f4f28f66029e15ed9e465729532472dbcb93acda1cbf21b451c"
+  size   = 181222035
+}

@@ -1,0 +1,19 @@
+date = "2026-12-23T03:20:25Z"
+
+artifact aarch64 {
+  url    = "https://github.com/OpenTubeX/OpenTubeX/releases/download/v0.39.1-beta/opentubex-0.39.1-beta-arm64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "d2b886f36040d821d0bae391fdd9d4349e44b75c3e6ee9c2d3e5dfd76e37d5ae"
+  sha256 = "7d1a7029d6217d880365f0c4620426a0d5d68bff2911f76383ade6f5ebc92f88"
+  size   = 148901937
+}
+
+artifact x86_64 {
+  url    = "https://github.com/OpenTubeX/OpenTubeX/releases/download/v0.39.1-beta/opentubex-0.39.1-beta-amd64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "fca7f52493f5e973237c275664ef9e316fbe994a17ff14944ce07ea64b4a8b3e"
+  sha256 = "7cb492eb0a2248deaa4213a8addee6b3104c75add932742820456611c928b934"
+  size   = 151471514
+}

@@ -1,0 +1,19 @@
+date = "2026-12-22T18:48:43Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Supermodel-AppImage/releases/download/1e71a7730%402026-12-22_1797965321/Supermodel-1e71a7730-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "ab43d61d84a82712f03809f51ac08add9a90089a1bd39e88dcf71182b26009fc"
+  sha256 = "8d2dddef07572ce0fa464c7eaf2077efbbe2a592dc20e737db0a3f89fb88db61"
+  size   = 19608553
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Supermodel-AppImage/releases/download/1e71a7730%402026-12-22_1797965321/Supermodel-1e71a7730-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "680ba6d28cfbdfef23f4d1e972e0e5ee3f854db2999c0f5e0a329838c2b63d6b"
+  sha256 = "a66980a03e93a261b78b37d1c0cffbaae1780df035dd6c840cfc41bfa373cf63"
+  size   = 20240102
+}

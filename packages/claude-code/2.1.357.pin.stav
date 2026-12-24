@@ -1,0 +1,25 @@
+date = "2026-12-23T14:31:57Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/claude-code-AppImage/releases/download/2.1.357%402026-12-23_1798036315/claude-2.1.357-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "766a346acf5a7dfcbc02e15f620774ffe62860af914df3c87abb54b96407fd21"
+  sha256 = "88f6f9117e150f31e9eb31649d53b6cd100241bb1e7b602f542ce2d58de8f358"
+  size   = 135046243
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/claude-code-AppImage/releases/download/2.1.357%402026-12-23_1798036315/claude-2.1.357-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "3fcc0fc1fc6a6e7cf007e3cc2d2c6fe729599d7ae055a6bb3a6ae9ede86ff023"
+  sha256 = "820e12724ca59cef1fd2f6a59796c87cddb057d37c78ba5601c063607ec88a34"
+  size   = 136895832
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/anthropics/claude-code/ff48a07d3757af172f872b73df0d97143f0330d9/LICENSE.md"
+  blake3 = "f3784489e4d9ff1b9c9b8ce4e69b9a730ea8689ae9d68f42b1e2200f06562199"
+  sha256 = "728158fd1037143fad6907e8fa34804177e598b7326519503fe83cafdef849e6"
+}

@@ -1,0 +1,19 @@
+date = "2026-12-22T18:54:40Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Dorion-AppImage-Enhanced/releases/download/7.1.0%402026-12-22_1797965678/Dorion-7.1.0-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "12dfa6cbf58dc2f192047bd51db0ef66c32a00427f6dcd5484ece46f5262d05d"
+  sha256 = "6f58ba1e32a87fe8c2f785c632dc27b58851bdcfef99c04f0ed8a5e7dd0d8ab4"
+  size   = 117112666
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Dorion-AppImage-Enhanced/releases/download/7.1.0%402026-12-22_1797965678/Dorion-7.1.0-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "105ede8114e2a970d3fa0e2e4ceb358971465cdd425a3365edfc9c9281285d26"
+  sha256 = "96cb82276655f6519bb2116b3c0422c63fb1617a4c80c9c363c67b1159897d10"
+  size   = 122360254
+}
