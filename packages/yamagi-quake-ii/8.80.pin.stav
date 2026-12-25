@@ -1,0 +1,19 @@
+date = "2026-12-22T18:50:31Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Yamagi-Quake-II-AppImage/releases/download/8.80%402026-12-22_1797965429/Yamagi_Quake_II-8.80-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "889708c1311b1519d422058190ebbe1c7de95b11a91cceef22fa13ea1314494d"
+  sha256 = "bc0eb6a897300d1632dbca36609ca47ee291bb2ae075d5a3a5ef26b0ecadc3b1"
+  size   = 25081935
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Yamagi-Quake-II-AppImage/releases/download/8.80%402026-12-22_1797965429/Yamagi_Quake_II-8.80-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "babc3bd4f7dba82c9e72f9902765fac3abd4bfed2e19d7faedc3cadb66778bb5"
+  sha256 = "42ebcad3fe56e87bea427603c922650148414fd745f7449a425347784f41334b"
+  size   = 24269753
+}

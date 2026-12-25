@@ -1,0 +1,19 @@
+date = "2026-12-22T18:57:40Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Xiphos-AppImage/releases/download/4.5.1-2%402026-12-22_1797965858/Xiphos_Bible_Guide-4.5.1-2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "61f570ddc32a0c2fe21ef44f3bc5438d50b5238abc89a308124946cb860e14d7"
+  sha256 = "0887b2083f032d4f1ab59306b8e71b73c619f0bcc8a25c257e26a67d1640236a"
+  size   = 95028153
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Xiphos-AppImage/releases/download/4.5.1-2%402026-12-22_1797965858/Xiphos_Bible_Guide-4.5.1-2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "bc91f21ee87e412f7fbdaf268fb9dd2f279892df8d1f7db316c7340280465b8b"
+  sha256 = "3be40da430b83c82f23200cf0f09a43193600354858279dff4542c5f69df3eff"
+  size   = 91521748
+}

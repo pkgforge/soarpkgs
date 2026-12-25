@@ -1,0 +1,19 @@
+date = "2026-12-22T18:40:24Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Spek-AppImage/releases/download/0.8.5-5%402026-12-22_1797964822/Spek-0.8.5-5-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "14392f97654e5471bec09d1b0a4c1e533048356357de53b3741de161931191f5"
+  sha256 = "c100c78c79b306d18c7a510e6b211600ec57894ff1559a0b7b0ccd24c228390a"
+  size   = 54817272
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Spek-AppImage/releases/download/0.8.5-5%402026-12-22_1797964822/Spek-0.8.5-5-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "c20d52bfe1088dfe82042599ae7771588450e7128abac2cd5ed40261a378eefc"
+  sha256 = "eb737af8d712554935b6f8eadbe064d7a96377618db21dee7f7460b580ced13d"
+  size   = 55772496
+}

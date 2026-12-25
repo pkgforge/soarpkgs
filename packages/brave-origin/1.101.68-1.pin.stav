@@ -1,0 +1,25 @@
+date = "2026-12-23T14:44:06Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Brave-Origin-AppImage/releases/download/1.101.68-1%402026-12-23_1798037045/Brave_Origin-1.101.68-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "631342c66de4e216570764b0076dfdafa30e148320118478092ab50c924e1fe2"
+  sha256 = "3eac83583ecd0c098adf97709365983e9a5d6cf1caffb0296295d9ed37c98c77"
+  size   = 204234273
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Brave-Origin-AppImage/releases/download/1.101.68-1%402026-12-23_1798037045/Brave_Origin-1.101.68-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "ad84b5a4700a35e77d61153830653423d5f8faf9a3ec64b25840f3a90d264c3a"
+  sha256 = "91be586fe3dd68baac85ee75c71bab231604161344031981d7422cddc440f645"
+  size   = 211444340
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/brave/brave-browser/dee8cb4f326eae60b74bc8379e1554b5566b8d70/LICENSE"
+  blake3 = "7ad11002cb765572342fc15096832825a9071dfc7f4f427d92c6906d83ea9b54"
+  sha256 = "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+}

@@ -1,0 +1,25 @@
+date = "2026-12-22T18:53:29Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/ChiPass-AppImage/releases/download/2026.11.2%402026-12-22_1797965608/ChiPass-2026.11.2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "23ab5b8610cb14e98c261fe3e09ffc35e9ab1e7ecdd70f82d8ea1e536f4e2cd7"
+  sha256 = "feeb395ed4855f1429909e3b5e2cae497ea234e83a6f2ab852481f652fd83b00"
+  size   = 45856440
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/ChiPass-AppImage/releases/download/2026.11.2%402026-12-22_1797965608/ChiPass-2026.11.2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "93a33535096aaa470f05b57445439857146cb637ac29690317e19ed041a4d3e9"
+  sha256 = "b43770d2573c0d72a616403a232c495ee1f4ec976557b6634f146434e20aff18"
+  size   = 45580252
+}
+
+extra LICENSE {
+  url    = "https://codeberg.org/api/v1/repos/ChiPass/ChiPass/raw/COPYING?ref=d87510f462ab7e3bccf49957a5887585e53cedbc"
+  blake3 = "96719060dc85268089e7d59d681aaa03e1e85fa4dc041420a687a440b0de826b"
+  sha256 = "060871f6a7c8794fc00d3fcada2120bca9e5156d4d7bcc19ae84a768a0fa1122"
+}

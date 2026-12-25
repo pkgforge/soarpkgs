@@ -1,0 +1,19 @@
+date = "2026-12-22T18:45:10Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Vibeprint-Studio-AppImage/releases/download/b68967c54%402026-12-22_1797965108/Vibeprint_Studio-b68967c54-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "72dfcbe32815d30ee51f339c1c57b91fe43ce86b8d97658150e94a5a3476aa5b"
+  sha256 = "dac8fbafb7c03c53d5ca618d6e7483da1d57e8403305050083291fac9341428b"
+  size   = 32914581
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Vibeprint-Studio-AppImage/releases/download/b68967c54%402026-12-22_1797965108/Vibeprint_Studio-b68967c54-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "858c198b63ec9507ac6e60195deed3892342233348adb93bc6540335d238e687"
+  sha256 = "4f00cf388199050664f17c7a011a7c88f7ef3a84fe85a0a1bffb4931c00c7bcb"
+  size   = 34055098
+}

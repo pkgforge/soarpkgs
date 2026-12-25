@@ -1,0 +1,19 @@
+date = "2026-12-22T18:50:03Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/DingusPPC-AppImage/releases/download/82aa59be4%402026-12-22_1797965401/DingusPPC-82aa59be4-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "78259b672e70d1742755b151c7474d265604d07b9f6cf337eed4f8d9df8c79e1"
+  sha256 = "6f01d92fa45b511ba75f736a3f03eae5e861ab2464ef3421993f6fb70b1a3bc5"
+  size   = 17913149
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/DingusPPC-AppImage/releases/download/82aa59be4%402026-12-22_1797965401/DingusPPC-82aa59be4-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "1a966ccc2089bfebadd34802609bd915e4de8ea61b20eaf63d9233578b8d932a"
+  sha256 = "25a5376755677591ab5d73db851dfea7f60e80dd362d7b60a81b34ac4647d944"
+  size   = 18562123
+}

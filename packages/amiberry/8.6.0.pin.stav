@@ -1,0 +1,19 @@
+date = "2026-12-22T18:45:18Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/download/8.6.0%402026-12-22_1797965117/Amiberry-8.6.0-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "d24f24d83df7bdb15f18bb285b2013bd33e6d8c1a0883aa460cf81d977edde87"
+  sha256 = "6213bb70cf6171f05ef2bbfcbeb0072b2b1a10345add3931bea16ddd238d6f3c"
+  size   = 42946334
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/download/8.6.0%402026-12-22_1797965117/Amiberry-8.6.0-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "3ecc153fcd3d67e8fbd089dfb1a9aed6632edc25e61f0c25f842fb3ba0e8c823"
+  sha256 = "b61f10768ac595b90574ed5d4ec87d2b387f408fcd0027b9f75b0bf9cb83d165"
+  size   = 45664324
+}

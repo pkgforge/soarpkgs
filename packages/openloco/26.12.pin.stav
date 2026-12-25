@@ -1,0 +1,25 @@
+date = "2026-12-22T18:50:00Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/OpenLoco-AppImage/releases/download/26.12%402026-12-22_1797965399/OpenLoco-26.12-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "ff2cf2fe13f54128c2b1a479b3906c0917f8f9c6b59f5f0110c82cfedf1de9a4"
+  sha256 = "84d29d151159454a641eb77f5b202dd9f0a393d65cd7ffe5869f9335ef179720"
+  size   = 33980489
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/OpenLoco-AppImage/releases/download/26.12%402026-12-22_1797965399/OpenLoco-26.12-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "3c4f16878aabdadc8517d1d6bf16a2948dd888b4379843df971e28f72a132c5e"
+  sha256 = "02b5d82a762181173352ffc2faa67e4e8cfc4cd63fd62284366b9f4d17ae5ef8"
+  size   = 34749486
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/OpenLoco/OpenLoco/1c1b284db4fe591c4c5592eae827290ebabc7c47/LICENSE"
+  blake3 = "18184587e1eebe2e9cfb83cc346579555109be8b9824d93387cb0f3e6bc2129a"
+  sha256 = "4b802543d874d846571bfc27cca0f530eef4aad9d48b051ff2965ce6a1754e18"
+}

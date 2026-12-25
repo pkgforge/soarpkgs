@@ -1,0 +1,19 @@
+date = "2026-12-22T18:47:48Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/LMMS-AppImage-Enhanced/releases/download/1.3.0.alpha.2.r74.g1fe6e8783-1%402026-12-22_1797965266/LMMS-1.3.0.alpha.2.r74.g1fe6e8783-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "3f415212e152200f890b1a0fd53ff23a86a0a8097471c61dc6d0a9b401487cfc"
+  sha256 = "09d960fe12b0befc0b7d02c38dac46481567fafa8247b2b5f91da7ad40638766"
+  size   = 100030638
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/LMMS-AppImage-Enhanced/releases/download/1.3.0.alpha.2.r74.g1fe6e8783-1%402026-12-22_1797965266/LMMS-1.3.0.alpha.2.r74.g1fe6e8783-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "96f9998dba89ef48482b5bc26ec0baf838a59f83ada35c0bd814a0bf89c218ca"
+  sha256 = "090eea1ae9ab77a770991901812c771abceaafd04b9620e5c38793611eee822c"
+  size   = 103455284
+}

@@ -1,0 +1,19 @@
+date = "2026-12-22T18:53:29Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/SimpleX-Chat-AppImage-Enhanced/releases/download/v7.1.10%402026-12-22_1797965608/simplex-v7.1.10-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "294bc751df6ee98b2934c93de511c7ed522597c635591e2f6fa490dd78437f86"
+  sha256 = "f79eb640bb4d64f4e13f1fad7d1e2cd534cdfb2965a214d0439fc37ae4f4027d"
+  size   = 273638454
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/SimpleX-Chat-AppImage-Enhanced/releases/download/v7.1.10%402026-12-22_1797965608/simplex-v7.1.10-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "02d38b668131f907cd60ca6afc14b0c53dcb78720f07972872351b85aed7d1d5"
+  sha256 = "dd7266b4fe3056b517dc1c537468a629766568ee488a099c64a7443d83a52d59"
+  size   = 279519554
+}

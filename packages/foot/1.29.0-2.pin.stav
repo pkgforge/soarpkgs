@@ -1,0 +1,25 @@
+date = "2026-12-23T13:12:31Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/foot-AppImage/releases/download/1.29.0-2%402026-12-23_1798031550/Foot-1.29.0-2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "d2a5989545bab770aa9ea7ed792e5923b618f7fe1504b27f9fd556ba5ae507bc"
+  sha256 = "9f9c212a4e40d5f03e01a063e95a24158004bf3b8cd0a010c75fdfcdf1ee8993"
+  size   = 8165879
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/foot-AppImage/releases/download/1.29.0-2%402026-12-23_1798031550/Foot-1.29.0-2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "c6b4846b54a16d133fa9247553796986d39d265b078bf5d27b9b55424c243469"
+  sha256 = "973223026201e85253fec8e872bba5d237165ded1b721e926532831cf92045f8"
+  size   = 8811276
+}
+
+extra LICENSE {
+  url    = "https://codeberg.org/api/v1/repos/dnkl/foot/raw/LICENSE?ref=48bd13b4146401faef625d9bb19e3c2a70270210"
+  blake3 = "c58218504b059b9f4cc15c33ebb0af9b2cdd98e3be3bb92b9b89b64bb8154e85"
+  sha256 = "d534a23a31500a0ac958d9634b84f532bd73ff1aca1bb8f7debbcbebc16ff39a"
+}

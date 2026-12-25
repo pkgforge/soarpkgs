@@ -1,0 +1,19 @@
+date = "2026-12-22T18:41:46Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/QMPlay2-AppImage/releases/download/80d8203c0%402026-12-22_1797964904/QMPlay2-80d8203c0-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "1f644857d1fb0684402587695ff10ffca20dc0002774b7d193818f0085be17e4"
+  sha256 = "12aefc102c262c19579207d4167c080ae2e83b3888e1370e4f8913d573d78433"
+  size   = 93111096
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/QMPlay2-AppImage/releases/download/80d8203c0%402026-12-22_1797964904/QMPlay2-80d8203c0-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "a6e7c2ebc9a0276df793bea54815b0527ae1c1ba4e478367b43d55a3a539f261"
+  sha256 = "e7a4d4a0d661cbec4752741b576a1dba95fc6cf094dcb935b6a0ffe4b9db157d"
+  size   = 96802206
+}

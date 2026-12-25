@@ -1,0 +1,25 @@
+date = "2026-12-22T18:40:19Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/OpenXRay-AppImage/releases/download/2a8e51405%402026-12-22_1797964817/OpenXRay-2a8e51405-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "00e60e11c05ab8ffdf83f35d409816d78cc7629842fb16a4ab42a1e8a7f0ad77"
+  sha256 = "15cfe6cf28403232e511c118e6fd16ab9fbb87b96b63e17d02325179a8311c35"
+  size   = 30148751
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/OpenXRay-AppImage/releases/download/2a8e51405%402026-12-22_1797964817/OpenXRay-2a8e51405-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "c1c65225302048175f9f6d0efa50d5ff375a9c211b7a79adaa55f248fd7620e5"
+  sha256 = "890351e35ea8aebb77dfb03fe63f6415dafd410ff25adfb139c93a5641da5c3a"
+  size   = 31523929
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/OpenXRay/xray-16/2a8e51405682f9aae63c184a8174b6862ef8ef5d/License.txt"
+  blake3 = "3c55d3cfbf65a7daced183114eb4ad20a46f873f5dfb292295d00c7396f8f317"
+  sha256 = "ad000fe1b2b94af684e121c6bde1825c03b25b6abd43c623d85cb1e99ac41dbf"
+}

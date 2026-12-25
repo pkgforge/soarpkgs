@@ -1,0 +1,19 @@
+date = "2026-12-22T18:58:28Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Visual-Studio-Code-AppImage/releases/download/1.151.1%402026-12-22_1797965907/Visual_Studio_Code-1.151.1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "60ee8a1b9bb7d55e2336c197c3fe54587f9cc242660c1058b81861882862e0fc"
+  sha256 = "b2dacce9f9f7649e74d16eb7d7823c023f80666e98e4a38e8b3a1f86876523f5"
+  size   = 290818986
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Visual-Studio-Code-AppImage/releases/download/1.151.1%402026-12-22_1797965907/Visual_Studio_Code-1.151.1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "41b07d356af52c8707ccd538a958730129a0cd50eb5094f956c934fff123b746"
+  sha256 = "e2e78d5c336b45e92f1941c936c65e84e4b8a24308ab570c4def2202bb66c1e8"
+  size   = 312467260
+}

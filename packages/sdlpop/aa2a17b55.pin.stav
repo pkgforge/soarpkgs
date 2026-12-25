@@ -1,0 +1,19 @@
+date = "2026-12-22T18:58:11Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/SDLPoP-AppImage/releases/download/aa2a17b55%402026-12-22_1797965889/SDLPoP-aa2a17b55-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "7f26832662de76aaa53d845c994c9e16dc0880847e04673c665a3db0eab90962"
+  sha256 = "5b2c378d43293e9461350e325037f37ef2f46571b71dc39b4f2db4d7306b6f61"
+  size   = 18606267
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/SDLPoP-AppImage/releases/download/aa2a17b55%402026-12-22_1797965889/SDLPoP-aa2a17b55-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "94287a0583cf67f7d2c4384a84930bc82a457c14f06ab8ce560f0570b7804ab6"
+  sha256 = "360e411c785256e980676a51ebd957ea04689418ad4a8347350897673e91331f"
+  size   = 19214413
+}

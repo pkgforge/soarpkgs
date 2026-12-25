@@ -1,0 +1,19 @@
+date = "2026-12-23T14:36:04Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Helium-Browser-AppImage-Enhanced/releases/download/0.23.4.1%402026-12-23_1798036562/Helium-0.23.4.1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "87ab68ae85ba4df29110c86f6830b53ed5eeb48255d19ef4c27bea60b41d3be9"
+  sha256 = "48e276a2291579833bd5649a28ca8296b4e5212dd90debcce4693832785f3cfd"
+  size   = 187166309
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Helium-Browser-AppImage-Enhanced/releases/download/0.23.4.1%402026-12-23_1798036562/Helium-0.23.4.1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "2ae4e2a23569eab8c1bb8b0a17e2fd34b09d07c92045457146792a545f362d54"
+  sha256 = "0e86c110183e740794d293c942ce1751bd9a6d7413b3122575239b10705068a1"
+  size   = 198841594
+}

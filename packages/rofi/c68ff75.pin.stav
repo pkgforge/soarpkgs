@@ -1,0 +1,25 @@
+date = "2026-12-22T18:52:03Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/rofi-AppImage/releases/download/c68ff75%402026-12-22_1797965521/rofi-c68ff75-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "606c6c2e0282507894858034698f5f757539509869904ecbe85e03e5b1e67965"
+  sha256 = "133f3211ac68752fb8089b8bdf46adfef57c6dd0e291c155c36d9b79f5b8cf21"
+  size   = 13091829
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/rofi-AppImage/releases/download/c68ff75%402026-12-22_1797965521/rofi-c68ff75-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "00557e412516c13df9ac5716c897fa319f50f37f3780c6da495600d02dfe18fb"
+  sha256 = "90190f40321234609c84fd743708636ed49071ccfc8a0091878dc8edad964e2d"
+  size   = 13669347
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/davatorium/rofi/next/COPYING"
+  blake3 = "2ff03d125385e93bd7e9e74aae2cd53ce149cc114e7e9005c4534fdaa2a22b86"
+  sha256 = "3775605ff69c11ea876d445a2f136194b3bf30d6afa01aa85289662979a232d3"
+}

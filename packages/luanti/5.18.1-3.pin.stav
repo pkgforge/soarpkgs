@@ -1,0 +1,19 @@
+date = "2026-12-22T18:55:09Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Luanti-AppImage/releases/download/5.18.1-3%402026-12-22_1797965708/Luanti-5.18.1-3-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "3c862c0b968ffa46f94bc269adb9442cb16c9173b3f2c3a9b7e6adeea9c3d76e"
+  sha256 = "a9400f457091c05cb064b855d6959a9efe816233d95a9688a1878511591dec4c"
+  size   = 36416861
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Luanti-AppImage/releases/download/5.18.1-3%402026-12-22_1797965708/Luanti-5.18.1-3-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "db936ee178e200ebaf519102157da5cc6f105e9f6af18bc42fd308c0e4caf929"
+  sha256 = "fe03cd804578c6b4de348b88e6241df5e130909929c527f40fc1e652a8d85553"
+  size   = 37033224
+}

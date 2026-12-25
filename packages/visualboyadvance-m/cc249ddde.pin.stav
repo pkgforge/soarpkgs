@@ -1,0 +1,19 @@
+date = "2026-12-22T18:47:02Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/VisualBoyAdvance-M-AppImage/releases/download/cc249ddde%402026-12-22_1797965221/VisualBoyAdvance-M-cc249ddde-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "e8a34407bb9b3f55ab603fb0f0666bf447cb52378dea1d9a9ca7984822759a73"
+  sha256 = "6d25a19f5eeb2983f6e887e9877c20d7b6e549e983e74dc1093ca60c5bb157c5"
+  size   = 181193204
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/VisualBoyAdvance-M-AppImage/releases/download/cc249ddde%402026-12-22_1797965221/VisualBoyAdvance-M-cc249ddde-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "76471ad2f00c79c840d22df4d83ce226a1c19ff255721812700ca56328a4b9a0"
+  sha256 = "a097413f853895378f5ff73add536cade1df53490bef5c6cc69276ff29487878"
+  size   = 180204850
+}

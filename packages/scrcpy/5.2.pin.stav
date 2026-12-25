@@ -1,0 +1,25 @@
+date = "2026-12-22T18:53:24Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/scrcpy-AppImage/releases/download/v5.2%402026-12-22_1797965602/scrcpy-v5.2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "2bf1b755a691e2fe3d9c19f989e0b188dc06fd814a4bbfab5ac6b6a1b3cebf02"
+  sha256 = "426af26cab762e863dcdefc97f692036834e31338e443c6572dff33c25cd5dde"
+  size   = 27064402
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/scrcpy-AppImage/releases/download/v5.2%402026-12-22_1797965602/scrcpy-v5.2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "6b5548ab4e91ebb500656eb8a870467635c1366c0aae94ed0166d1be728092a3"
+  sha256 = "303bbc2e02640d106a3a01a70e8b2cd10945ce03345d3910e08d99f0b8c6aa81"
+  size   = 28252681
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/Genymobile/scrcpy/ac19d5fc07d4fa6c14afd90c9f882952f7a5b59b/LICENSE"
+  blake3 = "3b8e60508644be443c48f511429f4fcea04e4886b5f59963bc47b9fe502ab4fa"
+  sha256 = "01c12035bf35af37241298dc7ad538eb2a07e5c940437bc6876feeaa9d1951d0"
+}
