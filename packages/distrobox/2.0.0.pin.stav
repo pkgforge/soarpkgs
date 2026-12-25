@@ -1,0 +1,19 @@
+date = "2026-12-25T00:28:52Z"
+
+artifact aarch64 {
+  url    = "https://github.com/89luca89/distrobox/releases/download/2.0.0/distrobox-linux-arm64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "f5a684b9bb3d6619db5c2de8a9e763adaa8f49d7773d4065d2e634c914004f56"
+  sha256 = "879e43940d737b9748b85b1c63cff173035f79b97325c5727c26da256f70b25a"
+  size   = 6556657
+}
+
+artifact x86_64 {
+  url    = "https://github.com/89luca89/distrobox/releases/download/2.0.0/distrobox-linux-amd64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "5d3e2e42117c869d2a4c9bd7a2ecc235314656931c72ed1762a53eaa9a91b0a4"
+  sha256 = "4657ca343c4a2206ed73eebc8a582d5fe5f17ea1c14236de531f314d963ed32f"
+  size   = 7173529
+}
