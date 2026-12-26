@@ -1,0 +1,19 @@
+date = "2026-12-25T13:45:39Z"
+
+artifact aarch64 {
+  url    = "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_arm64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "a05360b599092cb487e91f1e28ad08dde431c1e66d66c35101053a170608c002"
+  sha256 = "ab0770a6fc15f30642f0840b7fa36c50f718b153c4c1d5f81516249b8b3f6f93"
+  size   = 7445977
+}
+
+artifact x86_64 {
+  url    = "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_x86_64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "1e6686e3db87a783d20d4c3f8d965aec33f31a30fc0d2e808f5b95f5b7f590c9"
+  sha256 = "d4455e225c3bf0647175fec5469ba0bd0e356f165d6606c0ea7691d7d1f08108"
+  size   = 8245905
+}
