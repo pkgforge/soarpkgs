@@ -1,0 +1,17 @@
+name        = "osmin"
+description = "Unofficial AppImage of osmin [Maintainer=@Samueru-sama]"
+homepage    = ["https://github.com/pkgforge-dev/osmin-AppImage"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+
+update github { repo = "pkgforge-dev/osmin-AppImage" }
+
+artifact x86_64 {
+  arch  = x86_64
+  asset = "osmin-#{self.version}-anylinux-x86_64.AppImage"
+}
+
+artifact aarch64 {
+  arch  = aarch64
+  asset = "osmin-#{self.version}-anylinux-aarch64.AppImage"
+}
