@@ -1,8 +1,10 @@
 name        = "halloy"
-description = "Unofficial AppImage of halloy that can work on any linux system [Maintainer=@nubesurrealista]"
-homepage    = ["https://github.com/pkgforge-dev/halloy-AppImage"]
-license     = "MIT"
+description = "IRC application written in Rust"
+homepage    = ["https://halloy.chat", "https://github.com/squidowl/halloy"]
+license     = "GPL-3.0-only"
 maintainer  = [qaidvoid]
+category    = [IRCClient, Network]
+repology    = ["halloy"]
 
 update github { repo = "pkgforge-dev/halloy-AppImage" }
 
