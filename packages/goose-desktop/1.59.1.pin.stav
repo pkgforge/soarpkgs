@@ -1,0 +1,19 @@
+date = "2026-11-15T14:30:33Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/download/1.59.1%402026-11-15_1794753032/Goose-1.59.1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "2da066a312ecf4b4b8a6bed61be139655d6129783ae0b48b91edb5bd7945addd"
+  sha256 = "3b67559f1e54396a015e74a860fe90df90cb87811eb4ac8cec526e908ff42243"
+  size   = 180709767
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/download/1.59.1%402026-11-15_1794753032/Goose-1.59.1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "6e71f8d097679a83a2d7b52ebfe1c357a52f3e0ce11c1d56d2c8a9696ab0d229"
+  sha256 = "6e8ad81e79b3352284887a06f1fa52e7058783e7b68c90e07f3c3de8b7fb7d19"
+  size   = 184857570
+}

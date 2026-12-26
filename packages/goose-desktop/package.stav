@@ -1,0 +1,17 @@
+name        = "goose-desktop"
+description = "Unofficial AppImage of goose [Maintainer=@mnalmahmud]"
+homepage    = ["https://github.com/pkgforge-dev/goose-Desktop-AppImage"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+
+update github { repo = "pkgforge-dev/goose-Desktop-AppImage" }
+
+artifact x86_64 {
+  arch  = x86_64
+  asset = "Goose-#{self.version}-anylinux-x86_64.AppImage"
+}
+
+artifact aarch64 {
+  arch  = aarch64
+  asset = "Goose-#{self.version}-anylinux-aarch64.AppImage"
+}
