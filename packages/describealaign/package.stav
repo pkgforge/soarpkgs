@@ -1,17 +1,17 @@
 name        = "describealaign"
-description = "Unofficial AppImage of describealaign [Maintainer=@Samueru-sama]"
-homepage    = ["https://github.com/pkgforge-dev/describealaign-AppImage"]
-license     = "MIT"
+description = "Combines videos with matching audio files (e.g. audio descriptions)"
+homepage    = ["https://github.com/matalvernaz/describealaign"]
+license     = "GPL-3.0-only"
 maintainer  = [qaidvoid]
+category    = [AudioVideo, Video]
 
 update github { repo = "pkgforge-dev/describealaign-AppImage" }
 
-artifact x86_64 {
-  arch  = x86_64
-  asset = "describealaign-#{self.version}-anylinux-x86_64.AppImage"
-}
+let arches: List<Arch> = [x86_64, aarch64]
 
-artifact aarch64 {
-  arch  = aarch64
-  asset = "describealaign-#{self.version}-anylinux-aarch64.AppImage"
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
 }
