@@ -1,0 +1,19 @@
+date = "2026-12-26T10:46:17Z"
+
+artifact aarch64 {
+  url    = "https://github.com/jdx/mise/releases/download/v2026.12.19/mise-v2026.12.19-linux-arm64-musl.tar.xz"
+  format = binary
+  abi    = static
+  blake3 = "233d7a9f058ce942687ba6f90dc2f5d1175454d78b2da067f5489c492729f3a5"
+  sha256 = "85f6e71d10970de8c21ff83124c18ce4a89807346fd9dd28a1fb327b3ccbf49e"
+  size   = 47649276
+}
+
+artifact x86_64 {
+  url    = "https://github.com/jdx/mise/releases/download/v2026.12.19/mise-v2026.12.19-linux-x64-musl.tar.xz"
+  format = binary
+  abi    = static
+  blake3 = "efc88db019250329e02017bfedab3b12bae39dcfa3b514eb77da982b9ca50434"
+  sha256 = "befa8a8a530b7eadbc798d0ab1a32b3af9819c14947b637978718af196137304"
+  size   = 45889752
+}
