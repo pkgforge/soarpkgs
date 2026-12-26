@@ -1,0 +1,14 @@
+name        = "halloy"
+description = "IRC application written in Rust"
+homepage    = ["https://halloy.chat", "https://github.com/squidowl/halloy"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [IRCClient, Network]
+repology    = ["halloy"]
+
+update github { repo = "pkgforge-dev/halloy-AppImage" }
+
+artifact x86_64 {
+  arch  = x86_64
+  asset = "Halloy-#{self.version}-anylinux-x86_64.AppImage"
+}
