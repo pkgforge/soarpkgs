@@ -1,0 +1,17 @@
+name        = "geardox"
+description = "MS-DOS, 386, 486 and Pentium PC emulator and debugger"
+homepage    = ["https://github.com/drhelius/Geardox"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [Emulator, Game]
+
+update github { repo = "pkgforge-dev/Geardox-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}

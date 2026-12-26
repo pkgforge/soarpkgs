@@ -1,0 +1,19 @@
+date = "2026-12-22T18:33:38Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Geardox-AppImage/releases/download/1.0.0%402026-12-22_1797964417/Geardox-1.0.0-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "0390bb981d005a822b96c2f88b54bf7de1b41f98d2f4d1999a42a47b88aad5a2"
+  sha256 = "88cee90f7234c1610214e812de7ff67f25105c8a1b5a6c0dddf2fec993fc45b5"
+  size   = 23067346
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Geardox-AppImage/releases/download/1.0.0%402026-12-22_1797964417/Geardox-1.0.0-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "5877e32d601c51acb279711cb3b6396b23b9d963fac0acc22c9084a1f46ecaee"
+  sha256 = "bc08886a726a77de6d3f51dfccd18971afbede6605b29856019b386c7093532a"
+  size   = 23862539
+}
