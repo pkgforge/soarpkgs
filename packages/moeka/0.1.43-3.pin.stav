@@ -1,0 +1,19 @@
+date = "2026-12-26T10:16:58Z"
+
+artifact aarch64 {
+  url    = "https://github.com/onelf-pkgs/moeka/releases/download/v0.1.43-3/moeka-aarch64.onelf"
+  format = onelf
+  abi    = bundled
+  blake3 = "462857158ff8f7da6bac5906e218899c94187558983a3adaea74ba7e7f69e706"
+  sha256 = "ecf493a4c95a765dbc20da528ddd444648d1ba6695704a87cf446edd8bbb3327"
+  size   = 54343791
+}
+
+artifact x86_64 {
+  url    = "https://github.com/onelf-pkgs/moeka/releases/download/v0.1.43-3/moeka-x86_64.onelf"
+  format = onelf
+  abi    = bundled
+  blake3 = "dcb8cc0638f8b0a067b42ac45636f3e8bcc47efe182d5b5876b81e664044de7d"
+  sha256 = "5c06d38fbb63b9e0343e0d4e184a61de51aefa5ac270cc3ac5c65d9c6effe56f"
+  size   = 56696868
+}

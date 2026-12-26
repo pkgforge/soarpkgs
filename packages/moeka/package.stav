@@ -1,0 +1,23 @@
+name        = "moeka"
+description = "A local-first Markdown editor with live rendering, workspaces, and native desktop tools"
+homepage    = ["https://moeka.app", "https://github.com/MoekaProject/moeka"]
+license     = "GPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Office, TextEditor]
+repology    = ["moeka"]
+source      = "https://github.com/MoekaProject/moeka"
+
+update github { repo = "onelf-pkgs/moeka" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    url        = "https://github.com/onelf-pkgs/moeka/releases/download/v#{self.version}/moeka-#{a}.onelf"
+    install_as = "bin/moeka"
+    links {
+      "bin/moeka-x11" = "moeka"
+    }
+  }
+}
