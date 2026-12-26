@@ -1,0 +1,19 @@
+date = "2026-12-23T14:36:06Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Chrome-AppImage/releases/download/159.0.8154.112%402026-12-23_1798036564/Google_Chrome-159.0.8154.112-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "ac99d77647726204a6dcd5e5e906adfd0aa709e58cc5943c0313764398b0dd1b"
+  sha256 = "79fcb21e6185be5f5326a886cfa8ea31eb00e393e383010eec738b9e3bceb7a5"
+  size   = 58496231
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Chrome-AppImage/releases/download/159.0.8154.112%402026-12-23_1798036564/Google_Chrome-159.0.8154.112-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "1192464506287f57b12d53a2a00e7599c26176e336ed6e0507f98ae96b456f37"
+  sha256 = "62521460df4364c7be5368647c28c46898c5ca9109b94d46cc4642eb5f1c3b8c"
+  size   = 61526650
+}

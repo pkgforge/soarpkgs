@@ -13,6 +13,6 @@ let arches: List<Arch> = [x86_64, aarch64]
 for a in arches {
   artifact "#{a}" {
     arch  = a
-    asset = "*#{a}*.appimage"
+    asset = "Google_Chrome-#{self.version}-anylinux-#{a}.AppImage"
   }
 }
