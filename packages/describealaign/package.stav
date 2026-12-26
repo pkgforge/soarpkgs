@@ -1,0 +1,17 @@
+name        = "describealaign"
+description = "Combines videos with matching audio files (e.g. audio descriptions)"
+homepage    = ["https://github.com/matalvernaz/describealaign"]
+license     = "GPL-3.0-only"
+maintainer  = [qaidvoid]
+category    = [AudioVideo, Video]
+
+update github { repo = "pkgforge-dev/describealaign-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
+}
