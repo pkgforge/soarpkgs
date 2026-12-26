@@ -1,17 +1,17 @@
 name        = "geardox"
-description = "Unofficial AppImage of Geardox [Maintainer=@Link4Electronics]"
-homepage    = ["https://github.com/pkgforge-dev/Geardox-AppImage"]
-license     = "MIT"
+description = "MS-DOS, 386, 486 and Pentium PC emulator and debugger"
+homepage    = ["https://github.com/drhelius/Geardox"]
+license     = "GPL-3.0-only"
 maintainer  = [qaidvoid]
+category    = [Emulator, Game]
 
 update github { repo = "pkgforge-dev/Geardox-AppImage" }
 
-artifact x86_64 {
-  arch  = x86_64
-  asset = "Geardox-#{self.version}-anylinux-x86_64.AppImage"
-}
+let arches: List<Arch> = [x86_64, aarch64]
 
-artifact aarch64 {
-  arch  = aarch64
-  asset = "Geardox-#{self.version}-anylinux-aarch64.AppImage"
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "*#{a}*.appimage"
+  }
 }
