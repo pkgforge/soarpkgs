@@ -1,0 +1,17 @@
+name        = "monstar"
+description = "Unofficial AppImage of Monstar [Maintainer=@sorubedo]"
+homepage    = ["https://github.com/pkgforge-dev/Monstar-AppImage"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+
+update github { repo = "pkgforge-dev/Monstar-AppImage" }
+
+artifact x86_64 {
+  arch  = x86_64
+  asset = "Monstar-#{self.version}-anylinux-x86_64.AppImage"
+}
+
+artifact aarch64 {
+  arch  = aarch64
+  asset = "Monstar-#{self.version}-anylinux-aarch64.AppImage"
+}
