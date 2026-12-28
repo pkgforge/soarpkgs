@@ -1,0 +1,19 @@
+date = "2026-12-27T14:50:06Z"
+
+artifact aarch64 {
+  url    = "https://github.com/xo/usql/releases/download/v0.22.2/usql_static-0.22.2-linux-arm64.tar.bz2"
+  format = binary
+  abi    = static
+  blake3 = "aac869f7c3841d2f2ef10136499e3bac766cb9bf8bedb01c29c662f1640b0e17"
+  sha256 = "ec0204e098671defa50f3fa6a8e65f946d0f82675c0646d6367be46dcffae4a7"
+  size   = 42457397
+}
+
+artifact x86_64 {
+  url    = "https://github.com/xo/usql/releases/download/v0.22.2/usql_static-0.22.2-linux-amd64.tar.bz2"
+  format = binary
+  abi    = static
+  blake3 = "f52403ad9ab3fd6747b2ec07f65a8a34cde091ba5689dafe1aa7daae1f2aeb79"
+  sha256 = "aeea09539044cd2320f366b61ec9d5947845204072b9e402bcb56231b32629c8"
+  size   = 46357747
+}

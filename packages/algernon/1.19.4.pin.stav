@@ -1,0 +1,19 @@
+date = "2026-12-25T14:03:30Z"
+
+artifact aarch64 {
+  url    = "https://github.com/xyproto/algernon/releases/download/v1.19.4/algernon-1.19.4-linux_aarch64_static.tar.xz"
+  format = binary
+  abi    = static
+  blake3 = "ac6110a3206eebd7468acf25860a45a1dd6f8a262540358aa9a2c5d834068be3"
+  sha256 = "1eadec812128c618a9ef7bbf5c530f3ab7a74408140529d7b54ed8642b53ac87"
+  size   = 13358256
+}
+
+artifact x86_64 {
+  url    = "https://github.com/xyproto/algernon/releases/download/v1.19.4/algernon-1.19.4-linux_x86_64_static.tar.xz"
+  format = binary
+  abi    = static
+  blake3 = "dd977a5437f370fd48b4b6f09fb6632ae2620b34969ee2146ff69a7fd868b4c9"
+  sha256 = "a55c13e327ce43011e6619ed015e8be21fa0470864b933c4f54ff757deed985d"
+  size   = 15546944
+}
