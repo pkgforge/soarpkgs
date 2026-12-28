@@ -1,0 +1,17 @@
+name        = "wechat"
+description = "Unofficial AppImage of WeChat for Linux [Maintainer=@sorubedo]"
+homepage    = ["https://github.com/pkgforge-dev/WeChat-AppImage"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+
+update github { repo = "pkgforge-dev/WeChat-AppImage" }
+
+artifact x86_64 {
+  arch  = x86_64
+  asset = "wechat-#{self.version}-anylinux-x86_64.AppImage"
+}
+
+artifact aarch64 {
+  arch  = aarch64
+  asset = "wechat-#{self.version}-anylinux-aarch64.AppImage"
+}
