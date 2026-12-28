@@ -1,0 +1,17 @@
+name        = "rscode"
+description = "Unofficial pkgforge AppImage for RSCode"
+homepage    = ["https://github.com/pkgforge-dev/rscode-appimage"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+
+update github { repo = "pkgforge-dev/rscode-appimage" }
+
+artifact x86_64 {
+  arch  = x86_64
+  asset = "RSCode-#{self.version}-anylinux-x86_64.AppImage"
+}
+
+artifact aarch64 {
+  arch  = aarch64
+  asset = "RSCode-#{self.version}-anylinux-aarch64.AppImage"
+}

@@ -1,0 +1,19 @@
+date = "2026-12-26T21:25:08Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/rscode-appimage/releases/download/1.151.0.6%402026-12-26_1798320307/RSCode-1.151.0.6-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "66a0bff391ef98c5dbb523ef3ef9e1f118a1a0de51527f6ae01d38c7945e3370"
+  sha256 = "dcf8ca7614199b2709dcb2e8e88b9093c06e5180d8ff1dd4488255a26d6e7843"
+  size   = 218760545
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/rscode-appimage/releases/download/1.151.0.6%402026-12-26_1798320307/RSCode-1.151.0.6-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "af925327b8603180734a25970cbd5fb9097b233623e160a9fe28fe4357ab1444"
+  sha256 = "ceed89408474da67c7e87700e43d5e1d33c3866769101e003083a3f9c50c6f4f"
+  size   = 218774047
+}
