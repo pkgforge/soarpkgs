@@ -1,0 +1,17 @@
+name        = "qq"
+description = "Unofficial AppImage of QQ for Linux with linuxqq-wayland-fix [Maintainer=@sorubedo]"
+homepage    = ["https://github.com/pkgforge-dev/QQ-AppImage-Enhanced"]
+license     = "MIT"
+maintainer  = [qaidvoid]
+
+update github { repo = "pkgforge-dev/QQ-AppImage-Enhanced" }
+
+artifact x86_64 {
+  arch  = x86_64
+  asset = "QQ-#{self.version}-anylinux-x86_64.AppImage"
+}
+
+artifact aarch64 {
+  arch  = aarch64
+  asset = "QQ-#{self.version}-anylinux-aarch64.AppImage"
+}
