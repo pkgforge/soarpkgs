@@ -1,0 +1,19 @@
+date = "2026-12-22T18:45:20Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/osmin-AppImage/releases/download/1.15.2%402026-12-22_1797965118/osmin-1.15.2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "46223d9fe9d9ff155620618b6c0b3a646b5424da17937ac4bc23dc090f574293"
+  sha256 = "7dc92ba717508503ce6f2a3dd1f72246113f5765c32f0440bc17746d0d4a345c"
+  size   = 63156398
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/osmin-AppImage/releases/download/1.15.2%402026-12-22_1797965118/osmin-1.15.2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "47999bcd866f228994149ba05750a341d45ab91643c72517a67221e69c60bf98"
+  sha256 = "5148c866d4c7848a5321f4dbb0579b2ab7b877b64666b79f7bfb9ed60fbdf7c0"
+  size   = 62939901
+}
