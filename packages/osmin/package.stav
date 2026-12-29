@@ -1,17 +1,18 @@
 name        = "osmin"
-description = "Unofficial AppImage of osmin [Maintainer=@Samueru-sama]"
-homepage    = ["https://github.com/pkgforge-dev/osmin-AppImage"]
-license     = "MIT"
+description = "GPS navigator and tracker for on-road and off-road use"
+homepage    = ["https://github.com/janbar/osmin"]
+license     = "GPL-3.0-only"
 maintainer  = [qaidvoid]
+category    = [Maps, Utility]
+repology    = ["osmin"]
 
 update github { repo = "pkgforge-dev/osmin-AppImage" }
 
-artifact x86_64 {
-  arch  = x86_64
-  asset = "osmin-#{self.version}-anylinux-x86_64.AppImage"
-}
+let arches: List<Arch> = [x86_64, aarch64]
 
-artifact aarch64 {
-  arch  = aarch64
-  asset = "osmin-#{self.version}-anylinux-aarch64.AppImage"
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "osmin-#{self.version}-anylinux-#{a}.AppImage"
+  }
 }
