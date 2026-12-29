@@ -1,28 +1,34 @@
-date = "2026-12-02T07:43:20Z"
+date = "2026-12-22T18:55:30Z"
 
 artifact aarch64 {
-  url    = "https://github.com/pkgforge-dev/Zathura-AppImage/releases/download/2026.10.23-2%402026-12-02_1796197398/Zathura-2026.10.23-2-anylinux-aarch64.AppImage"
+  url    = "https://github.com/pkgforge-dev/Zathura-AppImage/releases/download/2026.10.23-2%402026-12-22_1797965728/Zathura-2026.10.23-2-anylinux-aarch64.AppImage"
   format = appimage
   abi    = bundled
-  blake3 = "ff0560ab06cfae76138037d963969ba979fe44c07a8111b6181bb24c0648f894"
-  sha256 = "57b02cb4f2aeb60b94f08baf95e81cf3eb7e44181850534bce7e63cefb1b516d"
-  size   = 73953562
+  blake3 = "e61f04d73b403088878674771246794b0b451e705ef151fd8850e8156be09a8f"
+  sha256 = "0acf1575e2e29f026da54c715700a8980ddeaad7d6b18fca437f6ebbc487bf21"
+  size   = 74415169
 }
 
 artifact riscv64 {
-  url    = "https://github.com/pkgforge-dev/Zathura-AppImage/releases/download/2026.10.23-2%402026-12-02_1796197398/Zathura-2026.10.23-2-anylinux-riscv64.AppImage"
+  url    = "https://github.com/pkgforge-dev/Zathura-AppImage/releases/download/2026.10.23-2%402026-12-22_1797965728/Zathura-2026.10.23-2-anylinux-riscv64.AppImage"
   format = appimage
   abi    = bundled
-  blake3 = "90a9924dbc3260b123b63966ed965f17b55e5e4379e028285717bad25bac2460"
-  sha256 = "aa2afd9fed0a5b1c116da2c0b4d6b5b0db130e226be41ab3a043257f7b67bb6b"
-  size   = 84801843
+  blake3 = "1eea4467277dc808bf3cd332214ca3053c8409fa20196ab94571b1607c4b5862"
+  sha256 = "68a2791737ae16c9495c5732bb83e88a1bd22d09021d7dbd8dee11b39be6798f"
+  size   = 84823455
 }
 
 artifact x86_64 {
-  url    = "https://github.com/pkgforge-dev/Zathura-AppImage/releases/download/2026.10.23-2%402026-12-02_1796197398/Zathura-2026.10.23-2-anylinux-x86_64.AppImage"
+  url    = "https://github.com/pkgforge-dev/Zathura-AppImage/releases/download/2026.10.23-2%402026-12-22_1797965728/Zathura-2026.10.23-2-anylinux-x86_64.AppImage"
   format = appimage
   abi    = bundled
-  blake3 = "f7d74877f4b2074fbeb1963fb16aa73888b98984069ce4997bdcac3a12353b3c"
-  sha256 = "b5bbd4f257889799a177b9d56e6eeff8f9f9cf844e16752245928f636410ac16"
-  size   = 74360655
+  blake3 = "5998c3d1836e9b9b2c85d1a9ee57f8928f095965d60357a27706c0cc9d76ed56"
+  sha256 = "fcfba26fe612de1833db9e5b44d82e2c62ddf170a5145551df5b44a9ad88e523"
+  size   = 74925104
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/pwmt/zathura/9f150f1994f709a3d639ed8471db07045431ded3/LICENSE"
+  blake3 = "ffbb07867bbd1f542d9aebf5bae16995060c5ad5099aee252c22fd7a78605d89"
+  sha256 = "d24cf9eba9b605d2f05880b23f849be7797565f57d7e6e7243f153df1dbf67c2"
 }
