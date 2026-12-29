@@ -1,0 +1,19 @@
+date = "2026-12-28T17:35:26Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/WeChat-AppImage/releases/download/4.1.13.29%402026-12-28_1798479325/wechat-4.1.13.29-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "8eb032b50a5c068bcf2ff3642c9c950438197639013d1868a318a57cb280e924"
+  sha256 = "75b6471772fec065ba0b54426e3c7a58694794f14afcbecb6c92a1088611c3b8"
+  size   = 293077391
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/WeChat-AppImage/releases/download/4.1.13.29%402026-12-28_1798479325/wechat-4.1.13.29-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "76eded5311b3b52fd24e4c7c5f94e38b13ed183462c9cbfc8fe2c549f025a574"
+  sha256 = "8d41de453750a633f4e30a8a6b8cb3a00c4c6ea5fae6d1e6d0d368b9cdb0efda"
+  size   = 301935281
+}
