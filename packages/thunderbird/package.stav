@@ -1,0 +1,14 @@
+name        = "thunderbird"
+description = "Email, calendar, chat and newsfeed client from Mozilla"
+homepage    = ["https://www.thunderbird.net", "https://github.com/thunderbird/thunderbird-desktop"]
+license     = "MPL-2.0"
+maintainer  = [qaidvoid]
+category    = [Calendar, Email, Network]
+repology    = ["thunderbird"]
+
+update github { repo = "pkgforge-dev/Thunderbird-AppImage" }
+
+artifact x86_64 {
+  arch  = x86_64
+  asset = "Thunderbird-#{self.version}-anylinux-x86_64.AppImage"
+}
