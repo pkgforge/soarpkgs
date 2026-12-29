@@ -1,0 +1,19 @@
+date = "2026-12-29T10:49:28Z"
+
+artifact aarch64 {
+  url    = "https://github.com/Vita3K/Vita3K/releases/download/continuous/Vita3K-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "885628e69b73cb21130c3e1a32ae8a761ae1256ea39bd88a6ba3ded11f9d1c5a"
+  sha256 = "d9b5fa77f7d97fdce4698ac64b00f955a9f1929c79430026116d1512e914b236"
+  size   = 91710208
+}
+
+artifact x86_64 {
+  url    = "https://github.com/Vita3K/Vita3K/releases/download/continuous/Vita3K-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "1b05381ee1dfbbabb11b2bd1e4a0e17f8f4f613175618ea8e84a6163fd1e4d24"
+  sha256 = "03dbb26727426b2055e87ab73af6cedcf88a53a15822452af77dbd39028054f6"
+  size   = 91259345
+}

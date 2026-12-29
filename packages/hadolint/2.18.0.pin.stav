@@ -1,0 +1,19 @@
+date = "2026-12-28T02:22:24Z"
+
+artifact aarch64 {
+  url    = "https://github.com/hadolint/hadolint/releases/download/v2.18.0/hadolint-Linux-arm64"
+  format = binary
+  abi    = static
+  blake3 = "ef2858651a20a51c89f66c226da772b9d31564a0a4ee985760ba98d1b08b67a9"
+  sha256 = "61f3c19cecbc4f68966210e2af62add08648b7d321ef60e92f3710b8834cce3f"
+  size   = 56323368
+}
+
+artifact x86_64 {
+  url    = "https://github.com/hadolint/hadolint/releases/download/v2.18.0/hadolint-Linux-x86_64"
+  format = binary
+  abi    = static
+  blake3 = "ae4ec13eeac4ab78fd00bdf9577e405906fd54cd2a83efeb754c63e8ff1ed9b6"
+  sha256 = "5b4c1223c8490760ac79cc6993233a265c6f939ebd76c6abe86b4780b4753c68"
+  size   = 51874248
+}
