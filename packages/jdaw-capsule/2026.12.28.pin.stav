@@ -1,0 +1,16 @@
+date = "2026-12-28T20:03:31Z"
+
+artifact x86_64 {
+  url    = "https://github.com/javiercplus/jdaw-capsule/releases/download/v2026.12.28/jdaw-capsule-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "70d9cf20c7ecf415c6a724eec85f2adb556c7490666e2dc76febf23e2d3142b8"
+  sha256 = "ca6c7c23b4fde5a53e1144c53a89f2580530feb39fae64824e7fc6d0d696db0f"
+  size   = 46306339
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/javiercplus/jdaw-capsule/7629db5b90864e3acda82419bb1afc5ebbfac655/LICENSE"
+  blake3 = "3f6293b4598c7bbd05935ed7b5cd4b9a7f13ca58e50405556649cf250e761330"
+  sha256 = "0318d153cc2d6de8dcc570c553f5220c06edd1c0ecf72e19367bf79a718fb3b5"
+}
