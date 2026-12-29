@@ -1,0 +1,25 @@
+date = "2026-12-28T17:41:42Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Monstar-AppImage/releases/download/1.5.0%402026-12-28_1798479701/Monstar-1.5.0-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "4680ed1582d62f27aab9ed9900e559de193dfc0a848703612c0f39de5b9d45be"
+  sha256 = "b0ef4a048dbf28f283452eb555724e6f24e2ab0bd1d18f945e39b42ce896c468"
+  size   = 26698477
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Monstar-AppImage/releases/download/1.5.0%402026-12-28_1798479701/Monstar-1.5.0-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "36852725156ec3004773d08b65bb160c06068d01911cd76a9f0169fbbf0786e5"
+  sha256 = "9b26f6d74c7b22809167c98bbaa024e9aaf87476cf1100089579b5bc000472c6"
+  size   = 11187861
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/rockorager/monstar/983d2079f96223d4e845c67cd090003549205c48/LICENSE"
+  blake3 = "e7811f681762c753a9e432ee2f27c85965730637b442144bdf501c16ea2b9ee6"
+  sha256 = "ea426cf1551287bc67be687653cfcc050fc159b9b2471512c7ef77c754ccf908"
+}
