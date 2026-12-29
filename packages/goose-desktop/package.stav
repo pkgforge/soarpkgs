@@ -1,17 +1,20 @@
 name        = "goose-desktop"
-description = "Unofficial AppImage of goose [Maintainer=@mnalmahmud]"
-homepage    = ["https://github.com/pkgforge-dev/goose-Desktop-AppImage"]
-license     = "MIT"
+description = "Extensible AI agent that installs, executes, edits and tests with any LLM"
+homepage    = ["https://goose-docs.ai", "https://github.com/aaif-goose/goose"]
+license     = "Apache-2.0"
 maintainer  = [qaidvoid]
+category    = [ArtificialIntelligence, Development]
+repology    = ["goose-ai-agent"]
 
 update github { repo = "pkgforge-dev/goose-Desktop-AppImage" }
 
-artifact x86_64 {
-  arch  = x86_64
-  asset = "Goose-#{self.version}-anylinux-x86_64.AppImage"
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "Goose-#{self.version}-anylinux-#{a}.AppImage"
+  }
 }
 
-artifact aarch64 {
-  arch  = aarch64
-  asset = "Goose-#{self.version}-anylinux-aarch64.AppImage"
-}
+extra LICENSE { repo = "https://github.com/aaif-goose/goose", path = "LICENSE" }
