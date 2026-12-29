@@ -1,17 +1,18 @@
 name        = "wechat"
-description = "Unofficial AppImage of WeChat for Linux [Maintainer=@sorubedo]"
-homepage    = ["https://github.com/pkgforge-dev/WeChat-AppImage"]
-license     = "MIT"
+description = "Tencent WeChat messenger"
+homepage    = ["https://linux.weixin.qq.com"]
+license     = "LicenseRef-Proprietary"
 maintainer  = [qaidvoid]
+category    = [Chat, InstantMessaging, Network]
+repology    = ["wechat"]
 
 update github { repo = "pkgforge-dev/WeChat-AppImage" }
 
-artifact x86_64 {
-  arch  = x86_64
-  asset = "wechat-#{self.version}-anylinux-x86_64.AppImage"
-}
+let arches: List<Arch> = [x86_64, aarch64]
 
-artifact aarch64 {
-  arch  = aarch64
-  asset = "wechat-#{self.version}-anylinux-aarch64.AppImage"
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "wechat-#{self.version}-anylinux-#{a}.AppImage"
+  }
 }
