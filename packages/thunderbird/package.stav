@@ -1,8 +1,10 @@
 name        = "thunderbird"
-description = "Unofficial AppImage of Thunderbird [Maintainer=@Samueru-sama]"
-homepage    = ["https://github.com/pkgforge-dev/Thunderbird-AppImage"]
-license     = "MIT"
+description = "Email, calendar, chat and newsfeed client from Mozilla"
+homepage    = ["https://www.thunderbird.net", "https://github.com/thunderbird/thunderbird-desktop"]
+license     = "MPL-2.0"
 maintainer  = [qaidvoid]
+category    = [Calendar, Email, Network]
+repology    = ["thunderbird"]
 
 update github { repo = "pkgforge-dev/Thunderbird-AppImage" }
 
