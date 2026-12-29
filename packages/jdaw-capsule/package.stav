@@ -1,0 +1,15 @@
+name        = "jdaw-capsule"
+description = "Portable environment manager for Linux music production"
+homepage    = ["https://github.com/javiercplus/jdaw-capsule"]
+license     = "BSD-3-Clause"
+maintainer  = [javiercplus]
+category    = [Audio, AudioVideo, Utility]
+
+update github { repo = "javiercplus/jdaw-capsule" }
+
+artifact x86_64 {
+  arch  = x86_64
+  asset = "*x86_64.AppImage"
+}
+
+extra LICENSE { repo = "https://github.com/javiercplus/jdaw-capsule", path = "LICENSE" }
