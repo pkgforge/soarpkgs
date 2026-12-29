@@ -1,17 +1,20 @@
 name        = "rscode"
-description = "Unofficial pkgforge AppImage for RSCode"
-homepage    = ["https://github.com/pkgforge-dev/rscode-appimage"]
-license     = "MIT"
+description = "Visual Studio Code, rebuilt in Rust"
+homepage    = ["https://rscode.app", "https://github.com/rokartur/rscode"]
+license     = "Apache-2.0"
 maintainer  = [qaidvoid]
+category    = [Development, IDE, TextEditor]
+repology    = ["rscode"]
 
 update github { repo = "pkgforge-dev/rscode-appimage" }
 
-artifact x86_64 {
-  arch  = x86_64
-  asset = "RSCode-#{self.version}-anylinux-x86_64.AppImage"
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "RSCode-#{self.version}-anylinux-#{a}.AppImage"
+  }
 }
 
-artifact aarch64 {
-  arch  = aarch64
-  asset = "RSCode-#{self.version}-anylinux-aarch64.AppImage"
-}
+extra LICENSE { repo = "https://github.com/rokartur/rscode", path = "LICENSE.txt" }
