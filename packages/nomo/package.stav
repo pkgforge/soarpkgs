@@ -1,0 +1,21 @@
+name        = "nomo"
+description = "A fast native Markdown editor with WYSIWYG, source and split views"
+homepage    = ["https://nomo-md.github.io", "https://github.com/nomo-md/nomo"]
+license     = "AGPL-3.0-or-later"
+maintainer  = [qaidvoid]
+category    = [Office, TextEditor]
+note        = ["Requires xdg-desktop-portal for file dialogs"]
+repology    = ["nomo"]
+source      = "https://github.com/nomo-md/nomo"
+
+update github { repo = "onelf-pkgs/nomo" }
+
+let arches: List<Arch> = [x86_64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    url        = "https://github.com/onelf-pkgs/nomo/releases/download/v#{self.version}/nomo-#{a}.onelf"
+    install_as = "bin/nomo"
+  }
+}
