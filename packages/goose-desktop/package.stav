@@ -1,0 +1,20 @@
+name        = "goose-desktop"
+description = "Extensible AI agent that installs, executes, edits and tests with any LLM"
+homepage    = ["https://goose-docs.ai", "https://github.com/aaif-goose/goose"]
+license     = "Apache-2.0"
+maintainer  = [qaidvoid]
+category    = [ArtificialIntelligence, Development]
+repology    = ["goose-ai-agent"]
+
+update github { repo = "pkgforge-dev/goose-Desktop-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "Goose-#{self.version}-anylinux-#{a}.AppImage"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/aaif-goose/goose", path = "LICENSE" }

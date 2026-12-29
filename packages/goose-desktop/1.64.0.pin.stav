@@ -1,0 +1,25 @@
+date = "2026-12-22T18:44:22Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/download/1.64.0%402026-12-22_1797965059/Goose-1.64.0-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "fe86a5073af919e1d84087bfd31bca695d987a8cecbbc936c4a21eab941a099d"
+  sha256 = "e082c5070c24c0e8655ef78387e909d4ed4be4eef7466c565a5288a3f781f290"
+  size   = 191090950
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/download/1.64.0%402026-12-22_1797965059/Goose-1.64.0-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "62d5f8ed74ecb39f4d7fc7d787974dba43b16b5311d4ee7147fad87fbf7aa353"
+  sha256 = "99b3412f88d79015bbc36949cae6c160d64f23ee4dfe6074083f67b9834ecec9"
+  size   = 193506487
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/aaif-goose/goose/250d77def390b48065d22aa8841e1404361b69d8/LICENSE"
+  blake3 = "54449d4c7f4fe61666d65aa8776e7c77f07dfdcbc662f561d069693958c2adbb"
+  sha256 = "44459b86c2e96fdbfd8a6b5c33d30d4b04b5293fcb2ec96fe4dcc4e0f90b8962"
+}
