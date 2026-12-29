@@ -1,0 +1,19 @@
+date = "2026-12-29T03:20:50Z"
+
+artifact aarch64 {
+  url    = "https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Linux_arm64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "dba087d539c82b0cd035c9e70652d504f69471226d8148fb26de4db032581725"
+  sha256 = "d3d0bccc7de6790e5e8d0257e30b383e3c5601e785ef69b7174cae88cb78b0b2"
+  size   = 7673518
+}
+
+artifact x86_64 {
+  url    = "https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Linux_x86_64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "a6774b838226b6aa9ff7a561bb1e7ef0f3929671a092be206792f7365279a625"
+  sha256 = "0eafdea6f82368a37e988c55c27def515bc04665c83192d1099a9029a879525d"
+  size   = 8382674
+}
