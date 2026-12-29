@@ -1,0 +1,21 @@
+name        = "neovim"
+description = "Vim-fork focused on extensibility and usability"
+homepage    = ["https://neovim.io", "https://github.com/neovim/neovim"]
+license     = "Apache-2.0 AND Vim"
+maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, TextEditor]
+repology    = ["neovim"]
+
+update github { repo = "pkgforge-dev/Neovim-AppImage" }
+
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    asset      = "Neovim-#{self.version}-anylinux-#{a}.AppImage"
+    install_as = "bin/nvim"
+  }
+}
+
+extra LICENSE { repo = "https://github.com/neovim/neovim", path = "LICENSE.txt" }
