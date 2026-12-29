@@ -1,17 +1,18 @@
 name        = "qq"
-description = "Unofficial AppImage of QQ for Linux with linuxqq-wayland-fix [Maintainer=@sorubedo]"
-homepage    = ["https://github.com/pkgforge-dev/QQ-AppImage-Enhanced"]
-license     = "MIT"
+description = "Tencent QQ messenger, bundled with linuxqq-wayland-fix"
+homepage    = ["https://im.qq.com/linuxqq", "https://github.com/SHORiN-KiWATA/linuxqq-wayland-fix"]
+license     = "LicenseRef-Proprietary"
 maintainer  = [qaidvoid]
+category    = [Chat, InstantMessaging, Network]
+repology    = ["linuxqq"]
 
 update github { repo = "pkgforge-dev/QQ-AppImage-Enhanced" }
 
-artifact x86_64 {
-  arch  = x86_64
-  asset = "QQ-#{self.version}-anylinux-x86_64.AppImage"
-}
+let arches: List<Arch> = [x86_64, aarch64]
 
-artifact aarch64 {
-  arch  = aarch64
-  asset = "QQ-#{self.version}-anylinux-aarch64.AppImage"
+for a in arches {
+  artifact "#{a}" {
+    arch  = a
+    asset = "QQ-#{self.version}-anylinux-#{a}.AppImage"
+  }
 }
