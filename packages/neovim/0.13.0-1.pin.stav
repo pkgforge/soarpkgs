@@ -1,0 +1,25 @@
+date = "2026-12-23T10:23:03Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Neovim-AppImage/releases/download/0.13.0-1%402026-12-23_1798021382/Neovim-0.13.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "e47197396835fcec037cfbb07a699982e04a575abd58d2debafa8a54f22da739"
+  sha256 = "992de279242192f139ac625b9364f52e3cc48002a039bcb2f579c284735510f6"
+  size   = 13009308
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Neovim-AppImage/releases/download/0.13.0-1%402026-12-23_1798021382/Neovim-0.13.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "b8c7eaa2cfa079e2f8dadbb76dbdc6007baf1bf4ed7df70fcb945ec09239be3a"
+  sha256 = "a9018194c17a31cbd470af9cf06d60137b3ab2b1f112502a52e739d72e19e41c"
+  size   = 13532981
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/neovim/neovim/9e12583694a2458e713123b716b23839eac9c93e/LICENSE.txt"
+  blake3 = "ebbd28091e50960a1defc60986a680d68d843736aaaec1b72a8f9f36e145b358"
+  sha256 = "80fe079a606c23be836bfa4a2b130a8255293b518d9a7b8e82ae1f73644ee6e3"
+}

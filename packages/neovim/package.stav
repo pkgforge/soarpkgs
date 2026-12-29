@@ -1,17 +1,21 @@
 name        = "neovim"
-description = "Unofficial AppImage of Neovim [Maintainer=@domesya]"
-homepage    = ["https://github.com/pkgforge-dev/Neovim-AppImage"]
-license     = "MIT"
+description = "Vim-fork focused on extensibility and usability"
+homepage    = ["https://neovim.io", "https://github.com/neovim/neovim"]
+license     = "Apache-2.0 AND Vim"
 maintainer  = [qaidvoid]
+category    = [ConsoleOnly, Development, TextEditor]
+repology    = ["neovim"]
 
 update github { repo = "pkgforge-dev/Neovim-AppImage" }
 
-artifact x86_64 {
-  arch  = x86_64
-  asset = "Neovim-#{self.version}-anylinux-x86_64.AppImage"
+let arches: List<Arch> = [x86_64, aarch64]
+
+for a in arches {
+  artifact "#{a}" {
+    arch       = a
+    asset      = "Neovim-#{self.version}-anylinux-#{a}.AppImage"
+    install_as = "bin/nvim"
+  }
 }
 
-artifact aarch64 {
-  arch  = aarch64
-  asset = "Neovim-#{self.version}-anylinux-aarch64.AppImage"
-}
+extra LICENSE { repo = "https://github.com/neovim/neovim", path = "LICENSE.txt" }
