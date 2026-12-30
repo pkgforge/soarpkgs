@@ -1,0 +1,19 @@
+date = "2026-12-30T08:43:55Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/RocksnDiamonds-AppImage/releases/download/4.4.3.0-1%402026-12-30_1798620233/Rocks.N.Diamonds-4.4.3.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "db477ba6d34fa889f0b4ea1c449a88283f2d173a924adcfc92870a594b261ef4"
+  sha256 = "68b769916bfe06d30625b6c05bbcfdaa823de626dc0ad5e68fd1e4ca906d4713"
+  size   = 126890305
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/RocksnDiamonds-AppImage/releases/download/4.4.3.0-1%402026-12-30_1798620233/Rocks.N.Diamonds-4.4.3.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "8b57d9ff1c78db58a7c9cb95a5e1005206e6ef384c421922e240502e10e4a0cf"
+  sha256 = "a5f5e8161043897fd7d84eecaded10d869dab8fed6cb24030878d3391beaf63b"
+  size   = 130283770
+}

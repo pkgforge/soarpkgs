@@ -1,0 +1,19 @@
+date = "2026-12-30T07:32:21Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Taradino-AppImage/releases/download/25cb1f688%402026-12-30_1798615940/Taradino-25cb1f688-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "09b4023a147eb85c4b9769db02680f21396dfa6ccce23ef0078cf0c77e6b76a7"
+  sha256 = "cee5c85539ef78ba2a04d95d0020bf9ad9abb14ba5dabbd66b1bf68849eb7144"
+  size   = 22953635
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Taradino-AppImage/releases/download/25cb1f688%402026-12-30_1798615940/Taradino-25cb1f688-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "381d262b29d63ce65431be47a695d2a187cb9e7b16f9e56e8d99de0ece83e7d8"
+  sha256 = "4154a8cc01dfec018ffa02391d37a7054174536c1c193840ce981be31530a006"
+  size   = 23585689
+}

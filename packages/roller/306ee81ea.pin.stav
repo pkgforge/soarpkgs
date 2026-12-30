@@ -1,0 +1,19 @@
+date = "2026-12-30T08:53:52Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/download/306ee81ea%402026-12-30_1798620830/Roller-306ee81ea-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "eaecc6c34f0fe7ce1f40d8041a5c5ddcc5df950316ed00680027e4ad8546f653"
+  sha256 = "435c793ae0215cda525c004432a0038ebd955502761c5ee32b6cdeddc8605e27"
+  size   = 52930573
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/download/306ee81ea%402026-12-30_1798620830/Roller-306ee81ea-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "7fad84adb66aa84219de44e2078af598d13e8cf542645b1af82aaaecf87bafd5"
+  sha256 = "53eaae06e9e4c1b94a5a6f2f941bfe4e8207b0765e77724fe92ae6efd422a06e"
+  size   = 51810514
+}

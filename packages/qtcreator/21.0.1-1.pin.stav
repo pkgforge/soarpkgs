@@ -1,0 +1,19 @@
+date = "2026-12-30T08:42:59Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/QtCreator-AppImage/releases/download/21.0.1-1%402026-12-30_1798620177/Qt_Creator-21.0.1-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "42016c3399b2c32118b40d037bee2825859d727a3c0953349183b186b1f28988"
+  sha256 = "d777f21fd489f5631f5b61254c042874fb0c87f3dc7f2db97b553706dda58687"
+  size   = 281319015
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/QtCreator-AppImage/releases/download/21.0.1-1%402026-12-30_1798620177/Qt_Creator-21.0.1-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "54c8baafaee61c6a6025eac4585cc573321a847a4e6d558b8df1b8493b378286"
+  sha256 = "6c7afa6003917e64704830c9077210ce1910ec52b6de25552affa7a7b45e098f"
+  size   = 285591454
+}

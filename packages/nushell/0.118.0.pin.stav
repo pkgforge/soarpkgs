@@ -1,0 +1,28 @@
+date = "2026-12-30T08:08:49Z"
+
+artifact aarch64 {
+  url    = "https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-aarch64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "87422d0b962df80b1ebefaba3b76aee23c1686a35893002d5cf3e7853e81a81c"
+  sha256 = "0d3c1a8db25e21b922c48a6b7837b9ed09e4e12fe1b215942f8145605de1e6ec"
+  size   = 111069139
+}
+
+artifact riscv64 {
+  url    = "https://github.com/pkgforge/builds/releases/download/nushell-0.118.0/nushell-0.118.0-riscv64-linux.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "55db313ec488d707d5e9f3a0297c722fd8cb4ae7d9b8fea5c6c333ba617cfafd"
+  sha256 = "e583102a8b7b4dd5a4ba3ea174b470f6c62c5e2d84a8d3b0b91b38fec1d1cf74"
+  size   = 29150575
+}
+
+artifact x86_64 {
+  url    = "https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "0ce6425ece07b71d6966cff049d951eeaa85f0388d2b87bf1c93cdacadba2014"
+  sha256 = "e092c5e6ce99401850b12cc7e8e7ff642c5f976db13130e2a2add7e4f2b87b56"
+  size   = 115858611
+}

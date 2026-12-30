@@ -1,0 +1,34 @@
+date = "2026-12-30T07:58:47Z"
+
+artifact aarch64 {
+  url    = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "560f3ebadeaf4af501f7200a8fe6b56a5060c510a1b35e9519b74a4f0dcfd903"
+  sha256 = "acd6f7ffcc717c5b1d701c64cfd07069998def4fc424b7213e242869c7ce1c56"
+  size   = 2033662
+}
+
+artifact riscv64 {
+  url    = "https://github.com/pkgforge/builds/releases/download/bottom-0.16.1/bottom-0.16.1-riscv64-linux.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "59c3aa353863e358bd26991d2b74a261e16b07cbb6fba29313adf2fb17047c50"
+  sha256 = "a2456a105a98ec58552c42546901cf07c03374b20c82ef886d395b01ff3b0a31"
+  size   = 2153534
+}
+
+artifact x86_64 {
+  url    = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "09ba1df40aa6c43369472f89cf579d5f51dc100cbf5274abad474280c04390b2"
+  sha256 = "fcb1170a90dd45e267eba4f6c886153439280dba60dbc6f5fdff289d887f2cb1"
+  size   = 2280715
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/ClementTsang/bottom/10e36ec21823304aba3b9b8fffa9defa93fd0ace/LICENSE"
+  blake3 = "8a3f8551b9b13f1aefa6da147fb3ca54e55707ca4ba1bb7d464cea9d2f00e137"
+  sha256 = "89855774cfcb4b828306549bdb9d3424c15bebf01d60a59e6c98ff0e2896da9e"
+}

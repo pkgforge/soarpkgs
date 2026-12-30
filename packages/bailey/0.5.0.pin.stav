@@ -1,0 +1,19 @@
+date = "2026-12-30T08:07:02Z"
+
+artifact aarch64 {
+  url    = "https://github.com/QaidVoid/bailey/releases/download/v0.5.0/bailey-0.5.0-aarch64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "4b7e139d8824f3c60e51822c0abf6c4057aa38eb2d24931056b958605ffb341f"
+  sha256 = "ee0383733d30293b655ab599a08e4f9f2bcfefd8bf41176b0328dee20d34e3eb"
+  size   = 3937910
+}
+
+artifact x86_64 {
+  url    = "https://github.com/QaidVoid/bailey/releases/download/v0.5.0/bailey-0.5.0-x86_64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "23dad8e79ecda0b6318f31b6147640fed1836889ca4a29117a014cb33b3e1319"
+  sha256 = "7e924e659c8530e7bd55f49af8482bd56974b3dc28fc44de6d8067d44127854d"
+  size   = 4310035
+}

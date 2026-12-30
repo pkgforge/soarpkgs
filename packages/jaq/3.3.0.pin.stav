@@ -1,0 +1,16 @@
+date = "2026-12-30T09:59:51Z"
+
+artifact x86_64 {
+  url    = "https://github.com/01mf02/jaq/releases/download/v3.3.0/jaq-x86_64-unknown-linux-musl"
+  format = binary
+  abi    = static
+  blake3 = "0cea7f897b8a4cade3a1dfc3efd92f180bbf6360ed906b923c40fbfe6f3a2af4"
+  sha256 = "c25be2fcb9085bc584ecd48c938546e3c3dbd2a5d2fef44bb4138c5d93482a79"
+  size   = 4559280
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/01mf02/jaq/4995e17b4e9ed5b5125d5631547cacfc49d93b12/LICENSE-MIT"
+  blake3 = "e236a4d5f14aab8594aa14bb1c7e535f9531925b1fc21d4ab21d322da13cd108"
+  sha256 = "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+}

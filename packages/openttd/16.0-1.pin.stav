@@ -1,0 +1,19 @@
+date = "2026-12-30T09:03:25Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/OpenTTD-AppImage/releases/download/16.0-1%402026-12-30_1798621404/OpenTTD-16.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "43a12c261349fdefb2dee5147f47b0e0fc68eb4b169514064f86a9572109a42a"
+  sha256 = "d2dfc2ba08836ec2fe52d702bd03e21ffbd90ae8b88f78c1b435d882d24ec9e5"
+  size   = 67647045
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/OpenTTD-AppImage/releases/download/16.0-1%402026-12-30_1798621404/OpenTTD-16.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "a9e745114fe8b1ebcd8bda72d10889700511a838a84a79c89aac8436fa9b380f"
+  sha256 = "35296905814d86725dc8f25205d9d28e97081b59b8bf30c28eb534838f568b24"
+  size   = 67069482
+}

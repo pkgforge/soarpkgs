@@ -1,0 +1,19 @@
+date = "2026-12-30T07:48:25Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/QEMU-AppImage/releases/download/11.2.0-1%402026-12-30_1798616904/QEMU-11.1.4-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "e0eee4d55252f793f0a33eb714b860773c9cc27e02c75a709051ab9d5300c99e"
+  sha256 = "13dc8c83111222eb142a31808eab105c64c233b6345b38c12fd0ec71a2b39e84"
+  size   = 170134479
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/QEMU-AppImage/releases/download/11.2.0-1%402026-12-30_1798616904/QEMU-11.2.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "9eaefb8dc58aa8d27b76dd8f59636d7f27e5c16b09f2e4f0c2a99cd0e0143e81"
+  sha256 = "5318203cd8302b387baaabbf8826257725304f9e09bffadb66e594879d9d34ca"
+  size   = 176391330
+}
