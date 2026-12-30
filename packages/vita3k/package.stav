@@ -5,18 +5,16 @@ license     = "GPL-2.0-only"
 maintainer  = [qaidvoid]
 category    = [Emulator, Game]
 repology    = ["vita3k"]
+source      = "https://github.com/Vita3K/Vita3K"
 note        = ["Needs PlayStation Vita firmware and game data, which are not shipped"]
 
-update html {
-  url     = "https://api.github.com/repos/Vita3K/Vita3K/releases/tags/continuous"
-  pattern = r"Corresponding commit: ([0-9a-f]{9})"
-}
+update github { repo = "Vita3K/Vita3K-builds" }
 
 let arches: List<Arch> = [x86_64, aarch64]
 
 for a in arches {
   artifact "#{a}" {
     arch = a
-    url  = "https://github.com/Vita3K/Vita3K/releases/download/continuous/Vita3K-#{a}.AppImage"
+    url  = "https://github.com/Vita3K/Vita3K-builds/releases/download/#{self.version}/Vita3K-#{a}.AppImage"
   }
 }
