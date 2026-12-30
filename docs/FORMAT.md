@@ -198,6 +198,11 @@ fits an old pin is an error, rather than an old version that silently stops
 installing. Resolving a release whose tag has moved, such as `continuous`,
 replaces the pin it used to resolve to.
 
+Upstream sometimes replaces a file without a new version. `soar recipe resolve`
+notices this from the checksums that GitHub reports, pins the file again and
+prints both checksums. The automated update pull request starts with a warning
+that lists these files. Find out why a file changed before merging its new pin.
+
 ## maintainers.stav
 
 ```stav
