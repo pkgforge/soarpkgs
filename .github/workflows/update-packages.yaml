@@ -50,6 +50,23 @@ jobs:
           soar recipe resolve --jobs 8 ${{ inputs.packages }} 2>&1 | tee resolve.log || true
           sed -n 's/^error: \([^:]*\): .*/\1/p' resolve.log | sort -u > failed.txt
 
+          # A file that changed without a new version can be a harmless
+          # rebuild or a tampered release, so the pull request opens with it.
+          rows=$(sed -nE 's#^([^:]+): (.+) was replaced upstream: (.*/)([^/ ]+) had sha256 ([0-9a-f]{12})[0-9a-f]*, now ([0-9a-f]{12})[0-9a-f]*$#| **\1** | \2 | [`\4`](\3\4) | `\5` | `\6` |#p' resolve.log | sort)
+          : > replaced.md
+          if [ -n "$rows" ]; then
+            {
+              echo "> [!WARNING]"
+              echo "> **Upstream replaced these files without a new version.**"
+              echo "> Find out why, and check the new pins, before you merge."
+              echo
+              echo "| Package | Version | File | Pinned sha256 | New sha256 |"
+              echo "|---|---|---|---|---|"
+              echo "$rows"
+              echo
+            } > replaced.md
+          fi
+
       # Resolve checks each pin it writes, so this only fails when something
       # outside a single package is wrong, which is worth stopping for.
       - name: Check tree
@@ -66,6 +83,7 @@ jobs:
           fi
           echo "changed=true" >> "$GITHUB_OUTPUT"
           {
+            cat replaced.md
             echo "## Package updates"
             echo
             echo '```'
@@ -86,12 +104,9 @@ jobs:
         run: |
           set -euo pipefail
           {
+            cat replaced.md
             echo "Automated version bump. Each new pin records a resolved URL,"
             echo "its hashes and what it needs from the host."
-            echo
-            echo "Review the hashes: a changed hash on an *unchanged* version means"
-            echo "upstream replaced an artifact in place, which is worth"
-            echo "investigating before merging."
             echo
             echo "## Package updates"
             echo
