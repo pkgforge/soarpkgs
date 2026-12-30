@@ -1,0 +1,19 @@
+date = "2026-12-30T09:41:44Z"
+
+artifact aarch64 {
+  url    = "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-linux-arm64.tar.xz"
+  format = binary
+  abi    = static
+  blake3 = "42c5858558aeaf1149afad29ec0262d57618acb8452d3fb82bb04140913c3794"
+  sha256 = "0258c6db458e72ea7bdcf7537f5ea7a0668b6427dd87858aebec715a31d6149b"
+  size   = 1321580
+}
+
+artifact x86_64 {
+  url    = "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-linux-x64.tar.xz"
+  format = binary
+  abi    = static
+  blake3 = "2bc7f0bab4e47b51db5858bc57b02c5e128e464e6a7bc8abf53f71e54de05d19"
+  sha256 = "727abe35ce156da6eb45c369467e2d10ca22939b647fe5c011745d9556a55615"
+  size   = 1576456
+}

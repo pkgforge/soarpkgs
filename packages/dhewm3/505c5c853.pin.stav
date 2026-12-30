@@ -1,0 +1,19 @@
+date = "2026-12-30T10:06:32Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/download/505c5c853%402026-12-30_1798625190/Dhewm3-505c5c853-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "85335737b74a458c9b30dfbc23646ca4898fa109ecc96b93504f3416dc52c41b"
+  sha256 = "bcb48a4fd1773ab3160dabc4c97c115642f5f979c09ecb58b35f0ccec5f52a91"
+  size   = 26923849
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/download/505c5c853%402026-12-30_1798625190/Dhewm3-505c5c853-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "7696da02173fa8465e06d0733db1bd578b77178e5fb5be5d384901029141c182"
+  sha256 = "67844d324a9b783010e3f661c7bcefd7b56689269349748f6738bc142fe6c236"
+  size   = 27433383
+}

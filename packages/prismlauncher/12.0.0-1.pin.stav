@@ -1,0 +1,19 @@
+date = "2026-12-30T08:43:29Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/PrismLauncher-AppImage-Enhanced/releases/download/12.0.0-1%402026-12-30_1798620207/Prism_Launcher-12.0.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "920d33a509b9a64370f78777d7eb68a3ba10bb28776096b29e2854bbaa5231cb"
+  sha256 = "4d5397d007a620069c6b506bfd46ea2c243f19ffa0903407711c4714d7e48cb5"
+  size   = 51844816
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/PrismLauncher-AppImage-Enhanced/releases/download/12.0.0-1%402026-12-30_1798620207/Prism_Launcher-12.0.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "b04cd26d6e556fdab41f39fd4260eb1bcc567a7a166e183cf28cc33500a06caf"
+  sha256 = "926b8819c78940bc95636f5684888d1e2f5f656346e86128bc63836e46810c82"
+  size   = 50027722
+}

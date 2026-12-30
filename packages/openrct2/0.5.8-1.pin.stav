@@ -1,0 +1,19 @@
+date = "2026-12-30T09:08:52Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/OpenRCT2-AppImage-Enhanced/releases/download/0.5.8-1%402026-12-30_1798621730/OpenRCT2-0.5.8-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "b2affba9df2f69386ba741a00cccac52b7c8a9e28e019300841c71e1382f86e6"
+  sha256 = "e9deaa39a9321df9038303798992cae9bfa228a42cb1e5d5e05c661f929f745f"
+  size   = 95776684
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/OpenRCT2-AppImage-Enhanced/releases/download/0.5.8-1%402026-12-30_1798621730/OpenRCT2-0.5.8-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "9828cab7399a7f21b8862509ba2e8803d5a5425bf7bcc7d071cfddf54ca5f0cd"
+  sha256 = "835f1dfe8037e646dc701eface8e38682a2d62371f73e55dcf3d4cdcc35a66d7"
+  size   = 96112477
+}

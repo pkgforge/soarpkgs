@@ -1,0 +1,25 @@
+date = "2026-12-30T06:51:39Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/ClassiCube-AppImage/releases/download/74622c726%402026-12-30_1798613498/ClassiCube-74622c726-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "c42ce9d2606713351851b7a9f0099d968db7f2215c7fb8262a3806bcb1814514"
+  sha256 = "344188f047dc212b452e6e1c767b61eabc3c6a5a4bdb206e3860d9c53048127f"
+  size   = 25496342
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/ClassiCube-AppImage/releases/download/74622c726%402026-12-30_1798613498/ClassiCube-74622c726-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "65cea646e5ed02b87578b6dc1d94a68d414d5c94e8d52ac613ef0ee7baf1d9f3"
+  sha256 = "ec8ce128553b172a2d072fb30bff33c1e742f698f4ff20eabd56a0848892f718"
+  size   = 26076484
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/ClassiCube/ClassiCube/74622c72624ab4b4418c0dfdb7c9a18b23cfb276/license.txt"
+  blake3 = "ebaab62589fbef09bafb36d7290b52230a55dabcfd045b60749c92248cf651e5"
+  sha256 = "a3c404fb40407b79841d8c1d93f76ff406004a880a16cea29d74d767438dd48f"
+}

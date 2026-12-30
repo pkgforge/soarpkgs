@@ -1,0 +1,25 @@
+date = "2026-12-30T13:26:31Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Piglit-AppImage/releases/download/82007ed17%402026-12-30_1798637190/Piglit-82007ed17-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "3ee86a6630c77f9df4209dc95dc1a6b865699df376fba18652d85eccd5a2de99"
+  sha256 = "b91f988091f1be7e99c80cb1e944658df66ff7fca99485e46212bf74cceccbc6"
+  size   = 50591120
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Piglit-AppImage/releases/download/82007ed17%402026-12-30_1798637190/Piglit-82007ed17-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "62ccfaba1232c2497ec3055f93d91371c10b511bef3b33c3f61299672a071319"
+  sha256 = "4931e9b4273509b69f64b0d759660412cb9a64a8b329a1b859719e7ea2af39d7"
+  size   = 52881576
+}
+
+extra LICENSE {
+  url    = "https://gitlab.freedesktop.org/mesa/piglit/-/raw/9306d7c7414f4a0fed7dce36611d9fd298c67c5f/COPYING"
+  blake3 = "6d1bc56df39b5f3f46840e2f928fc18ae6653a57265d7dbe9cb776c13a73bb00"
+  sha256 = "dcc398730859aee7cc1d6aa57f526f8d181b47bb3a49830e85b5723d5bc2c3bc"
+}

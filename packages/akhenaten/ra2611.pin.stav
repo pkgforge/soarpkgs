@@ -1,0 +1,19 @@
+date = "2026-12-30T09:47:49Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Akhenaten-AppImage/releases/download/ra2611%402026-12-30_1798624067/Akhenaten-ra2611-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "075a344c48819b527e738b0ca2e20a01f3972c2aac6f0c652835391a12122921"
+  sha256 = "e3ecf08881808ebd89d6714d790551330f6bf43b9dc264b887efed07d5768c98"
+  size   = 36442086
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Akhenaten-AppImage/releases/download/ra2611%402026-12-30_1798624067/Akhenaten-ra2611-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "a5e78b999ec5c42c3e94d0fa9ec92180bbd69ec39402f4e98bfaca7e4fd05445"
+  sha256 = "72d56c2e8e8b27b3891b911bdefff96c03d87c069e1d5ad3361123c4ded7c3b0"
+  size   = 35379867
+}

@@ -1,0 +1,19 @@
+date = "2026-12-30T06:54:43Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Ungoogled-Chromium-AppImage/releases/download/159.0.8154.112-1%402026-12-30_1798613682/Ungoogled-Chromium-159.0.8154.112-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "d92db6f4ff39164a88ac5bf6b113165fc3941272476afe56afaaf2174111cf99"
+  sha256 = "74d5dce6f107934a47f4c420fe26deeb98a73bd81f77defd78690ddf5d808cd0"
+  size   = 201610236
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Ungoogled-Chromium-AppImage/releases/download/159.0.8154.112-1%402026-12-30_1798613682/Ungoogled-Chromium-159.0.8154.112-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "d61e5c37acc7fba8338320aab500db16260681b482bc031d033791e081a5e79a"
+  sha256 = "20aa2be9cc9ee03efc5a65b93a56622037ec5f10c0e9e853e450163cd1ee2429"
+  size   = 216282741
+}

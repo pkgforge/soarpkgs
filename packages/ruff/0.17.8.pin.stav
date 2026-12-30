@@ -1,0 +1,34 @@
+date = "2026-12-30T08:02:03Z"
+
+artifact aarch64 {
+  url    = "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "ff9ff693b4689d169a885a6b7436af9c98580e678c4836cdaf6a66d053d72c49"
+  sha256 = "4c2f3c40d424e66fb888fad9b4fdae1f08459f45ddd09bb5b517cbdeac41e2aa"
+  size   = 9661261
+}
+
+artifact riscv64 {
+  url    = "https://github.com/pkgforge/builds/releases/download/ruff-0.17.8/ruff-0.17.8-riscv64-linux.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "9d8ae718e2d00d2e320276340853ee932a8c40823da36e2d56dbcf776746358b"
+  sha256 = "16ccd4909e7cbe6300bb64575d5f9e48ad90991b55cafab8eef89ef7fd2b3f09"
+  size   = 10028689
+}
+
+artifact x86_64 {
+  url    = "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "b62a55aed353ae8a5b7d33a8e3d42ce4f42c5c84a0ab9ae5290ff189827b9ef6"
+  sha256 = "fdd7fac9ac7658db5c045c6683438e08e3f524f9bad68ed7e898b96e3915b96e"
+  size   = 10459518
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/astral-sh/ruff/00bd8a240d3af2a2e324e13b337fd6f4f86e79d3/LICENSE"
+  blake3 = "ea2ae874f29eb954dc153013f2d49b82d864c7c66de0ea8a65ed17e2c13c8128"
+  sha256 = "f8cefa12192e013795946d1156753043cf70aeaf21995c2e0679e6abb7bed54e"
+}

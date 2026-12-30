@@ -1,0 +1,19 @@
+date = "2026-12-29T15:41:53Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Claude-Desktop-AppImage/releases/download/20.3155.2%402026-12-29_1798558912/Claude-20.3155.2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "6a376ea61b97332dc8c47351421bdaa0caa7eb4f97faafd70dc2d41769b17d93"
+  sha256 = "76ce40b0429e02237074ca66c751d331ca07a1310f9fbc554999e7f03772127f"
+  size   = 250077405
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Claude-Desktop-AppImage/releases/download/20.3155.2%402026-12-29_1798558912/Claude-20.3155.2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "0174573e9d19f3c2967f9b01117b68bf5e2454853f0bba8c708a147a26e01e4e"
+  sha256 = "1d1e9e744151db45b5ae833e5b8bfd8afde6915ae697f85368b7e6a7bed4eef1"
+  size   = 251708544
+}

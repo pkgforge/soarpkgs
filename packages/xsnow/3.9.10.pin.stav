@@ -1,0 +1,19 @@
+date = "2026-12-30T06:07:34Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Xsnow-AppImage/releases/download/3.9.10%402026-12-30_1798610853/xsnow-3.9.10-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "20711a549ac215eaab95077f32949c3a29ac0521c7f0223e8a953b1c51ea93ca"
+  sha256 = "99d2bf402ea4aa81e3734bd5f747c29879c77a14f0127d4b3e8926ca9fd0ade1"
+  size   = 22063262
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Xsnow-AppImage/releases/download/3.9.10%402026-12-30_1798610853/xsnow-3.9.10-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "6fe09d2b1b6351d9632ae037a8325252326ce3fcbb29e3a4c216ac718af6fc2a"
+  sha256 = "800511859501de8cc4ee314f5de1ae19a448ca83a3a35b597e3790c8f7069813"
+  size   = 23387999
+}
