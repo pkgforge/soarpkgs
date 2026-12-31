@@ -1,0 +1,25 @@
+date = "2026-12-30T15:27:37Z"
+
+artifact aarch64 {
+  url    = "https://github.com/blacknon/hwatch/releases/download/0.4.3/hwatch-0.4.3.aarch64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "ff9b2261eff2bd8b0041fe713c340b886935970dbbeef0b02da8b380cc950f24"
+  sha256 = "f59ad0149d5433426af1a790ca12b3e4e643c1f9f0dcd7229825a6236843bbed"
+  size   = 2006383
+}
+
+artifact x86_64 {
+  url    = "https://github.com/blacknon/hwatch/releases/download/0.4.3/hwatch-0.4.3.x86_64-unknown-linux-musl.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "8bd18fbfba6cd9e88f18c23f6bb25bc58c592eae5a9cf57e20bf833a08bca963"
+  sha256 = "f1805320c3a8fdecd45a8533c112c581dc2c5b49ed7bb61acdb91459a3930f7c"
+  size   = 2132008
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/blacknon/hwatch/a69fdf50d62da67337803c918c677cc95a67c001/LICENSE"
+  blake3 = "9188f40533af5de02e1efcb9141b692223445abde263c75fdc11b0af4b1344c7"
+  sha256 = "83e4dd21429a91fb7cea67a476032a9641425e5355df2e0f589a738b6ec9fd2c"
+}
