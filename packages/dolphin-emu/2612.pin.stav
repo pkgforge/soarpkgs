@@ -1,0 +1,19 @@
+date = "2026-12-30T22:24:49Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/download/2612%402026-12-30_1798669487/Dolphin_Emulator-2612-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "6229391b922aff4ca2b87444278d7f9cff7289689ab0b1ffa0478416c592c747"
+  sha256 = "9c8fc27b0e4cbe6afe98ec6ca3b33ac322d06b0d87fae399bb06b213f161ea2b"
+  size   = 62916950
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/download/2612%402026-12-30_1798669487/Dolphin_Emulator-2612-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "eb71f4977207daaf1cd5e1cddc6cccccb5b40228e21be3b4b816d127e23352ce"
+  sha256 = "21c613d27a4d61ffdb3ab0e6a81d60ca96559e718f9afd2dac2deb00ac03e41e"
+  size   = 62060661
+}

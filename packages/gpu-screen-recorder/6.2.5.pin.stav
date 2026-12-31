@@ -1,0 +1,19 @@
+date = "2026-12-31T02:00:12Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/gpu-screen-recorder-AppImage/releases/download/6.2.5%402026-12-31_1798682410/gpu-screen-recorder-6.2.5-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "894a5eb81a3b56e16d3a003f6c6cc50a15ae018b40c0d0bc4d98c062c80558b0"
+  sha256 = "c864d6638a53f4dcab92c93ea176e167ed88fb17a36a8ab2bc309564458b420b"
+  size   = 45626109
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/gpu-screen-recorder-AppImage/releases/download/6.2.5%402026-12-31_1798682410/gpu-screen-recorder-6.2.5-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "c6353b64a3331932a1b525530ee43ca55b48b8b83615e837210ed595b16dcb19"
+  sha256 = "75982f14392aa92b79673b656d3b6974527963bde67d3a2b616026115ead30f8"
+  size   = 51331894
+}
