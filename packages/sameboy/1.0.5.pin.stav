@@ -1,0 +1,25 @@
+date = "2027-01-01T22:24:21Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/SameBoy-AppImage/releases/download/1.0.5%402027-01-01_1798842260/SameBoy-1.0.5-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "82f755d451641b57e356c6f4300c5fcdf7cb78473657e21a60a4417cf98cc735"
+  sha256 = "a662fab235d255d27ae1ca419aad7b64394ffc8860e14d455e3744e636bf2c59"
+  size   = 17322396
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/SameBoy-AppImage/releases/download/1.0.5%402027-01-01_1798842260/SameBoy-1.0.5-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "de946d642969d7c27f3087441fe1e10d61526049db3482e0d1ef87c7be0c5c3c"
+  sha256 = "da6171699cb7b5203e732f143318ad8be8d86924034454465777e76fcec026f1"
+  size   = 18046965
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/LIJI32/SameBoy/85eabb9db6f13ad51e9b9cc2fa3e2153128fc291/LICENSE"
+  blake3 = "c1e1022a0bf1ad77d687c8f7e6e07ac307bc3febc7bec28d155362dea9585731"
+  sha256 = "875b2c940181c315fa99ce5292326b985a43cdc4e878b38995066d6b495ff151"
+}

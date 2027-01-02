@@ -1,0 +1,19 @@
+date = "2027-01-01T22:12:13Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/QuantumLauncher-AppImage-Enhanced/releases/download/0.6.0%402027-01-01_1798841531/QuantumLauncher-0.6.0-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "f3780e395891831ce68b3fbe5ce831f3b6e7d3829afd2220a5dd59a032f369ca"
+  sha256 = "98805b8826bb740abe5d0fd2fbbda524ab9cf1f197fb701560efa4472d85e6b6"
+  size   = 33241136
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/QuantumLauncher-AppImage-Enhanced/releases/download/0.6.0%402027-01-01_1798841531/QuantumLauncher-0.6.0-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "9d7452497ef931a574f3fec8b3e400e823d36e4fca309a5b7577f9fb75db1521"
+  sha256 = "0cf0f8eeff572e5edf0d21ee0c8cbc894bd6edaeb65b37c3f81749f9b4191149"
+  size   = 32380370
+}

@@ -1,0 +1,19 @@
+date = "2027-01-01T22:29:49Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced/releases/download/eb5155470%402027-01-01_1798842587/ClassicImageViewer-eb5155470-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "ec71945a934a5bb1920db243ae812d5b2e313eaf9a9cfceba97aa922a5556ddb"
+  sha256 = "908cb84d47fa1a35985f7609abd58fb03cc88d701e492c53b9912ff8aa74f5ca"
+  size   = 26866578
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced/releases/download/eb5155470%402027-01-01_1798842587/ClassicImageViewer-eb5155470-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "9c74e1d3b184778ad0e1b60a35707b8b5ce0f964ce9cb80498af8242bb7f0784"
+  sha256 = "93c69efb48b81a6ef6ac6e31893b5e7eb8c0544c9816ecfbec176fcc6e4c2f7a"
+  size   = 27195136
+}

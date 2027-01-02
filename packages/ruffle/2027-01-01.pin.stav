@@ -1,0 +1,25 @@
+date = "2027-01-01T22:25:54Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Ruffle-AppImage/releases/download/2027-01-01%402027-01-01_1798842353/Ruffle-2027-01-01-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "24b837f230a20833a750612a31359ba659c40b1e3390b729f4360d8563598870"
+  sha256 = "d9a3458d17306c8e6e58f88fa9ca1264075154b9e18de59c650aa9a00aee9d9a"
+  size   = 35653048
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Ruffle-AppImage/releases/download/2027-01-01%402027-01-01_1798842353/Ruffle-2027-01-01-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "b0b5c8b64195199aadf46c2e19a8ee8f8ffc4257728bcfae91d29faea92d81d7"
+  sha256 = "b9b54bb6f38c915382687a94e4077acace5a2156cb68796e86a87a689c407bfb"
+  size   = 34726764
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/ruffle-rs/ruffle/64f9be3b74b80168b89e1cfc7156c07364fe6a8c/LICENSE.md"
+  blake3 = "279fee4f01d07c03a38dde7d4c12a1ac80fb82c95c56098d52f4c7cf54ac1c42"
+  sha256 = "e39a2fa3dfd7238f0924f568fabb659ee1a9d95ea6460dbae4bc9b67017a1c71"
+}

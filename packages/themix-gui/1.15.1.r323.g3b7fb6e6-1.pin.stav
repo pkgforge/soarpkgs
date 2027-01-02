@@ -1,0 +1,19 @@
+date = "2027-01-01T22:48:48Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Themix-GUI-AppImage/releases/download/1.15.1.r323.g3b7fb6e6-1%402027-01-01_1798843727/Themix-1.15.1.r323.g3b7fb6e6-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "9c908e861411c2bf8ca9b32d91b4b66ab2e2d0921124f3b7a126a6afe7d1e5b1"
+  sha256 = "4d1482cbfbf71326d85e13df45cbf0b399522c9f981432bb926694f1f9da0ba0"
+  size   = 65663728
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Themix-GUI-AppImage/releases/download/1.15.1.r323.g3b7fb6e6-1%402027-01-01_1798843727/Themix-1.15.1.r323.g3b7fb6e6-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "4191e6aa37ee2d26ce215718da7796f94fdb245a9ef5039cb66d319392908d61"
+  sha256 = "4ed78acaff3eb1ce6fdc9e907c8a8cfb3a631a545e6496a9f9088bb9c9884ea5"
+  size   = 66448579
+}

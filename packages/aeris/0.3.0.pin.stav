@@ -1,0 +1,25 @@
+date = "2027-01-02T05:27:08Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge/aeris/releases/download/v0.3.0/aeris-aarch64-linux.onelf"
+  format = onelf
+  abi    = bundled
+  blake3 = "868142a0812e9c7ccf6eb755861c178b62ba5fbf9a4e3acc54530010be2bf63b"
+  sha256 = "b42c95cc056bb35d0163b2c068f859f2e7b48c520674fdb24f6bfd0b80d9b611"
+  size   = 10452268
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge/aeris/releases/download/v0.3.0/aeris-x86_64-linux.onelf"
+  format = onelf
+  abi    = bundled
+  blake3 = "2157621c67b391a9f2fb44559fbc0e1f50be219c269f4f2e3da1f3b11158220c"
+  sha256 = "54d204513603b08441f21c44b4945ef249ed0e799395ad81e6ed742d470d0e41"
+  size   = 10708622
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/pkgforge/aeris/8d47cccdd287a279ce8c44d819a89ef769613732/LICENSE"
+  blake3 = "c0d51b1e3763fe3539c1dd8321ecffe3df4805998a3f70a35d4d30ae4cdcd841"
+  sha256 = "3c02b295a40f2f5dc58d43ac5020daec5ca09db3bc63d37f69dc499a67227453"
+}

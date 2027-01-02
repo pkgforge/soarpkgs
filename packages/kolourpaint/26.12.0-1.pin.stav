@@ -1,0 +1,25 @@
+date = "2027-01-01T22:45:25Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/KolourPaint-AppImage/releases/download/26.12.0-1%402027-01-01_1798843524/KolourPaint-26.12.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "520508adf1c6ab4cae392c39cdacb0908fea6f569bb8ed9a30437406d9e7825d"
+  sha256 = "56b9c014d020b1fcd88abd6b86c6b920c3d9e09ea7a076dc4d085a856697aaf7"
+  size   = 59905441
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/KolourPaint-AppImage/releases/download/26.12.0-1%402027-01-01_1798843524/KolourPaint-26.12.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "e3468a85d45078f4db6a618512a71a0e7aeae702bec5babd0df702a8a056aea8"
+  sha256 = "357bff127187b9b40555020de0adea31c29611735ad91c0527f51e32e794d81b"
+  size   = 60384713
+}
+
+extra LICENSE {
+  url    = "https://invent.kde.org/graphics/kolourpaint/-/raw/257a9adf8564381f0f85420ab2a14ace3fba4241/LICENSES/BSD-2-Clause.txt"
+  blake3 = "afd0e2729bab6c0d56d81a2bb7af3e0bb6d682686d4549a2f80db6bfb6aac43d"
+  sha256 = "24a7109c41c79a79ecfc245fa0c63d60b5a3bc0a08d88a33250a22e8445c2a70"
+}

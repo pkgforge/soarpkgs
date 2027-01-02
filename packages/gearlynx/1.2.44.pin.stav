@@ -1,0 +1,19 @@
+date = "2027-01-01T22:37:31Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Gearlynx-AppImage/releases/download/1.2.44%402027-01-01_1798843049/Gearlynx-1.2.44-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "f3011d284e67f6a3168452a5db6bdc508ca954890733fef85c172974e115ed9f"
+  sha256 = "b54aaffab6b5085fe8ba397b1b88f59131d426718441d1c20ca6d4f8c9aeb4bc"
+  size   = 19035127
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Gearlynx-AppImage/releases/download/1.2.44%402027-01-01_1798843049/Gearlynx-1.2.44-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "b90a4c3bb249f8935173a14ad121e9df7d7a997559e6f07acc22a7cbacce8d53"
+  sha256 = "edfdd92bb4969a54bc2c0d94ba3433ac92ebbd2fe9f2ca7d87776027a1a1b013"
+  size   = 19708516
+}

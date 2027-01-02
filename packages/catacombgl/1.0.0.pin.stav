@@ -1,0 +1,19 @@
+date = "2027-01-01T22:57:44Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/download/1.0.0%402027-01-01_1798844263/CatacombGL-1.0.0-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "46777a8cacaed3929749799ac22b97f9f0bb0e876386b3751e070c52cc74ec92"
+  sha256 = "9885a0ecb4057caf95007e5bba88decc9eb013135f82f7ea844b2041955a51ab"
+  size   = 17789180
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/download/1.0.0%402027-01-01_1798844263/CatacombGL-1.0.0-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "460fbb8baa2e68c3452645844c1963a520471498679623641ffbd361916125de"
+  sha256 = "8c653f5915fe92635e01bcad3d08ca5b988b7a8698088051d338a13e60611850"
+  size   = 18409310
+}

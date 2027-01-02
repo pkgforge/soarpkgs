@@ -1,0 +1,25 @@
+date = "2027-01-01T22:37:53Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Streamlink-AppImage/releases/download/8.7.0-1%402027-01-01_1798843071/streamlink-8.7.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "5a82c76c6dd9808b5b321c761a847ad664de0ca5afcb4e70491fc22339df7679"
+  sha256 = "d555b01e7b071f4f00e5322004c1e8215c7a060f4c763884c31928bd98013395"
+  size   = 24816604
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Streamlink-AppImage/releases/download/8.7.0-1%402027-01-01_1798843071/streamlink-8.7.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "8d85087c09347dc5fe5b34d89ebd3a3d47fd405e8a6303d5026810094e5d298f"
+  sha256 = "f7fa53d05677f2b6552d1cf001443cccb602eb0459c5a1f2affa5361e0715078"
+  size   = 26804025
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/streamlink/streamlink/7b5954acb6932e6e4d90b377477d3e89414ebad2/LICENSE"
+  blake3 = "21653dd0663a1a0153eb976e4e18abc7a2a2cf27f369bb8c1df778db3a92468b"
+  sha256 = "cc95a49a366bafa222bf3a81352bce2e4c38fbab32423015c7dbf2077a24d1b3"
+}

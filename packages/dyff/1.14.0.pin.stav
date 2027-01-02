@@ -1,0 +1,19 @@
+date = "2027-01-01T16:10:08Z"
+
+artifact aarch64 {
+  url    = "https://github.com/homeport/dyff/releases/download/v1.14.0/dyff_1.14.0_linux_arm64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "b2c7c080bedb78c7aab4d88bf74ec1c397d4ea011c5a2ac1bb995e973475f70e"
+  sha256 = "948ecfed24e0876af6af5b9c18232d5fcf325e825689af287e226602f3b11d32"
+  size   = 3940528
+}
+
+artifact x86_64 {
+  url    = "https://github.com/homeport/dyff/releases/download/v1.14.0/dyff_1.14.0_linux_amd64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "86d7eb932038ade6244fcc89b9c01ef28605857562b1cf89db1f572043851903"
+  sha256 = "44582122643a18e1f956159050d0ac8951e7dec97efd075bcf6a4475fbd2c6e0"
+  size   = 4377980
+}

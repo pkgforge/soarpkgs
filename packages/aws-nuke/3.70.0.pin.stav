@@ -1,0 +1,19 @@
+date = "2026-12-31T20:14:45Z"
+
+artifact aarch64 {
+  url    = "https://github.com/ekristen/aws-nuke/releases/download/v3.70.0/aws-nuke-v3.70.0-linux-arm64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "f517a8f3d8cbf8588afb7000071032a57f3a5154c1a8d5e1b0399a7fa072810a"
+  sha256 = "09dad3e2ac600a5d42579cfffb73db72e286ad3e02016a144869dfe49fc3cc14"
+  size   = 62517658
+}
+
+artifact x86_64 {
+  url    = "https://github.com/ekristen/aws-nuke/releases/download/v3.70.0/aws-nuke-v3.70.0-linux-amd64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "b8382ec1d98d504f3a051fcc6009f1468069780bad3ca777080ea52ff980edbc"
+  sha256 = "2a4937f877659a847304af51134f2834644b66b2043b9b1060c3d19433d19c52"
+  size   = 70372614
+}

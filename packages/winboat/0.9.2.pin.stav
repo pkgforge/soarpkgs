@@ -1,0 +1,16 @@
+date = "2027-01-01T13:23:06Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/WinBoat-AppImage/releases/download/0.9.2%402027-01-01_1798809785/winboat-0.9.2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "c4e9d737b715416b9a55ad863c665a4ba3b28c5ed0273d35ac3a458f4f163331"
+  sha256 = "b7b553399201ac2716598d165888565206c75c94ab4e9c6a7973ac10907cd0e1"
+  size   = 236567898
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/TibixDev/winboat/b9a2df2cc33b2a5e2dc95b3f0472d832f44e86d3/LICENSE"
+  blake3 = "2251e2e196f2a0158a6219cf906c8119180ff2e8cc3de9088d8f9c0d1278f0a6"
+  sha256 = "6ad1922bc41144de01f36f7aa4e5e0690d9425d48b5bfd054ce98f18c9d044c0"
+}

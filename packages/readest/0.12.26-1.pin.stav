@@ -1,0 +1,19 @@
+date = "2027-01-01T22:25:05Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Readest-AppImage-Enhanced/releases/download/0.12.26-1%402027-01-01_1798842303/Readest-0.12.26-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "58d27460ad7176670dfddba7530b0f0e6c06d28864f4c681423127caa591efb7"
+  sha256 = "eb0aad9ecd871024027dad92e928f6863e336ee23e40839fd2b58d5b72abf46f"
+  size   = 237584400
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Readest-AppImage-Enhanced/releases/download/0.12.26-1%402027-01-01_1798842303/Readest-0.12.26-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "7afe033f9d881847c90eb560b64cfeef4d3ec93d17e70fad470e5fdde5d8d028"
+  sha256 = "f67a100255200949288e9b162658bfbbccc8a93e4ea83bed444bfaf89dd7aac5"
+  size   = 245001306
+}

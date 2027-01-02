@@ -1,0 +1,16 @@
+date = "2027-01-01T22:53:39Z"
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Defold-AppImage/releases/download/1.14.2%402027-01-01_1798844017/Defold-1.14.2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "3764835bdfeb2d90550562b73c5ec2b4915aa767916ca3f3b5923e5f4727eee9"
+  sha256 = "12cba03b9573c5780ef6cfa7435968b9f4c4db6c7351d0eb5fd5ac1d7d5124a6"
+  size   = 303560932
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/defold/defold/2a6c08bb41bef6eaf0d8bb8f7cd4525e134b0d1d/LICENSE.txt"
+  blake3 = "b59a5d22baffd0961f3e3582bc1613eb0300750a1ddca13f83d63bc6b2487477"
+  sha256 = "be6e9921ba01445d200ba3dc09b5cab149a58d57a76ca98376b52af87d817a7a"
+}

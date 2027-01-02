@@ -1,0 +1,19 @@
+date = "2027-01-01T22:49:48Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Geargrafx-AppImage/releases/download/1.9.2%402027-01-01_1798843787/Geargrafx-1.9.2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "0080ddd0c7c6f40006cd3fb3276cda66b7ee703ed8b7da77fce2500e595e1c83"
+  sha256 = "47d0d506279fcda12c59b2518bb0b7729d0be9f413ace988d72e34963e685de4"
+  size   = 19391738
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Geargrafx-AppImage/releases/download/1.9.2%402027-01-01_1798843787/Geargrafx-1.9.2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "d0ac87b83ec761fa8c4ca28a26c8b16dd9fed4c5eab619c9dbb4df41736691ec"
+  sha256 = "55112fbc88cae5eecba17a27cd91d1248d0e79263293d0f942237d32dd2bbf55"
+  size   = 20106489
+}

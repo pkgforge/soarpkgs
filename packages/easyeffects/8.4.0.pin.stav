@@ -1,0 +1,19 @@
+date = "2027-01-01T22:33:45Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/EasyEffects-AppImage/releases/download/8.4.0%402027-01-01_1798842824/Easy_Effects-8.4.0-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "0f141762b95589ede19b25fa1a0bc20836622d85b83e560915ceebfd2f30a006"
+  sha256 = "89037d55989cd57dc16b8d963af36441fd291377214ad8ab59c4180b4df6ddd0"
+  size   = 137780850
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/EasyEffects-AppImage/releases/download/8.4.0%402027-01-01_1798842824/Easy_Effects-8.4.0-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "e3ce6129c02cad2771f4d2a11f99b9c9132aca9e6cccce87270462accab2fc1b"
+  sha256 = "f108c579d2ee3ccde4dfbafff1f4cfae71b19ef97398cc47b75a0f950a546888"
+  size   = 140171479
+}

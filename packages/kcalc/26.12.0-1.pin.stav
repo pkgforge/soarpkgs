@@ -1,0 +1,19 @@
+date = "2027-01-01T22:29:55Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/KCalc-AppImage/releases/download/26.12.0-1%402027-01-01_1798842593/KCalc-26.12.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "a5ebca85be8b315729cd468a3840adeaed7f9ed54070993983022fdf373a021a"
+  sha256 = "7557cd0e5f3253543747700297ef16ea6a5b44dbb208a0a23ae0b5e357e11463"
+  size   = 30609746
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/KCalc-AppImage/releases/download/26.12.0-1%402027-01-01_1798842593/KCalc-26.12.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "d7db24c5705d9bb72fc1758f96233681a8d65dc6dbd6ddef17b689fb751dae5b"
+  sha256 = "7743b0df5d04ef80301af1a20d6588d6a59b42d45755c50be49290d9edce7bcd"
+  size   = 31146007
+}

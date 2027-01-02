@@ -1,0 +1,19 @@
+date = "2027-01-01T22:26:28Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Xed-AppImage/releases/download/3.9.5-1%402027-01-01_1798842387/Xed-3.9.5-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "b42a3e0236d7556603128110a2c096873a564cce38840e71527cf3f28d2ac9dd"
+  sha256 = "ad153b5060294fe906d1ffebee0fc5520661c94c615a75538b53c6e71df9890b"
+  size   = 36862109
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Xed-AppImage/releases/download/3.9.5-1%402027-01-01_1798842387/Xed-3.9.5-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "8373b5b44cd21adf65ebb322eed74097dd8379170eb9df79a9f83daf595bd495"
+  sha256 = "3b8ed3a7d28de9bba913a27201192a36ee5004de0fb2770047a12dc4f80f963d"
+  size   = 37101699
+}

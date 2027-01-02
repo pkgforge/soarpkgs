@@ -1,0 +1,25 @@
+date = "2027-01-01T22:42:34Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/download/1.5.6%402027-01-01_1798843353/DevilutionX-1.5.6-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "8ea8b98ac975666079508e6f5cf1736fd34865a0a4324de0b8676745329b20c2"
+  sha256 = "33e1efc0f0661ca997e3473a24f3399b049042cfdc3656e63d3eb22f8b68c459"
+  size   = 24175434
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/download/1.5.6%402027-01-01_1798843353/DevilutionX-1.5.6-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "74cc54b119c5d376002b2a199a362a4a42cfb727aaf3ca0ef3270ffb115d494a"
+  sha256 = "3025fd425f1e81c2f7794788edcdcc74f63cec61494de57ed69480daf15f524b"
+  size   = 25052085
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/diasurgical/DevilutionX/3c148ccef454498b5ac3caa5266733cbfdcd98e9/LICENSE.md"
+  blake3 = "21b5720e74fa4b89ef8cae397b04dba47b9393c4129f90697432c49448fcc349"
+  sha256 = "049382c17367e384c622369abbeda0cab1d65658c28611717e18afead341e586"
+}

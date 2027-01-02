@@ -1,0 +1,19 @@
+date = "2027-01-01T22:28:30Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/ETLegacy-AppImage/releases/download/3df26b95a%402027-01-01_1798842509/ET_Legacy-3df26b95a-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "425e124a6eafc0405e2d21b1b0a97130b25a5ab686271d2cdf95ee4d07d1883a"
+  sha256 = "713621a6d951a1c0ecef658252f553aa75f3fa2c3b1ac25a40e63018445012f6"
+  size   = 268728241
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/ETLegacy-AppImage/releases/download/3df26b95a%402027-01-01_1798842509/ET_Legacy-3df26b95a-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "0ee29931aff0520c453c6f39cd17e8061346db19cfd97b831b122bca25b5ff6e"
+  sha256 = "cc4c24f9faae51ace1d3648600038ca0d291fa1548f6aa078e9cd4490e917361"
+  size   = 269159856
+}

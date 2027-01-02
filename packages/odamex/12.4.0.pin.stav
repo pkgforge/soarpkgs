@@ -1,0 +1,19 @@
+date = "2027-01-02T00:55:33Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Odamex-AppImage/releases/download/12.4.0%402027-01-02_1798851332/Odamex-12.4.0-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "9318b13ca6cd15c98ee7972e4aadf74d2ef232a168a851451717582d23bd88a9"
+  sha256 = "e7d867e46ee9fee19790673b949171ca8fa264da28f5e1f646dacc828c409805"
+  size   = 42805040
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Odamex-AppImage/releases/download/12.4.0%402027-01-02_1798851332/Odamex-12.4.0-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "3e2641d5862ab48891d5e638b234f3025131b9d802d3b0865b7a9e6ba5b9c563"
+  sha256 = "2050292a513f6d8634c767af6416887b4232d6f3a6b03e739dc19c97221b2853"
+  size   = 43501125
+}

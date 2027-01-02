@@ -1,0 +1,19 @@
+date = "2027-01-01T22:22:17Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/ioquake3-AppImage/releases/download/2d48133c8%402027-01-01_1798842136/Quake_III_Arena-2d48133c8-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "62286b46c0180329f9ffde9bbf71ac878262fd4d1f621bd611a4f8337b270331"
+  sha256 = "0eed0c628186bd467a4ea94556a87839c46449fe8918a9128f4a9d97b9754cce"
+  size   = 45853430
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/ioquake3-AppImage/releases/download/2d48133c8%402027-01-01_1798842136/Quake_III_Arena-2d48133c8-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "b82846905debcc1a087bc060f94461bffac3ec150520a78f8d494cfdcaf2374b"
+  sha256 = "e6ccd9c9514985fa3cd4ee605a5548b5f4c8afd298713cd22f04c07babb76a60"
+  size   = 46763107
+}

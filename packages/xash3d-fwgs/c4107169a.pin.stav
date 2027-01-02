@@ -1,0 +1,19 @@
+date = "2027-01-01T22:45:59Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Xash3D-FWGS-AppImage-Enhanced/releases/download/c4107169a%402027-01-01_1798843558/Xash3D-c4107169a-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "357c710595b7fb9fb81520693305fa40c9153e72e51b7d4c1c2f4db906934685"
+  sha256 = "51c2b54f92bb2b213381e35f12d268a2bc1a36726c870ecfc59afb6a825ef62e"
+  size   = 22468361
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Xash3D-FWGS-AppImage-Enhanced/releases/download/c4107169a%402027-01-01_1798843558/Xash3D-c4107169a-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "9da8ca1bd91cc720b7b942cc3b2454d4eda55095766742323341d92ce2a2e096"
+  sha256 = "465be2bccfac49e7af165d4045a0c118d0d67d3e195841c407df16afa5db3bea"
+  size   = 23234353
+}
