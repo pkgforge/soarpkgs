@@ -1,0 +1,25 @@
+date = "2027-01-01T22:18:11Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/download/v2.4.9%402027-01-01_1798841890/iloader-v2.4.9-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "95267fcff0e1735678f4af7aee0993a93d3c275619b234f5b4c9477a6b72108a"
+  sha256 = "ab528556c74ccef9f54bf9d0b8c36c24b70bc8d3ba30d79f4c2c918ba0f67e27"
+  size   = 107584057
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/download/v2.4.9%402027-01-01_1798841890/iloader-v2.4.9-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "adbdd75f36cf943dead79cae4e01c3c8dbec9244ea2e0680df887f64a264dfba"
+  sha256 = "5ebcf0973bbe16cb352a5d4b710443d454038f7f309ce3b299a6937b61bdc409"
+  size   = 104624339
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/nab138/iloader/6d88f5b0e30dc5e0deacf2af1893134c84ed1eec/LICENSE"
+  blake3 = "4dd95cd6cf3cb2ddeb2df7a625e11a2f39b001b931e9af3348e4a4523542ed9b"
+  sha256 = "c6e929e3490b6475e382b4f74aaddd068deb3bf27cca2109821591e692dfcb3b"
+}

@@ -1,0 +1,19 @@
+date = "2027-01-01T18:44:30Z"
+
+artifact aarch64 {
+  url    = "https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_arm64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "36390e29ad60b671f2c981ac70188e71475d93481ad43cba2201547fbf867de2"
+  sha256 = "cdab7e9797ab48b11ff2b50e636a55aae98d172c5d13f46e3c4b0362671ec393"
+  size   = 1292663
+}
+
+artifact x86_64 {
+  url    = "https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_amd64.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "bfd60bf6234519f5636acc4c59c7bc01d5dd27c65abed06c126ce5f6812d481b"
+  sha256 = "00c31ee599bbd9d1803a021493584025d54664b748b28525cc9f05a12e2d8973"
+  size   = 1429560
+}

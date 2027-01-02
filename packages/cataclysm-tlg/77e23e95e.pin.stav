@@ -1,0 +1,19 @@
+date = "2027-01-01T22:31:35Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage/releases/download/77e23e95e%402027-01-01_1798842694/Cataclysm-TLG-77e23e95e-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "4b443fd29a3aae0c77a142c7ccc60ea7ae14c07c08144f0e3766511345af44d3"
+  sha256 = "b37e22546da331aefa63897da3494d78f677669248d26ec335926912653bf779"
+  size   = 49129895
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage/releases/download/77e23e95e%402027-01-01_1798842694/Cataclysm-TLG-77e23e95e-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "53bff81de5b11a896385c219794b8cc5dc71bcc000abe716e3101d7da6f78c77"
+  sha256 = "6774b56b29bb23a542454a3e9e3d72c3205d329726c08bb02ee08025e85b93c1"
+  size   = 49355265
+}

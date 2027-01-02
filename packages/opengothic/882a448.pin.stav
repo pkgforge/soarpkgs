@@ -1,0 +1,25 @@
+date = "2027-01-01T22:47:24Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/OpenGothic-AppImage/releases/download/882a448%402027-01-01_1798843643/OpenGothic-882a448-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "b88480edbddc14b3fc16a5dd9e6193c647fb7d7d08a657747cc3ab75e9c981ff"
+  sha256 = "65d52392a31972a6240467759b0bf62dfe4fbe4016ddd67522b8a58f141919fa"
+  size   = 27070515
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/OpenGothic-AppImage/releases/download/882a448%402027-01-01_1798843643/OpenGothic-882a448-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "3e6fcf9d288fe6c66886af4330e20da25c1960bd4eb420e93df9a4fe2116f3bd"
+  sha256 = "a796686e0abb8e3a8d64c9f600fe3b947f1c36e52b3bbda0286f103cf905893d"
+  size   = 25870114
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/Try/opengothic/cca663874e124bbf8e733bc6f4c2f73060d7606c/LICENSE"
+  blake3 = "7c786c0616beb5a29c77313565fc6e20df0e0c5ce223a7431869bbbd50f3dd02"
+  sha256 = "8b06f1e0cd3ceaa9018337bb05fb9199e59959c2f3e97c7757a3436c7da7f492"
+}

@@ -1,0 +1,19 @@
+date = "2027-01-01T22:48:45Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Zenity-GTK3-AppImage/releases/download/3.44.6%402027-01-01_1798843723/zenity-3.44.6-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "3ccd727656bf96f23732050822187a3bf697a70c1af0dc06c1b6afe755507bc8"
+  sha256 = "dac0471038e86af65d683bc1de011e4834f0cce7f51459fb48b712e79eabe978"
+  size   = 17378017
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Zenity-GTK3-AppImage/releases/download/3.44.6%402027-01-01_1798843723/zenity-3.44.6-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "5fe8b1c31941e196fac735f0fd293c01ce29543cfe85a4cb1c48b29ca527eec0"
+  sha256 = "37f4eaab3a91e4377810543782892a7d7dc844df7d68ffd89fa95f3fdb16d266"
+  size   = 17885602
+}

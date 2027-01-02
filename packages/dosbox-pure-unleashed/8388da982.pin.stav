@@ -1,0 +1,19 @@
+date = "2027-01-01T17:27:10Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/DOSBox-Pure-Unleashed-AppImage/releases/download/8388da982%402027-01-01_1798824429/DOSBox_Pure_Unleashed-8388da982-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "dd51b8d08138c7f1c8c3d3e624356f0b1d74c9ce76656f94a18c0e395980ee84"
+  sha256 = "2e17bb2ae42fe24ee952f1fa90fa28298ecf2f7775f60252b0a13c03f36c429c"
+  size   = 17252975
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/DOSBox-Pure-Unleashed-AppImage/releases/download/8388da982%402027-01-01_1798824429/DOSBox_Pure_Unleashed-8388da982-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "4f8f5ebf6e6e6207136e446b51ed4703496c4fd291b9e131601dbf66c634cd9e"
+  sha256 = "45d2dd334280cf791a416c29a90443566895f704b17c003f0333fbcda02d88cb"
+  size   = 17990864
+}

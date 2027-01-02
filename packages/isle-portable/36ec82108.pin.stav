@@ -1,0 +1,19 @@
+date = "2027-01-01T22:29:36Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/isle-portable-AppImage-Enhanced/releases/download/36ec82108%402027-01-01_1798842574/Isle_Portable-36ec82108-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "d2bfc82d8dc4e809d0418ff80e7b34437463a3577163876f7c4d5da8fd379959"
+  sha256 = "3cd23448c991fa096a947fce458f436ca9843b79a1ff2f59838e82250f65c416"
+  size   = 42738223
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/isle-portable-AppImage-Enhanced/releases/download/36ec82108%402027-01-01_1798842574/Isle_Portable-36ec82108-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "de37681fa962f2b4e841f3b87b2af5f4e7ce717d21454ce93bb79794b6f341d0"
+  sha256 = "01e86f2ec34ecf9ad42c955c7b91f1ffcfd22f8559ad708f31edc3903d1a9d93"
+  size   = 42207645
+}

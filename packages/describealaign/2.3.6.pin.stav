@@ -1,0 +1,19 @@
+date = "2027-01-01T22:19:42Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/describealaign-AppImage/releases/download/2.3.6%402027-01-01_1798841980/describealaign-2.3.6-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "7a9706f7d4ea00c170a7ff27b620d9e0c9a06e30ac4437b2f09566ec546f79e3"
+  sha256 = "cf0a26bea02e7807242529b4592b51e22a24d6bc62faead3f558f79e18f68453"
+  size   = 105510975
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/describealaign-AppImage/releases/download/2.3.6%402027-01-01_1798841980/describealaign-2.3.6-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "4fd34327fa32341d003092170685dd1921caa257c7dc42da7b4432a7e7abfe69"
+  sha256 = "083b1ebbb7900136838c2baba2ce9075d1b1718ce26078115bc66e4597b6a70e"
+  size   = 113830744
+}

@@ -1,0 +1,19 @@
+date = "2027-01-01T08:27:25Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/QQ-AppImage-Enhanced/releases/download/3.2.38-56224%402027-01-01_1798792044/QQ-3.2.38-56224-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "4c53dc95fc26136dff87b5c0e24d44fd99171f8c880fb0e82d2eae42421cc240"
+  sha256 = "b16a2df4f240b4aa5efdc6c99b5789c3633bc4605552945ddfd0d72f08da6887"
+  size   = 286441174
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/QQ-AppImage-Enhanced/releases/download/3.2.38-56224%402027-01-01_1798792044/QQ-3.2.38-56224-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "f2ddbab60036cdc7590dc9f0a4ed6925ded783d2050f6c700db8f478d25ea7d2"
+  sha256 = "d7cda613e0b40e7d3d9033c439d4cf2367e5b231f78479d3bc82f5bc307054ad"
+  size   = 284995097
+}

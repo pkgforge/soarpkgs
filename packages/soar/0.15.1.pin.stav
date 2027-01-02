@@ -1,0 +1,28 @@
+date = "2027-01-02T05:20:07Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge/soar/releases/download/v0.15.1/soar-aarch64-linux.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "555d728ba1804a3e1a91b451cb8bed7bbb38fa519bc54f8b1d87f8eab40f2f4a"
+  sha256 = "82513d26b474fc5fe6339d877b82876addc466455093510478795566aef0ecfa"
+  size   = 5485889
+}
+
+artifact riscv64 {
+  url    = "https://github.com/pkgforge/soar/releases/download/v0.15.1/soar-riscv64-linux.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "a8c47339878103fbfe36e61910804be14f0bb54c0e3b204fab660120de9e1efb"
+  sha256 = "3cd693638f268847daa650fee7715230f293acba6f5c99954288bb501541e1c8"
+  size   = 5328735
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge/soar/releases/download/v0.15.1/soar-x86_64-linux.tar.gz"
+  format = binary
+  abi    = static
+  blake3 = "fdffbc86d8f20e1cb1c932bbcda582d7ba8db46b00f9595aa90bf0aa77ef3de5"
+  sha256 = "faaff4773e149a8d3f9d280ae57baf12748048c92372967a43b3a0d6c13ea476"
+  size   = 5828031
+}

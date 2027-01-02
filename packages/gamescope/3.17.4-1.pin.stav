@@ -1,0 +1,25 @@
+date = "2027-01-01T22:48:23Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/gamescope-AppImage/releases/download/3.17.4-1%402027-01-01_1798843702/gamescope-3.17.4-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "aa2a1524478b0fccdb2899e3df2d34c1fc71a0717210f5154b947657f951a0b5"
+  sha256 = "b76e5e85d98594551d0c0043f768c56c1111f87faaaaee54cf5fcdbfb6137309"
+  size   = 39708949
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/gamescope-AppImage/releases/download/3.17.4-1%402027-01-01_1798843702/gamescope-3.17.4-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "d9c2c56f56bad0113434059d52565abc151f752af4c1e4fd148f4257d4a9282c"
+  sha256 = "ff8917c36d41d97ac2f56f6fdec92c73810d991811c68d274c0402ed29965af9"
+  size   = 43095457
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/ValveSoftware/gamescope/7b1e43e0d713808195b561b1544a9c37ad6ad2a0/LICENSE"
+  blake3 = "0800a2becf03bc7fdd9290e7d3fb8dfb897b862608838bae8a96383efd95c8e0"
+  sha256 = "fe04efb56a11cf8c945e18b76e5844ea72437f06984207163c6b79d3b928018d"
+}

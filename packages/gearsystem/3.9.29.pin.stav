@@ -1,0 +1,19 @@
+date = "2027-01-01T22:52:29Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Gearsystem-AppImage/releases/download/3.9.29%402027-01-01_1798843948/Gearsystem-3.9.29-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "5a61f22e8007d3fde8f89ac397dd6315acf83163c745fe4073ae7ddec40cdb50"
+  sha256 = "0cd3bd3b4340e5eb87cc76952bafa6c88144d901b9ee8a3dbbf8be58a8689187"
+  size   = 18695051
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Gearsystem-AppImage/releases/download/3.9.29%402027-01-01_1798843948/Gearsystem-3.9.29-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "7bd0533441bfeb92d9c4a0392572d6e87b22f03eeb8bf52aeb5cd25bd05a1d60"
+  sha256 = "7f1a19abfbc197cc8f93612df0c28a1d06520018b0f44eed2029a49152a80ff4"
+  size   = 19344377
+}

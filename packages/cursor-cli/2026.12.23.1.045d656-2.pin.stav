@@ -1,0 +1,19 @@
+date = "2027-01-01T22:41:21Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/cursor-cli-AppImage/releases/download/2026.12.23.1.045d656-2%402027-01-01_1798843279/cursor-agent-2026.12.23.1.045d656-2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "35b728767f9ddbcbc8d47560dd99896fb21c4ba37f6add57c7fab8c4d162df35"
+  sha256 = "988106cc0df41e45929e05b7f5a1d626f959d860c07a6195bd03ca2e0c64dd88"
+  size   = 94110687
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/cursor-cli-AppImage/releases/download/2026.12.23.1.045d656-2%402027-01-01_1798843279/cursor-agent-2026.12.23.1.045d656-2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "153671dd6352bd7c251a5027686c8aa04c76b9fd03d36d0ea0ffaaeca53d16a6"
+  sha256 = "b5f45074c7d1622e2e31901a575d004c0ad35140e014e380a4452b718fc80fd6"
+  size   = 96483503
+}

@@ -1,0 +1,19 @@
+date = "2027-01-01T22:22:16Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Gradia-AppImage/releases/download/1.14.0%402027-01-01_1798842134/Gradia-1.14.0-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "6e1302f039ee69a7d041384c3675daa375e06e9d42b5566f045952ab0bd32870"
+  sha256 = "7247223738657d6a9e9d6f10d70d98392c2bd6fb1d08f427309d992bfbc6b7cb"
+  size   = 68864895
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Gradia-AppImage/releases/download/1.14.0%402027-01-01_1798842134/Gradia-1.14.0-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "f2f69c45b2aa96ab9f107e42b4fe01c4a5115333c0ed815c66b682c29434557d"
+  sha256 = "66a2cd9aff60818c12e1322a5452e0667ccc0ade2df975e187b61de4ebb0789f"
+  size   = 71681031
+}

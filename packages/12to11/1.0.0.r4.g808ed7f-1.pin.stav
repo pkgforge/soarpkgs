@@ -1,0 +1,19 @@
+date = "2027-01-01T22:43:46Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/12to11-AppImage/releases/download/1.0.0.r4.g808ed7f-1%402027-01-01_1798843425/12to11-1.0.0.r4.g808ed7f-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "fa190ad4a121d149d9e75585f3f902bddaa396303a2216f711f53c15ee0162da"
+  sha256 = "561306d6e866145dec9027dde7866001e0cb69cbfcfd3e382ad5c3e656340d50"
+  size   = 15028317
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/12to11-AppImage/releases/download/1.0.0.r4.g808ed7f-1%402027-01-01_1798843425/12to11-1.0.0.r4.g808ed7f-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "028637bb95ed2d687cde6d37467ec2618bed2f5cccc4d38a57e76587fa5f355e"
+  sha256 = "0ece13d1b93925e2814e20f5b5ce8d218eac75df90108276ff127a52f84afa2f"
+  size   = 15568300
+}

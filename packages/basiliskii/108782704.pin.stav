@@ -1,0 +1,19 @@
+date = "2027-01-01T22:49:47Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/download/108782704%402027-01-01_1798843785/BasiliskII-108782704-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "1503c951e5c027935a3f92a5cbbc73d14f35a7d0d711868e0f3af9f9c46d672c"
+  sha256 = "57083965c1904fa9437fabbfbfe2870f95256c8e60c5f481073778e7415ab30b"
+  size   = 29469554
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/download/108782704%402027-01-01_1798843785/BasiliskII-108782704-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "46e8c3ff4e99415c469ecb2249b91cdc133d8ea50bc3e3ca7f8322b34eab37e7"
+  sha256 = "1cd3e04714747ad679c31359860b8991236e7cc371eb7f1b9d04ba016eb33c19"
+  size   = 29963016
+}

@@ -1,0 +1,25 @@
+date = "2027-01-01T20:26:03Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/LightZone-AppImage/releases/download/5.1.2%402027-01-01_1798835162/LightZone-5.1.2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "b02a708d48a009faace01b16be1123905b464bded749dc1bb6fa8eb1db54b45d"
+  sha256 = "2a30e50f2dc516f3a6fe780a0e18a9a2ba97683550370a56a6f08398e9c4a42a"
+  size   = 102004174
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/LightZone-AppImage/releases/download/5.1.2%402027-01-01_1798835162/LightZone-5.1.2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "fd65f3668cdeff62e3ce4bca1e79ddc4fbd0144447888868a8b60ee7f5541e92"
+  sha256 = "36f5c24bb13da54607020682b9c4e2b4ad7665249f6268eebbe9da981727700e"
+  size   = 103439283
+}
+
+extra LICENSE {
+  url    = "https://raw.githubusercontent.com/ktgw0316/LightZone/d7db3934a1725c1861e65ac21c858b784abcd889/COPYING"
+  blake3 = "e5c779771b20c52fa3b4ca845bda56e82fb6252da83fb1197de87c226a562c85"
+  sha256 = "ec79890ac08f66ae8fb742c96d843129f9f9a372f3d3fc473c49a9b4a1c2857e"
+}

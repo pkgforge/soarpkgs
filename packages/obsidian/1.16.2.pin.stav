@@ -1,0 +1,19 @@
+date = "2027-01-01T22:13:48Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Obsidian-AppImage-Enhanced/releases/download/v1.16.2%402027-01-01_1798841627/Obsidian-v1.16.2-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "bffa3ebe5633bec028ddf1e04df9f9d34bb26aa4cdf32b78191811fa9bdc4e5e"
+  sha256 = "8dcb1197f8b4cccfe382feb1d7652c19ebea0ab78103ba3140728843e3c65e2d"
+  size   = 143712502
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Obsidian-AppImage-Enhanced/releases/download/v1.16.2%402027-01-01_1798841627/Obsidian-v1.16.2-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "1543636097837f03beb54507bfd61a10ac1c0fdf9941eb15270326cdcf6cac32"
+  sha256 = "f37164ecc14379b89ea8a59ee648e71b98f5478c33b5bc81dbb72f9129e1c5ec"
+  size   = 143116306
+}

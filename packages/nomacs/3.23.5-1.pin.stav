@@ -1,0 +1,19 @@
+date = "2027-01-01T22:37:56Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/download/3.23.5-1%402027-01-01_1798843074/nomacs-3.23.5-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "b447e52d058746907514ec0ad2ba24633bd8b7fc5d7188e5b53b424e6ca552f3"
+  sha256 = "09cd2e5073df9990e70debe887ae97049c5ea967366c043272ef44bd8b87ef0f"
+  size   = 48741062
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/download/3.23.5-1%402027-01-01_1798843074/nomacs-3.23.5-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "90f945fb3d650640c64ce71e85fed5cea9bfeb1ff65a74b81ceb5e0a4cc79ee5"
+  sha256 = "19f0ebcf1c35e4cfaeab8837907197470797bf25a4350e8ca8ccb710a2fbac70"
+  size   = 62670825
+}

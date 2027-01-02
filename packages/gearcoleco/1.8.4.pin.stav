@@ -1,0 +1,19 @@
+date = "2027-01-01T22:50:50Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Gearcoleco-AppImage/releases/download/1.8.4%402027-01-01_1798843849/Gearcoleco-1.8.4-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "2e81353825214653eb5624a933408289fc066c54b77ddac33efdf3a4866a66f9"
+  sha256 = "173e9d3ea4b77f9ca0857af9e86bdfd4eb452510baaade4531271879d4cd463e"
+  size   = 18811998
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Gearcoleco-AppImage/releases/download/1.8.4%402027-01-01_1798843849/Gearcoleco-1.8.4-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "425c5c2cd7c77aa24c150e7d26ff9ddc4d4aad390fcb3c95b72ac42df3739c35"
+  sha256 = "080eabb46c01d0b0ebdd48bc2becd9fb222e9223a5a0929c5cfc016fe6eaaa23"
+  size   = 19472721
+}

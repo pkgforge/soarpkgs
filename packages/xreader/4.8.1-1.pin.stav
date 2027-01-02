@@ -1,0 +1,19 @@
+date = "2027-01-01T22:37:43Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/Xreader-AppImage/releases/download/4.8.1-1%402027-01-01_1798843061/Document_Viewer-4.8.1-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "fbe299c66bf3ca5a5705e51e49932884d55ae5f4620d305d20a5d4bb3d1709d7"
+  sha256 = "44611417c998db1afd19b21b47926874e65adf0eb87a6e439f1b5e405a5b01d8"
+  size   = 51651983
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/Xreader-AppImage/releases/download/4.8.1-1%402027-01-01_1798843061/Document_Viewer-4.8.1-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "883300ddc5fc063f3ca9b00c970e650955ddff2ab5864ac04e1055a9cf87f9ec"
+  sha256 = "d0916b750a49469c00ff65b454abf3ed047bfb1424607088b550d9c85c6022a3"
+  size   = 52123105
+}

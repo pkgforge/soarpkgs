@@ -1,0 +1,19 @@
+date = "2027-01-01T23:56:02Z"
+
+artifact aarch64 {
+  url    = "https://github.com/skim-rs/skim/releases/download/v6.1.1/skim-aarch64-unknown-linux-musl.tar.xz"
+  format = binary
+  abi    = static
+  blake3 = "f0b2819ee41690d4685758755a13be68203af8cace02ada068cd6f7bcd7a46ea"
+  sha256 = "e39568a1647174425723cb95cb612622174cbad0a6dab9328b084390f7db0eb2"
+  size   = 1495944
+}
+
+artifact x86_64 {
+  url    = "https://github.com/skim-rs/skim/releases/download/v6.1.1/skim-x86_64-unknown-linux-musl.tar.xz"
+  format = binary
+  abi    = static
+  blake3 = "fec34e8efe1ab2a6e24879b238ec1cdfbe2783982f5e9b7d4acbe7fe4ac80320"
+  sha256 = "da0b21216a39b62beff2470348e61173e63b8e7d5ca0196b78fbb66a65b438ba"
+  size   = 1752956
+}

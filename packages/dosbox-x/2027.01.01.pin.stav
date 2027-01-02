@@ -1,0 +1,19 @@
+date = "2027-01-01T22:38:53Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases/download/2027.01.01%402027-01-01_1798843132/DOSBox-X-2027.01.01-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "16724166bf979aa2ca42192e0a61c265969bdf66a84cd4c8760d42e9cc67bfff"
+  sha256 = "736063e326ce97ec485a88ee7868083c75f797ad808c75ab62ac9dcc984f6190"
+  size   = 72696871
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases/download/2027.01.01%402027-01-01_1798843132/DOSBox-X-2027.01.01-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "3773ed838e4bb5b17e46360ab11e74d94972c43a061b04dcb7224f25b96f3d2b"
+  sha256 = "ba35715a4f42c0801d24b52951768e5d040d93e5d82dc0e40f17a65a25b71612"
+  size   = 75757297
+}

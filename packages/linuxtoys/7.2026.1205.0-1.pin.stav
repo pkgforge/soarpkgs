@@ -1,0 +1,19 @@
+date = "2027-01-01T22:52:08Z"
+
+artifact aarch64 {
+  url    = "https://github.com/pkgforge-dev/LinuxToys-AppImage/releases/download/7.2026.1205.0-1%402027-01-01_1798843927/LinuxToys-7.2026.1205.0-1-anylinux-aarch64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "2f7db2db5a2debbf3ed7d5920fb8e8ff30b5adf061050d677d09662acf825549"
+  sha256 = "55d1f6fafb041c791044bbe78fe6cc28fe9f0cc075a26c6a23941d7931cfedf8"
+  size   = 49917632
+}
+
+artifact x86_64 {
+  url    = "https://github.com/pkgforge-dev/LinuxToys-AppImage/releases/download/7.2026.1205.0-1%402027-01-01_1798843927/LinuxToys-7.2026.1205.0-1-anylinux-x86_64.AppImage"
+  format = appimage
+  abi    = bundled
+  blake3 = "e2b82ba0f0bffdae914126a3bb607190a38f3ca211d1f4df87fbcbfd5dbe63eb"
+  sha256 = "47e227a19b795983e634596d88ff3339b1bafebb035227635a34e3a459d7ba28"
+  size   = 50895430
+}
